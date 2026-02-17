@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BountySeeker — Legal</title>
+    <style>
+        :root { --bg: #0a0a0f; --card: #14141f; --purple: #9945FF; --green: #14F195; --text: #e0e0e0; --dim: #888; --border: #2a2a3a; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; padding: 0 16px; }
+        .container { max-width: 800px; margin: 0 auto; padding: 40px 0 80px; }
+        h1 { color: var(--purple); font-size: 2rem; margin-bottom: 8px; }
+        h2 { color: var(--green); font-size: 1.4rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+        h3 { color: var(--purple); font-size: 1.1rem; margin: 20px 0 8px; }
+        p, li { color: var(--text); margin-bottom: 12px; }
+        ul, ol { padding-left: 24px; margin-bottom: 16px; }
+        a { color: var(--purple); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .subtitle { color: var(--dim); font-size: 0.9rem; margin-bottom: 24px; }
+        .nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0; }
+        .nav a { background: var(--card); padding: 8px 16px; border-radius: 8px; border: 1px solid var(--border); font-size: 0.85rem; }
+        .nav a:hover { border-color: var(--purple); }
+        .section { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin-bottom: 24px; }
+        .effective { color: var(--dim); font-size: 0.8rem; font-style: italic; }
+        .warning { background: #2a1a1a; border: 1px solid #ff4444; border-radius: 8px; padding: 16px; margin: 16px 0; }
+        .warning p { color: #ff8888; }
+        code { background: var(--card); padding: 2px 6px; border-radius: 4px; font-size: 0.85em; }
+        @media (max-width: 600px) { h1 { font-size: 1.5rem; } h2 { font-size: 1.2rem; } .section { padding: 16px; } }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>BountySeeker</h1>
+    <p class="subtitle">Legal Information &amp; Policies</p>
+    <p class="effective">Effective Date: February 17, 2025 | Last Updated: February 17, 2025</p>
+
+    <nav class="nav">
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms of Service</a>
+        <a href="#disclaimer">Disclaimer &amp; Risk</a>
+        <a href="#sanctions">Sanctions &amp; Regions</a>
+        <a href="#copyright">Copyright</a>
+        <a href="#licence">Licence</a>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- PRIVACY POLICY -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="privacy">
+        <h2>Privacy Policy</h2>
+        <p>BountySeeker ("the App", "we", "us", "our") is developed by MidMightBit Games, ABN holder, located in Melbourne, VIC, Australia. We are committed to protecting your privacy in compliance with the Australian Privacy Act 1988, the General Data Protection Regulation (GDPR) (EU/UK), the California Consumer Privacy Act (CCPA) / California Privacy Rights Act (CPRA), the Act on the Protection of Personal Information (APPI) (Japan), the Personal Information Protection Act (PIPA) (South Korea), and the Personal Data Protection Act (PDPA) (Singapore).</p>
+
+        <h3>1. Information We Collect</h3>
+        <p><strong>Information you provide directly:</strong></p>
+        <ul>
+            <li><strong>Wallet public key:</strong> When you sign in via Sign In With Solana (SIWS), your Solana wallet public address is stored locally on your device in encrypted storage (EncryptedSharedPreferences). Your public key is used solely to verify Seeker Genesis Token (SGT) ownership via on-chain lookup.</li>
+            <li><strong>Skill preferences:</strong> The skill categories and custom tags you select are stored locally on your device using Android DataStore.</li>
+            <li><strong>Notification preferences:</strong> Your chosen check frequency, source toggles, and RSS feed URLs are stored locally on your device.</li>
+        </ul>
+        <p><strong>Information collected automatically:</strong></p>
+        <ul>
+            <li><strong>Approximate location (region only):</strong> If you grant the optional ACCESS_COARSE_LOCATION permission, we detect your country code solely for sanctions/regulatory compliance screening. This data is not stored, transmitted, or logged beyond the single check. If location permission is not granted, we fall back to SIM country, network country, device locale, or timezone — none of which are transmitted off-device.</li>
+        </ul>
+        <p><strong>Information we do NOT collect:</strong></p>
+        <ul>
+            <li>We do NOT collect your name, email address, phone number, IP address, or any personally identifiable information (PII).</li>
+            <li>We do NOT use analytics, tracking, advertising SDKs, or any third-party data collection libraries.</li>
+            <li>We do NOT collect or access your private keys, seed phrases, or wallet balances.</li>
+            <li>We do NOT create user accounts or profiles on any server.</li>
+            <li>We do NOT collect device identifiers (IMEI, Android ID, advertising ID).</li>
+        </ul>
+
+        <h3>2. How We Use Information</h3>
+        <ul>
+            <li><strong>Wallet public key:</strong> To verify SGT ownership via Solana RPC (read-only on-chain query).</li>
+            <li><strong>Skill preferences:</strong> To match bounty listings to your skills, entirely on-device.</li>
+            <li><strong>Region data:</strong> To comply with international sanctions regulations by blocking access from sanctioned regions.</li>
+        </ul>
+
+        <h3>3. Data Storage &amp; Security</h3>
+        <p>All user data is stored exclusively on your device. No data is transmitted to any server owned or operated by us. Wallet data is encrypted using Android's EncryptedSharedPreferences backed by the Android Keystore and Google Tink. Preferences are stored in Android DataStore (unencrypted, on-device only). We have no servers, databases, or cloud storage.</p>
+
+        <h3>4. Third-Party Services &amp; Data Sharing</h3>
+        <p>We do NOT sell, share, rent, trade, or transmit any user data to any third party. The App makes read-only HTTP requests to the following third-party APIs to fetch publicly available bounty listings:</p>
+        <ul>
+            <li>Superteam Earn (superteam.fun) — Solana ecosystem bounties</li>
+            <li>Gibwork (api.gib.work) — Solana-native tasks</li>
+            <li>GitHub API (api.github.com) — Open-source bounty issues</li>
+            <li>Immunefi unofficial mirror (raw.githubusercontent.com) — Bug bounty programs</li>
+            <li>Solana RPC (api.mainnet-beta.solana.com) — SGT on-chain verification</li>
+        </ul>
+        <p>These requests are unauthenticated, read-only, and do not transmit any user data. Only publicly available URLs are requested. Each third-party service has its own privacy policy which we encourage you to review.</p>
+
+        <h3>5. Children's Privacy (COPPA / Age Restriction)</h3>
+        <p>BountySeeker is not intended for use by anyone under the age of 18. We do not knowingly collect personal information from children under 18. The App involves interaction with cryptocurrency bounty listings and wallet technology, which is not appropriate for minors. If you are under 18, you must not use this App. If we become aware that a user is under 18, we will take steps to remove any data associated with that user.</p>
+
+        <h3>6. Your Rights</h3>
+        <p>Because all data is stored locally on your device and we have no access to it:</p>
+        <ul>
+            <li><strong>Access &amp; Portability:</strong> Your data is already in your possession on your device.</li>
+            <li><strong>Deletion:</strong> Uninstalling the App or clearing app data permanently deletes all stored information. You may also disconnect your wallet within Settings to remove wallet data.</li>
+            <li><strong>Correction:</strong> You can edit your skill profile and preferences at any time within the App.</li>
+            <li><strong>Objection / Restriction:</strong> You can disable any bounty source or notification at any time.</li>
+            <li><strong>GDPR Data Subject Requests:</strong> EU/UK residents may contact us at <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a>. However, as we hold no data on our side, deletion is achieved by uninstalling the App.</li>
+            <li><strong>CCPA/CPRA Requests:</strong> California residents: we do not sell or share personal information. You may contact us for verification at <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a>.</li>
+            <li><strong>Do Not Track:</strong> The App does not track users across websites or apps. We honour Do Not Track signals by default as we perform no tracking.</li>
+        </ul>
+
+        <h3>7. Data Retention</h3>
+        <p>Data is retained on your device only for as long as the App is installed. Uninstalling the App permanently deletes all data. We retain no data on any server.</p>
+
+        <h3>8. International Data Transfers</h3>
+        <p>No user data is transferred internationally. All data remains on your local device. The App makes read-only API requests to servers operated by third parties (GitHub, Superteam, etc.) but does not transmit user data in these requests.</p>
+
+        <h3>9. Changes to This Policy</h3>
+        <p>We may update this Privacy Policy from time to time. Changes will be reflected by the "Last Updated" date above. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
+
+        <h3>10. Contact</h3>
+        <p>For privacy concerns or data subject requests:<br>
+        Email: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a><br>
+        Developer: MidMightBit Games, Melbourne, VIC, Australia</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- TERMS OF SERVICE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="terms">
+        <h2>Terms of Service</h2>
+        <p>By downloading, installing, or using BountySeeker ("the App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, you must not use the App.</p>
+
+        <h3>1. Eligibility</h3>
+        <p>You must be at least 18 years of age to use this App. By using the App, you represent and warrant that you are at least 18 years old and have the legal capacity to enter into these Terms. The App is not available to persons located in sanctioned or restricted regions (see Sanctions &amp; Restricted Regions section).</p>
+
+        <h3>2. Nature of Service</h3>
+        <p>BountySeeker is a novelty and informational tool that automatically aggregates publicly available bounty and task listings from unaffiliated third-party sources. The App is provided strictly for informational and entertainment purposes only. The App is NOT a job board, employment agency, staffing service, recruitment platform, financial advisory service, investment platform, or intermediary of any kind. We do not facilitate, broker, mediate, or participate in any transaction, contract, or agreement between you and any bounty sponsor, platform, or third party.</p>
+
+        <h3>3. No Warranty</h3>
+        <p>THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW (INCLUDING BUT NOT LIMITED TO THE AUSTRALIAN CONSUMER LAW, SCHEDULE 2 OF THE COMPETITION AND CONSUMER ACT 2010 (CTH)), WE DISCLAIM ALL WARRANTIES INCLUDING, WITHOUT LIMITATION, WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, COMPLETENESS, RELIABILITY, AVAILABILITY, TIMELINESS, NON-INFRINGEMENT, AND TITLE.</p>
+        <p>Nothing in these Terms excludes, restricts, or modifies any consumer guarantee, right, or remedy conferred by the Australian Consumer Law or any other applicable mandatory consumer protection law that cannot be excluded, restricted, or modified by agreement.</p>
+
+        <h3>4. Limitation of Liability</h3>
+        <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL WE BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, PUNITIVE, OR EXEMPLARY DAMAGES, INCLUDING BUT NOT LIMITED TO DAMAGES FOR LOSS OF PROFITS, GOODWILL, DATA, BUSINESS OPPORTUNITY, OR OTHER INTANGIBLE LOSSES, ARISING OUT OF OR IN CONNECTION WITH YOUR USE OF OR INABILITY TO USE THE APP, EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.</p>
+        <p>Where liability cannot be excluded under applicable law (such as the Australian Consumer Law), our total liability to you for all claims is limited to the amount you paid for the App (which is $0, as the App is free).</p>
+
+        <h3>5. Third-Party Content &amp; Links</h3>
+        <p>The App displays content from and links to third-party websites and services that are not owned or controlled by us. We have no control over, and assume no responsibility for, the content, accuracy, privacy policies, practices, or availability of any third-party website or service. You acknowledge and agree that we shall not be responsible or liable for any damage or loss caused by your use of or reliance on any third-party content, website, or service accessed through the App.</p>
+
+        <h3>6. Intellectual Property</h3>
+        <p>The BountySeeker app, its original source code, design, and branding are the property of MidMightBit Games. Bounty listing data is sourced from and remains the property of the respective third-party platforms. Solana, Seeker, and related trademarks are the property of Solana Foundation and Solana Mobile Inc. respectively.</p>
+
+        <h3>7. Acceptable Use</h3>
+        <p>You agree not to: (a) use the App for any illegal purpose; (b) attempt to reverse-engineer, decompile, or modify the App except as permitted by applicable law; (c) use the App to transmit malicious content; (d) use the App in any manner that could damage, disable, or impair the App or interfere with any other party's use; (e) use automated systems to scrape or extract data from the App beyond normal usage.</p>
+
+        <h3>8. Indemnification</h3>
+        <p>You agree to indemnify, defend, and hold harmless MidMightBit Games, its officers, directors, employees, agents, and affiliates from and against any and all claims, damages, obligations, losses, liabilities, costs, and expenses arising from: (a) your use of the App; (b) your violation of these Terms; (c) your interaction with any third-party website, bounty sponsor, or platform; or (d) any submission, application, or action you take based on information displayed in the App.</p>
+
+        <h3>9. Termination</h3>
+        <p>We reserve the right to discontinue or modify the App at any time without notice. You may stop using the App at any time by uninstalling it. These Terms survive termination to the extent necessary.</p>
+
+        <h3>10. Governing Law &amp; Jurisdiction</h3>
+        <p>These Terms are governed by and construed in accordance with the laws of the State of Victoria, Australia. Any disputes arising under these Terms shall be subject to the exclusive jurisdiction of the courts of Victoria, Australia, except where mandatory consumer protection laws provide otherwise.</p>
+
+        <h3>11. Severability</h3>
+        <p>If any provision of these Terms is held to be invalid or unenforceable, the remaining provisions shall remain in full force and effect.</p>
+
+        <h3>12. Entire Agreement</h3>
+        <p>These Terms, together with the Privacy Policy, Disclaimer, Sanctions Policy, Copyright Notice, and Licence, constitute the entire agreement between you and MidMightBit Games regarding the App.</p>
+
+        <h3>13. Contact</h3>
+        <p>For questions about these Terms:<br>
+        Email: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- DISCLAIMER & RISK DISCLOSURE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="disclaimer">
+        <h2>Disclaimer &amp; Risk Disclosure</h2>
+
+        <div class="warning">
+            <p><strong>IMPORTANT:</strong> BountySeeker is provided strictly for novelty, informational, and entertainment purposes only. This App is NOT to be relied upon for any purpose whatsoever. All information displayed may be inaccurate, incomplete, outdated, misleading, or fraudulent.</p>
+        </div>
+
+        <h3>1. No Warranties or Guarantees</h3>
+        <p>We make no representations or warranties of any kind regarding the accuracy, completeness, reliability, legitimacy, timeliness, suitability, safety, or availability of any information displayed in this App, including but not limited to: bounty listings, reward amounts, deadlines, skill requirements, sponsor details, submission processes, project descriptions, bug bounty scopes, payout terms, or any other data.</p>
+
+        <h3>2. No Endorsement</h3>
+        <p>Display of any listing, sponsor, organisation, project, or link in the App does not constitute endorsement, recommendation, verification, validation, or affiliation of any kind. We have no relationship with and no control over any third-party source, website, platform, sponsor, or organisation referenced in the App. We do not verify the identity, legitimacy, or trustworthiness of any bounty sponsor or platform.</p>
+
+        <h3>3. Third-Party Content &amp; External Links</h3>
+        <p>All bounty data is automatically fetched from unaffiliated third-party APIs and websites. We have no editorial control over this content. External links lead to websites operated by third parties with their own terms, privacy policies, and risks. Accessing external links is entirely at your own risk. We are not responsible for the content, accuracy, safety, privacy practices, availability, or conduct of any external website.</p>
+
+        <h3>4. Cryptocurrency &amp; Digital Asset Risks</h3>
+        <p>Some bounty listings may involve cryptocurrency rewards or require interaction with blockchain protocols. Cryptocurrency and digital assets are highly volatile, speculative, and risky. Transactions on blockchain networks are irreversible. Smart contracts may contain bugs or vulnerabilities. You may lose some or all of your funds. This App does NOT provide any financial, investment, tax, or legal advice. You should consult qualified professionals before engaging with any cryptocurrency-related opportunity.</p>
+
+        <h3>5. Bug Bounty &amp; Security Research Risks</h3>
+        <p>Some listings (particularly from Immunefi and GitHub) relate to security research and bug bounty programmes. Security research carries legal risk. Unauthorised access to computer systems is illegal in most jurisdictions regardless of intent. Always ensure you have explicit, written authorisation before testing any system. Review and comply with each programme's rules, scope, and responsible disclosure policy. We accept no responsibility for any legal consequences arising from security research activities.</p>
+
+        <h3>6. Employment &amp; Contract Risks</h3>
+        <p>Bounty listings may constitute freelance work, independent contractor engagements, or other work arrangements. We are not an employer, employment agency, or intermediary. We do not verify that bounty sponsors will pay rewards, honour commitments, or comply with applicable employment or contract law. You are solely responsible for understanding and complying with applicable tax, employment, and contract laws in your jurisdiction.</p>
+
+        <h3>7. Fraud &amp; Scam Risk</h3>
+        <p>Some listings may be fraudulent, misleading, or scams. We cannot and do not verify the legitimacy of any listing. Exercise extreme caution. Never send cryptocurrency, provide private keys, share personal financial information, or make upfront payments in response to any listing. If something seems too good to be true, it probably is.</p>
+
+        <h3>8. No Financial or Legal Advice</h3>
+        <p>Nothing in this App constitutes financial, legal, tax, investment, employment, or professional advice of any kind. All information is provided for novelty and informational purposes only. Consult qualified professionals before making any decisions based on information in this App.</p>
+
+        <h3>9. Assumption of Risk</h3>
+        <p>By using BountySeeker, you acknowledge and accept that: (a) all information is provided as-is for novelty and entertainment only; (b) it is not to be relied upon for any purpose; (c) you assume full and sole responsibility for your own decisions, actions, and any consequences thereof; (d) you will independently verify all information directly with the original source before taking any action; (e) you release us from all liability arising from your use of the App.</p>
+
+        <h3>10. Limitation of Liability</h3>
+        <p>To the maximum extent permitted by applicable law, we expressly disclaim all liability for any direct, indirect, incidental, consequential, special, punitive, or exemplary loss, damage, harm, injury, cost, or expense of any kind arising from or in connection with: your use of or inability to use the App; reliance on any information displayed; any submission, application, transaction, or action taken based on information in the App; any interaction with third-party websites, sponsors, or organisations; or any inaccuracy, error, omission, delay, or fraud in any listing or data.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- SANCTIONS & RESTRICTED REGIONS -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="sanctions">
+        <h2>Sanctions &amp; Restricted Regions</h2>
+        <p>BountySeeker complies with international sanctions regulations including those administered by:</p>
+        <ul>
+            <li><strong>OFAC</strong> — U.S. Office of Foreign Assets Control (U.S. Department of the Treasury)</li>
+            <li><strong>EU</strong> — European Union restrictive measures</li>
+            <li><strong>UK</strong> — His Majesty's Treasury (HMT) financial sanctions</li>
+            <li><strong>Australia</strong> — Department of Foreign Affairs and Trade (DFAT) consolidated sanctions list, Autonomous Sanctions Act 2011</li>
+            <li><strong>UN</strong> — United Nations Security Council consolidated sanctions</li>
+        </ul>
+
+        <h3>Restricted Regions</h3>
+        <p>The App is not available in the following jurisdictions due to comprehensive international sanctions and/or regulatory restrictions:</p>
+        <ul>
+            <li><strong>Comprehensively sanctioned:</strong> Cuba (CU), Iran (IR), North Korea (KP), Syria (SY), Russia (RU)</li>
+            <li><strong>Sanctions/restrictions:</strong> Afghanistan (AF), Belarus (BY), Myanmar (MM), Venezuela (VE), Zimbabwe (ZW)</li>
+            <li><strong>Conflict/instability:</strong> Sudan (SD), South Sudan (SS), Somalia (SO), Yemen (YE), Libya (LY), Democratic Republic of the Congo (CD), Central African Republic (CF), Lebanon (LB), Mali (ML), Haiti (HT)</li>
+        </ul>
+
+        <h3>Screening Methods</h3>
+        <p>The App performs multi-layer geographic screening using: SIM card country, mobile network country, device GPS/network location (if permission granted), device locale, and timezone mapping. If the App cannot determine your region, access is allowed by default.</p>
+
+        <h3>Crimea, Donetsk &amp; Luhansk</h3>
+        <p>Users in Russian-occupied regions of Ukraine (Crimea, Donetsk, Luhansk) may be blocked under Russian timezone detection. These regions are subject to specific OFAC and EU sanctions.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- COPYRIGHT NOTICE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="copyright">
+        <h2>Copyright Notice</h2>
+        <p>&copy; 2025 MidMightBit Games. All rights reserved.</p>
+
+        <h3>Application</h3>
+        <p>The BountySeeker application, including its original source code, user interface design, graphics, and branding, is the property of MidMightBit Games and is protected by applicable copyright and intellectual property laws.</p>
+
+        <h3>Third-Party Trademarks</h3>
+        <ul>
+            <li><strong>Solana</strong> is a trademark of the Solana Foundation.</li>
+            <li><strong>Seeker</strong> and <strong>Saga</strong> are trademarks of Solana Mobile Inc.</li>
+            <li><strong>Superteam Earn</strong> is a trademark of Superteam Foundation.</li>
+            <li><strong>Gibwork</strong> is a trademark of its respective owners.</li>
+            <li><strong>Immunefi</strong> is a trademark of Immunefi AG.</li>
+            <li><strong>GitHub</strong> is a trademark of GitHub, Inc. (a subsidiary of Microsoft Corporation).</li>
+            <li><strong>Android</strong> is a trademark of Google LLC.</li>
+        </ul>
+        <p>All third-party trademarks referenced in this App are the property of their respective owners. Use of these trademarks does not imply endorsement, affiliation, or sponsorship.</p>
+
+        <h3>Data Source Attribution</h3>
+        <p>Bounty listing data displayed in the App is sourced from publicly available third-party APIs and remains the intellectual property of the respective platforms and content creators. BountySeeker aggregates this data for informational and novelty purposes under fair use / fair dealing principles.</p>
+
+        <h3>DMCA / Copyright Complaints</h3>
+        <p>If you believe any content displayed in the App infringes your copyright, please contact us at <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a> with: (a) identification of the copyrighted work; (b) identification of the infringing material; (c) your contact information; (d) a statement of good faith belief; and (e) a statement under penalty of perjury that the information is accurate.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- LICENCE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="licence">
+        <h2>Licence</h2>
+
+        <h3>Application Licence</h3>
+        <p>BountySeeker is proprietary software. You are granted a limited, non-exclusive, non-transferable, revocable licence to use the App on your personal device for personal, non-commercial use, subject to these Terms and applicable law. You may not: redistribute, sublicense, sell, or commercially exploit the App; reverse-engineer, decompile, or disassemble the App except as permitted by applicable law (including the EU Software Directive); or remove or alter any proprietary notices.</p>
+
+        <h3>Open Source Attributions</h3>
+        <p>BountySeeker uses the following open-source libraries and components:</p>
+        <ul>
+            <li><strong>AndroidX Libraries</strong> (Core, Compose, Navigation, Lifecycle, DataStore, WorkManager, Security-Crypto) — Apache License 2.0</li>
+            <li><strong>Jetpack Compose</strong> — Apache License 2.0</li>
+            <li><strong>Kotlin &amp; Kotlin Coroutines</strong> — Apache License 2.0</li>
+            <li><strong>Mobile Wallet Adapter (MWA)</strong> by Solana Mobile — Apache License 2.0</li>
+            <li><strong>Seeker Verify (seeker-verify)</strong> by AarDappvark — Apache License 2.0</li>
+            <li><strong>Google Tink</strong> — Apache License 2.0</li>
+            <li><strong>Material Design 3</strong> — Apache License 2.0</li>
+        </ul>
+
+        <h3>Apache License 2.0 (Summary)</h3>
+        <p>Licensed under the Apache License, Version 2.0 (the "License"); you may not use these components except in compliance with the License. You may obtain a copy of the License at <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank">https://www.apache.org/licenses/LICENSE-2.0</a>.</p>
+        <p>Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.</p>
+    </div>
+
+    <p style="text-align:center; color: var(--dim); font-size: 0.8rem; margin-top: 40px;">
+        BountySeeker by MidMightBit Games &bull; Melbourne, VIC, Australia &bull; <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a>
+    </p>
+</div>
+</body>
+</html>
