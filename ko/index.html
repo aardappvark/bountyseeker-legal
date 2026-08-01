@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BountySeeker — 법적 정보</title>
+    <style>
+        :root { --bg: #0a0a0f; --card: #14141f; --purple: #9945FF; --green: #14F195; --text: #e0e0e0; --dim: #888; --border: #2a2a3a; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; padding: 0 16px; }
+        .container { max-width: 800px; margin: 0 auto; padding: 40px 0 80px; }
+        h1 { color: var(--purple); font-size: 2rem; margin-bottom: 8px; }
+        h2 { color: var(--green); font-size: 1.4rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+        h3 { color: var(--purple); font-size: 1.1rem; margin: 20px 0 8px; }
+        p, li { color: var(--text); margin-bottom: 12px; }
+        ul, ol { padding-left: 24px; margin-bottom: 16px; }
+        a { color: var(--purple); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .subtitle { color: var(--dim); font-size: 0.9rem; margin-bottom: 24px; }
+        .nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0; }
+        .nav a { background: var(--card); padding: 8px 16px; border-radius: 8px; border: 1px solid var(--border); font-size: 0.85rem; }
+        .nav a:hover { border-color: var(--purple); }
+        .section { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin-bottom: 24px; }
+        .effective { color: var(--dim); font-size: 0.8rem; font-style: italic; }
+        .warning { background: #2a1a1a; border: 1px solid #ff4444; border-radius: 8px; padding: 16px; margin: 16px 0; }
+        .warning p { color: #ff8888; }
+        code { background: var(--card); padding: 2px 6px; border-radius: 4px; font-size: 0.85em; }
+        .langswitch { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 8px; }
+        .langswitch a { background: var(--card); padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border); font-size: 0.78rem; color: var(--dim); }
+        .langswitch a:hover { border-color: var(--purple); color: var(--text); }
+        .langswitch a.active { border-color: var(--purple); color: var(--purple); font-weight: 600; }
+        .notice { background: #13212e; border: 1px solid #2f6f8f; border-radius: 8px; padding: 12px 16px; margin: 16px 0; font-size: 0.9rem; }
+        .notice a { color: var(--green); }
+        html[dir=rtl] body { direction: rtl; }
+        html[dir=rtl] ul, html[dir=rtl] ol { padding-left: 0; padding-right: 24px; }
+        @media (max-width: 600px) { h1 { font-size: 1.5rem; } h2 { font-size: 1.2rem; } .section { padding: 16px; } }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>BountySeeker</h1>
+    <p class="subtitle">법적 정보 &amp; 정책</p>
+    <p class="effective">발효일: February 17, 2025 | 최종 업데이트: August 1, 2026</p>
+
+        <nav class="langswitch" aria-label="Language">
+        <a href="/bountyseeker-legal/">English</a>
+        <a href="/bountyseeker-legal/es/">Español</a>
+        <a href="/bountyseeker-legal/pt-BR/">Português</a>
+        <a href="/bountyseeker-legal/fr/">Français</a>
+        <a href="/bountyseeker-legal/it/">Italiano</a>
+        <a href="/bountyseeker-legal/ro/">Română</a>
+        <a href="/bountyseeker-legal/de/">Deutsch</a>
+        <a href="/bountyseeker-legal/nl/">Nederlands</a>
+        <a href="/bountyseeker-legal/sv/">Svenska</a>
+        <a href="/bountyseeker-legal/hu/">Magyar</a>
+        <a href="/bountyseeker-legal/fil/">Filipino</a>
+        <a href="/bountyseeker-legal/ru/">Русский</a>
+        <a href="/bountyseeker-legal/uk/">Українська</a>
+        <a href="/bountyseeker-legal/pl/">Polski</a>
+        <a href="/bountyseeker-legal/cs/">Čeština</a>
+        <a href="/bountyseeker-legal/el/">Ελληνικά</a>
+        <a href="/bountyseeker-legal/ja/">日本語</a>
+        <a href="/bountyseeker-legal/ko/" class="active">한국어</a>
+        <a href="/bountyseeker-legal/zh-CN/">简体中文</a>
+        <a href="/bountyseeker-legal/zh-TW/">繁體中文</a>
+        <a href="/bountyseeker-legal/vi/">Tiếng Việt</a>
+        <a href="/bountyseeker-legal/th/">ไทย</a>
+        <a href="/bountyseeker-legal/hi/">हिन्दी</a>
+        <a href="/bountyseeker-legal/bn/">বাংলা</a>
+        <a href="/bountyseeker-legal/ur/">اردو</a>
+        <a href="/bountyseeker-legal/ar/">العربية</a>
+        <a href="/bountyseeker-legal/id/">Bahasa Indonesia</a>
+        <a href="/bountyseeker-legal/tr/">Türkçe</a>
+    </nav>
+    <div class="notice"><p>편의를 위한 비공식 번역입니다. 내용에 차이가 있는 경우 영어본이 정본이며 법적 효력을 갖습니다. <a href="/bountyseeker-legal/">English</a></p></div>
+<nav class="nav">
+        <a href="#privacy">개인정보처리방침</a>
+        <a href="#terms">이용약관</a>
+        <a href="#payments">Pro &amp; 결제</a>
+        <a href="#disclaimer">면책조항 &amp; 위험 고지</a>
+        <a href="#sanctions">제재 &amp; 지역</a>
+        <a href="#copyright">저작권</a>
+        <a href="#licence">라이선스</a>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- PRIVACY POLICY -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="privacy">
+        <h2>개인정보처리방침</h2>
+        <p>BountySeeker("본 앱", "당사", "우리")는 호주 빅토리아주 멜버른에 소재한 ABN 보유 사업자인 MidMightBit Games가 개발하였습니다. 당사는 Australian Privacy Act 1988, General Data Protection Regulation (GDPR)(EU/UK), California Consumer Privacy Act (CCPA)/California Privacy Rights Act (CPRA), Act on the Protection of Personal Information (APPI)(일본), Personal Information Protection Act (PIPA)(대한민국), Personal Data Protection Act (PDPA)(싱가포르)를 준수하여 귀하의 개인정보를 보호하기 위해 노력합니다.</p>
+
+        <h3>1. 당사가 수집하는 정보</h3>
+        <p><strong>귀하가 직접 제공하는 정보:</strong></p>
+        <ul>
+            <li><strong>지갑 공개키:</strong> Sign In With Solana (SIWS)를 통해 로그인하면, 귀하의 Solana 지갑 공개 주소는 암호화된 저장소(EncryptedSharedPreferences)에 귀하의 기기에만 로컬로 저장됩니다. 이 공개키는 온체인 조회를 통해 Seeker Genesis Token (SGT) 보유 여부를 확인하는 목적으로만 사용됩니다.</li>
+            <li><strong>스킬 설정:</strong> 귀하가 선택한 스킬 카테고리 및 맞춤 태그는 Android DataStore를 이용하여 귀하의 기기에 로컬로 저장됩니다.</li>
+            <li><strong>알림 설정:</strong> 귀하가 선택한 확인 주기, 소스 전환 설정, RSS 피드 URL은 귀하의 기기에 로컬로 저장됩니다.</li>
+        </ul>
+        <p><strong>자동으로 수집되는 정보:</strong></p>
+        <ul>
+            <li><strong>대략적인 위치(지역 정보만 해당):</strong> 선택적 ACCESS_COARSE_LOCATION 권한을 허용하시면, 당사는 제재/규제 준수 심사만을 목적으로 귀하의 국가 코드를 감지합니다. 이 데이터는 단 한 번의 확인 이외에는 저장, 전송, 기록되지 않습니다. 위치 권한이 허용되지 않은 경우, 당사는 SIM 국가, 네트워크 국가, 기기 로케일 또는 시간대로 대체하며, 이 중 어느 것도 기기 밖으로 전송되지 않습니다.</li>
+            <li><strong>익명 이용 분석:</strong> 본 앱은 익명의 집계된 이용 이벤트(예: 앱 실행, 온보딩 완료, 지갑 연결, 바운티 새로고침, 바운티 열람, Pro 구매 등)를 당사가 운영하는 분석 엔드포인트로 전송합니다. 각 이벤트는 네트워크 에지에서 두 자리 국가 코드와 날짜로 축소되어, 집계 건수로만 저장됩니다. 지갑 주소, IP 주소, 기기 식별자, 이름 또는 그 밖의 개인 데이터는 이벤트에 저장되거나 연결되지 않습니다. 이 분석 데이터에는 귀하 또는 귀하의 기기를 식별할 수 있는 정보가 전혀 포함되어 있지 않으며, 광고 목적으로 사용되거나 제3자에게 판매되는 일은 결코 없습니다. 어떤 이벤트도 식별자와 연결되어 있지 않으므로, 귀하에 관하여 조회하거나 삭제할 정보 자체가 존재하지 않습니다. 본 앱을 삭제하면 모든 전송이 중단됩니다. 분석 처리업체에 관해서는 제4항을 참조하십시오.</li>
+        </ul>
+        <p><strong>당사가 수집하지 않는 정보:</strong></p>
+        <ul>
+            <li>당사는 귀하의 이름, 이메일 주소, 전화번호, IP 주소 또는 그 밖의 개인식별정보(PII)를 수집하지 않습니다.</li>
+            <li>당사는 광고 SDK, 앱 간 추적기, 행동 프로파일링 라이브러리 또는 제3자 데이터 브로커 서비스를 일체 사용하지 않습니다. 당사가 수집하는 유일한 분석 데이터는 위에서 설명한 익명의 집계된 국가·일자별 이벤트 건수뿐이며, 여기에는 개인 데이터가 포함되어 있지 않습니다.</li>
+            <li>당사는 귀하의 개인키, 시드 문구 또는 지갑 잔액을 수집하거나 열람하지 않습니다.</li>
+            <li>당사는 어떠한 서버에도 사용자 계정이나 프로필을 생성하지 않습니다.</li>
+            <li>당사는 기기 식별자(IMEI, Android ID, 광고 ID 등)를 수집하지 않습니다.</li>
+        </ul>
+
+        <h3>2. 정보의 이용 방법</h3>
+        <ul>
+            <li><strong>지갑 공개키:</strong> Solana RPC(읽기 전용 온체인 조회)를 통해 SGT 보유 여부를 확인하기 위해 사용합니다.</li>
+            <li><strong>스킬 설정:</strong> 바운티 목록을 귀하의 스킬과 매칭하기 위해 사용하며, 이 과정은 전적으로 기기 내에서 이루어집니다.</li>
+            <li><strong>지역 데이터:</strong> 제재 대상 지역으로부터의 접근을 차단하여 국제 제재 규정을 준수하기 위해 사용합니다.</li>
+        </ul>
+
+        <h3>3. 데이터 저장 &amp; 보안</h3>
+        <p>모든 개인 데이터 및 이용자를 식별할 수 있는 데이터는 오로지 귀하의 기기에만 저장됩니다. 귀하의 기기에서 당사가 운영하는 서비스로 전송되는 유일한 정보는 제1항에서 설명한 익명의 집계된 분석 데이터(개인 데이터를 포함하지 않는 국가·일자별 이벤트 건수)뿐입니다. 지갑 데이터는 Android Keystore 및 Google Tink를 기반으로 하는 Android의 EncryptedSharedPreferences를 사용하여 암호화됩니다. 설정 정보는 Android DataStore(암호화되지 않으며, 기기 내에서만 저장)에 저장됩니다. 익명 분석 엔드포인트를 제외하고, 당사는 어떠한 사용자 데이터베이스나 클라우드 저장소도 운영하지 않으며, 사용자 계정도 운영하지 않고, 귀하에 관한 개인 데이터도 전혀 보유하지 않습니다.</p>
+
+        <h3>4. 제3자 서비스 &amp; 데이터 공유</h3>
+        <p>당사는 귀하의 개인 데이터를 제3자의 자체적인 목적을 위해 판매, 대여, 거래 또는 공유하지 않습니다. 본 앱은 공개적으로 이용 가능한 바운티 목록을 가져오기 위해 다음의 제3자 API에 읽기 전용 HTTP 요청을 전송합니다.</p>
+        <ul>
+            <li>Superteam Earn(superteam.fun) — Solana 생태계 바운티</li>
+            <li>Gibwork(api.gib.work) — Solana 네이티브 작업</li>
+            <li>GitHub API(api.github.com) — 오픈소스 바운티 이슈</li>
+            <li>Immunefi 비공식 미러(raw.githubusercontent.com) — 버그 바운티 프로그램</li>
+            <li>Sherlock(audits.sherlock.xyz) — 스마트 컨트랙트 감사 콘테스트</li>
+            <li>Solana RPC(api.mainnet-beta.solana.com) — SGT 온체인 검증, Pro 자격 조회 및 결제 브로드캐스트</li>
+        </ul>
+        <p>이러한 바운티 목록 요청은 인증이 필요 없는 읽기 전용 요청이며, 어떠한 사용자 데이터도 전송하지 않습니다. 요청되는 것은 공개적으로 이용 가능한 URL뿐입니다. 각 제3자 서비스는 자체 개인정보처리방침을 두고 있으며, 당사는 귀하가 이를 확인하실 것을 권장합니다.</p>
+        <p><strong>분석 처리업체:</strong> 제1항에서 설명한 익명의 집계된 이용 분석 데이터는 당사가 Cloudflare Workers상에서 운영하는 엔드포인트(<code>bountyseeker-analytics.aardappvark.workers.dev</code>)로 전송됩니다. Cloudflare는 당사의 인프라 제공업체로서, 네트워크 에지에서 각 요청을 처리하여 국가 코드를 도출합니다. 개인 데이터, 지갑 주소 또는 IP 주소는 보관되지 않습니다. Cloudflare의 에지 트래픽 처리는 Cloudflare 자체의 개인정보처리방침에 따릅니다.</p>
+        <p><strong>온체인 결제:</strong> 귀하가 Pro를 구매하는 경우, 해당 결제는 귀하 본인의 지갑에서 개발자의 공개 주소로 직접 전송되는 표준 Solana 블록체인 거래입니다. 이는 분산되어 있으며 당사의 통제를 벗어난 Solana 원장에 영구적이고 공개적으로 기록됩니다. 이 거래는 비수탁형(non-custodial)이며 — 당사는 귀하의 자금을 결코 수령, 보유, 접근하지 않습니다 — 추가적인 개인 데이터를 수반하지 않습니다. 전체 약관은 <a href="#payments">Pro 구매 &amp; 결제</a> 항목을 참조하십시오.</a> section for full terms.</p>
+
+        <h3>5. 아동의 개인정보 보호(COPPA / 연령 제한)</h3>
+        <p>BountySeeker는 만 18세 미만인 자의 이용을 목적으로 하지 않습니다. 당사는 만 18세 미만 아동으로부터 고의로 개인정보를 수집하지 않습니다. 본 앱은 암호화폐 바운티 목록 및 지갑 기술과의 상호작용을 수반하며, 이는 미성년자에게 적합하지 않습니다. 만 18세 미만인 경우 본 앱을 이용해서는 안 됩니다. 이용자가 만 18세 미만임을 당사가 인지한 경우, 당사는 해당 이용자와 관련된 데이터를 삭제하기 위한 조치를 취합니다.</p>
+
+        <h3>6. 귀하의 권리</h3>
+        <p>모든 데이터가 귀하의 기기에만 로컬로 저장되며 당사가 이에 접근할 수 없으므로:</p>
+        <ul>
+            <li><strong>접근권 &amp; 이동권:</strong> 귀하의 데이터는 이미 귀하의 기기 내에서 귀하가 직접 보유하고 있습니다.</li>
+            <li><strong>삭제권:</strong> 본 앱을 삭제하거나 앱 데이터를 지우면 저장된 모든 정보가 영구적으로 삭제됩니다. 설정 메뉴에서 지갑 연결을 해제하여 지갑 데이터를 제거할 수도 있습니다.</li>
+            <li><strong>정정권:</strong> 귀하는 언제든지 본 앱 내에서 스킬 프로필 및 각종 설정을 수정할 수 있습니다.</li>
+            <li><strong>이의제기 / 처리 제한권:</strong> 귀하는 언제든지 특정 바운티 소스나 알림을 비활성화할 수 있습니다.</li>
+            <li><strong>GDPR 정보주체 청구:</strong> EU/UK 거주자는 <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a>로 당사에 연락하실 수 있습니다. 다만 당사는 어떠한 데이터도 보유하고 있지 않으므로, 삭제는 본 앱을 삭제하는 것으로 이루어집니다.</a>. However, as we hold no data on our side, deletion is achieved by uninstalling the App.</li>
+            <li><strong>CCPA/CPRA 청구:</strong> 캘리포니아 거주자: 당사는 개인정보를 판매하거나 공유하지 않습니다. 확인을 위한 문의는 <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a>로 연락하실 수 있습니다.</a>.</li>
+            <li><strong>Do Not Track:</strong> 본 앱은 웹사이트나 다른 앱을 넘나들며 이용자를 추적하지 않습니다. 당사는 어떠한 추적도 수행하지 않으므로 Do Not Track 신호를 기본적으로 존중합니다.</li>
+        </ul>
+
+        <h3>7. 데이터 보유 기간</h3>
+        <p>데이터는 본 앱이 설치되어 있는 동안에만 귀하의 기기에 보유됩니다. 본 앱을 삭제하면 모든 로컬 데이터가 영구적으로 삭제되고 모든 분석 데이터 전송이 중단됩니다. 제1항에서 설명한 익명의 집계된 분석 건수는 당사에서 집계된 형태로만 보유됩니다. 이는 식별자를 포함하지 않으므로 특정 개인 이용자에게 귀속되거나 그를 위해 삭제될 수 없습니다. 당사는 어떠한 서버에도 개인 데이터를 보유하지 않습니다.</p>
+
+        <h3>8. 국제 데이터 이전</h3>
+        <p>귀하의 개인 데이터는 귀하의 기기에만 남아 있으며 국제적으로 이전되지 않습니다. 제1항에서 설명한 익명 분석 데이터는 Cloudflare의 글로벌 네트워크 에지에서 처리되며 귀하의 거주 국가가 아닌 다른 국가에서 처리될 수 있으나, 여기에는 개인 데이터가 포함되어 있지 않습니다. 본 앱은 또한 제3자(GitHub, Superteam 등)가 운영하는 서버에 읽기 전용 API 요청을 전송하지만, 이러한 요청을 통해 사용자 데이터를 전송하지는 않습니다.</p>
+
+        <h3>9. 본 방침의 변경</h3>
+        <p>당사는 수시로 본 개인정보처리방침을 업데이트할 수 있습니다. 변경 사항은 상단의 "최종 업데이트" 날짜에 반영됩니다. 변경 이후에도 본 앱을 계속 이용하는 것은 업데이트된 방침에 동의하는 것으로 간주됩니다.</p>
+
+        <h3>10. 문의처</h3>
+        <p>개인정보 관련 문의 또는 정보주체 청구에 관하여:<br>
+        이메일: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a><br>
+        개발자: MidMightBit Games, Melbourne, VIC, Australia</a><br>
+        Developer: MidMightBit Games, Melbourne, VIC, Australia</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- TERMS OF SERVICE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="terms">
+        <h2>이용약관</h2>
+        <p>BountySeeker("본 앱")를 다운로드, 설치 또는 이용함으로써 귀하는 본 이용약관("본 약관")에 구속되는 것에 동의합니다. 본 약관에 동의하지 않는 경우 본 앱을 이용해서는 안 됩니다.</p>
+
+        <h3>1. 이용 자격</h3>
+        <p>본 앱을 이용하려면 만 18세 이상이어야 합니다. 본 앱을 이용함으로써 귀하는 자신이 만 18세 이상이며 본 약관을 체결할 법적 능력이 있음을 진술하고 보증합니다. 본 앱은 제재 대상 또는 이용 제한 지역에 소재한 자에게는 제공되지 않습니다(제재 &amp; 이용 제한 지역 항목 참조).</p>
+
+        <h3>2. 서비스의 성격</h3>
+        <p>BountySeeker는 제휴 관계가 없는 제3자 소스로부터 공개적으로 이용 가능한 바운티 및 작업 목록을 자동으로 집계하는 참신성 및 정보 제공 목적의 도구입니다. 본 앱은 오로지 정보 제공 및 오락 목적으로만 제공됩니다. 본 앱은 구인구직 사이트, 직업소개소, 인력파견 서비스, 채용 플랫폼, 금융 자문 서비스, 투자 플랫폼 또는 그 밖의 어떠한 형태의 중개자도 아닙니다. 당사는 귀하와 바운티 스폰서, 플랫폼 또는 제3자 간의 거래, 계약 또는 합의를 촉진, 중개, 조정하거나 이에 관여하지 않습니다.</p>
+        <p>본 앱은 <em>본 앱 내에서</em> 추가적인 파워 유저 기능을 잠금 해제하는 선택적인 1회성 앱 내 구매("Pro")를 제공합니다. 이 구매는 오로지 앱 기능에 관한 것으로, 위에서 설명한 바운티 목록의 정보 제공적·비중개적 성격을 변경하지 않으며, 고용, 대리 또는 중개 관계를 발생시키지도 않습니다. 전체 약관은 <a href="#payments">Pro 구매 &amp; 결제</a> 항목을 참조하십시오.</a> section for full terms.</p>
+
+        <h3>3. 보증의 부인</h3>
+        <p>본 앱은 명시적이든 묵시적이든, 법정이든 그 밖의 어떠한 형태이든 일체의 보증 없이 "있는 그대로" 및 "제공 가능한 범위 내에서" 제공됩니다. 적용 법률(Australian Consumer Law의 부속서 2에 해당하는 Competition and Consumer Act 2010 (Cth)을 포함하되 이에 한정되지 않음)에 의해 허용되는 최대한의 범위에서, 당사는 상품성, 특정 목적 적합성, 정확성, 완전성, 신뢰성, 이용 가능성, 적시성, 비침해성 및 권원에 관한 보증을 포함하되 이에 한정되지 않는 일체의 보증을 부인합니다.</p>
+        <p>본 약관의 어떠한 내용도 Australian Consumer Law 또는 합의에 의해 배제, 제한 또는 변경될 수 없는 그 밖의 적용 가능한 강행적 소비자 보호 법률에 의해 부여되는 소비자 보증, 권리 또는 구제 수단을 배제, 제한 또는 변경하지 않습니다.</p>
+
+        <h3>4. 책임의 제한</h3>
+        <p>적용 법률에 의해 허용되는 최대한의 범위에서, 당사는 본 앱의 이용 또는 이용 불능으로부터 발생하거나 이와 관련하여 발생하는 이익, 영업권, 데이터, 사업 기회 또는 그 밖의 무형 손실을 포함하되 이에 한정되지 않는 어떠한 직접적, 간접적, 부수적, 특별, 결과적, 징벌적 또는 본보기적 손해에 대해서도, 그러한 손해 발생 가능성을 당사가 통지받았던 경우라 할지라도 어떠한 경우에도 책임을 지지 않습니다.</p>
+        <p>적용 법률(Australian Consumer Law 등)에 따라 책임을 배제할 수 없는 경우, 모든 청구에 대한 당사의 귀하에 대한 총 책임은 (a) 청구 시점 직전 12개월 동안 귀하가 본 앱 및 앱 내 구매에 대해 당사에 지급한 총액, 또는 (b) AUD $50 중 더 큰 금액으로 제한됩니다. 본 앱의 핵심 기능은 무료로 다운로드 및 이용할 수 있으며, 선택적인 Pro 잠금 해제는 암호화폐로 결제하는 1회성 구매입니다(<a href="#payments">Pro 구매 &amp; 결제</a> 참조). Pro 결제는 개발자의 지갑으로 직접 온체인에서 이루어지며 취소 불가능하므로, 강행적 소비자 보증이 요구하는 경우를 제외하고는 환불이 제공되지 않습니다.</a>). Because Pro payments are made on-chain directly to the developer's wallet and are irreversible, no refund is available except where a mandatory consumer guarantee requires one.</p>
+
+        <h3>5. 제3자 콘텐츠 &amp; 링크</h3>
+        <p>본 앱은 당사가 소유하거나 통제하지 않는 제3자 웹사이트 및 서비스의 콘텐츠를 표시하고 이에 대한 링크를 제공합니다. 당사는 어떠한 제3자 웹사이트나 서비스의 콘텐츠, 정확성, 개인정보처리방침, 관행 또는 이용 가능성에 대해서도 통제권이 없으며 어떠한 책임도 지지 않습니다. 귀하는 본 앱을 통해 접근한 제3자 콘텐츠, 웹사이트 또는 서비스의 이용 또는 신뢰로 인해 발생하는 어떠한 손해나 손실에 대해서도 당사가 책임을 지지 않는다는 점을 인지하고 이에 동의합니다.</p>
+
+        <h3>6. 지적재산권</h3>
+        <p>BountySeeker 앱과 그 원본 소스 코드, 디자인 및 브랜딩은 MidMightBit Games의 소유입니다. 바운티 목록 데이터는 각 제3자 플랫폼으로부터 제공되며 해당 플랫폼의 소유로 남습니다. Solana, Seeker 및 관련 상표는 각각 Solana Foundation 및 Solana Mobile Inc.의 소유입니다.</p>
+
+        <h3>7. 허용되는 이용</h3>
+        <p>귀하는 다음 행위를 하지 않을 것에 동의합니다. (a) 본 앱을 불법적인 목적으로 이용하는 행위, (b) 적용 법률에 의해 허용되는 경우를 제외하고 본 앱을 리버스 엔지니어링, 디컴파일 또는 수정하려는 시도, (c) 본 앱을 이용하여 악성 콘텐츠를 전송하는 행위, (d) 본 앱을 손상, 무력화 또는 저해시키거나 다른 당사자의 이용을 방해할 수 있는 방식으로 본 앱을 이용하는 행위, (e) 통상적인 이용 범위를 초과하여 자동화된 시스템을 이용하여 본 앱으로부터 데이터를 스크래핑하거나 추출하는 행위.</p>
+
+        <h3>8. 면책보상</h3>
+        <p>귀하는 다음으로부터 발생하는 모든 청구, 손해, 채무, 손실, 책임, 비용 및 경비에 대해 MidMightBit Games 및 그 임원, 이사, 직원, 대리인 및 계열사에게 면책보상을 제공하고, 이를 방어하며, 이들에게 손해가 미치지 않도록 할 것에 동의합니다. (a) 귀하의 본 앱 이용, (b) 귀하의 본 약관 위반, (c) 귀하와 제3자 웹사이트, 바운티 스폰서 또는 플랫폼 간의 상호작용, 또는 (d) 본 앱에 표시된 정보에 근거하여 귀하가 행한 제출, 신청 또는 조치.</p>
+
+        <h3>9. 종료</h3>
+        <p>당사는 사전 통지 없이 언제든지 본 앱의 제공을 중단하거나 변경할 권리를 보유합니다. 귀하는 본 앱을 삭제함으로써 언제든지 이용을 중단할 수 있습니다. 본 약관은 필요한 범위 내에서 종료 후에도 효력을 유지합니다.</p>
+
+        <h3>10. 준거법 &amp; 관할</h3>
+        <p>본 약관은 호주 빅토리아주 법률의 적용을 받으며 이에 따라 해석됩니다. 강행적 소비자 보호 법률이 달리 정하는 경우를 제외하고, 본 약관에 따라 발생하는 모든 분쟁은 호주 빅토리아주 법원의 전속 관할에 따릅니다.</p>
+
+        <h3>11. 분리 가능성</h3>
+        <p>본 약관의 어느 조항이 무효이거나 집행 불가능한 것으로 판단되더라도, 나머지 조항은 완전한 효력을 유지합니다.</p>
+
+        <h3>12. 완전 합의</h3>
+        <p>본 약관은 개인정보처리방침, Pro 구매 &amp; 결제 약관, 면책조항, 제재 정책, 저작권 고지 및 라이선스와 함께, 본 앱에 관한 귀하와 MidMightBit Games 간의 완전한 합의를 구성합니다.</p>
+
+        <h3>13. 문의처</h3>
+        <p>본 약관에 관한 문의:<br>
+        이메일: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></a></p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- PRO PURCHASES & PAYMENTS -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="payments">
+        <h2>Pro 구매 &amp; 결제</h2>
+        <p>핵심 바운티 레이더 기능은 영구적으로 무료로 이용할 수 있습니다. "Pro"는 본 앱 내에서 추가적인 파워 유저 기능—추가 바운티 소스(Gibwork, Immunefi, Sherlock 등), 무제한 맞춤 RSS 피드, 더 빈번한 백그라운드 확인, 고급 정렬 및 필터링 기능—을 1회성으로 잠금 해제하는 선택적 기능입니다. Pro 구매는 전적으로 선택 사항이며 무료 기능을 이용하는 데 결코 필요하지 않습니다.</p>
+
+        <h3>1. 가격 &amp; 결제 방법</h3>
+        <p>Pro는 귀하 본인의 Solana 지갑에서 개발자의 공개 지갑 주소로 고정된 금액의 SOL 또는 SKR을 직접 지급함으로써 구매합니다. 결제는 Solana 블록체인상에서 이루어지며 <strong>비수탁형(non-custodial)</strong>입니다 — 본 앱 및 MidMightBit Games는 어떠한 시점에도 귀하의 자금이나 개인키를 수령, 보유 또는 접근하지 않습니다. 가격은 고정된 수량의 토큰으로 정해져 있으며, 어떠한 법정통화에도 <strong>연동되어 있지 않으며</strong>, 법정통화 환산 가치는 해당 토큰의 시장 가격에 따라 변동합니다.</p>
+
+        <h3>2. 네트워크 수수료</h3>
+        <p>모든 블록체인 네트워크(가스) 수수료는 Solana 네트워크에 의해 결정되며, Pro 가격과는 별개이고, 귀하가 부담합니다.</p>
+
+        <h3>3. 최종성 — 환불 불가</h3>
+        <div class="warning">
+            <p><strong>블록체인 거래는 최종적이며 취소가 불가능합니다.</strong> 결제가 Solana 네트워크에 제출되면, 당사를 포함한 그 누구도 이를 되돌리거나, 취소하거나, 환불하거나, 지급을 거절할 수 없습니다. 거래에 서명하기 전에 반드시 구매 의사를 확인하시기 바랍니다.</p>
+        </div>
+        <p>법률이 허용하는 최대한의 범위에서, 모든 Pro 구매는 환불되지 않습니다. 본 항의 어떠한 내용도 Australian Consumer Law 또는 그 밖의 적용 가능한 강행적 소비자 보호 법률에 따라 배제할 수 없는 소비자 보증 또는 구제 수단을 배제, 제한 또는 변경하지 않으며, 해당 법률이 구제 수단을 요구하는 경우 당사는 이를 준수합니다.</p>
+
+        <h3>4. 복원 &amp; 기기 이전</h3>
+        <p>귀하의 Pro 잠금 해제는 결제한 지갑에 연결되어 있으며 온체인에 기록됩니다. 어떠한 기기에서든 동일한 지갑을 다시 연결하고 설정 메뉴에서 <strong>복원</strong>을 탭하면 추가 비용 없이 다시 잠금 해제할 수 있습니다 — 본 앱은 공개된 Solana 원장을 조회하여 귀하의 자격을 확인합니다. 잠금 해제 상태는 로컬에도 저장되며, Android 백업을 통해 재설치 후에도 유지될 수 있으나, 블록체인 기록이 최종적인 근거로 남습니다. Seeker Genesis Token (SGT) 보유자는 Pro를 무료로 제공받습니다.</p>
+
+        <h3>5. 이용 자격 &amp; 제공 가능 여부</h3>
+        <p><a href="#sanctions">제재 &amp; 이용 제한 지역</a> 항목에 나열된 제재 대상 또는 이용 제한 지역에서는 Pro 구매를 이용할 수 없습니다. 귀하는 해당 토큰을 구매하고 보유하는 것이 귀하의 관할 지역에서 적법한지 확인할 책임이 있습니다.</a> section. You are responsible for ensuring that purchasing and holding the relevant tokens is lawful in your jurisdiction.</p>
+
+        <h3>6. 금융 자문에 해당하지 않음</h3>
+        <p>본 앱 또는 본 약관의 어떠한 내용도 금융, 투자 또는 세무 자문에 해당하지 않습니다. 토큰 가치는 변동성이 크며 상승할 수도 하락할 수도 있습니다. 귀하는 구매를 위한 토큰의 취득, 보유 또는 이용으로부터 발생하는 모든 세금에 대해 단독으로 책임을 집니다.</p>
+
+        <h3>7. 기능 변경</h3>
+        <p>당사는 시간이 지남에 따라 Pro에 포함되는 구체적인 기능을 추가, 변경 또는 제거할 수 있습니다. 당사는 귀하가 이미 대가를 지급하고 획득한 Pro 잠금 해제를 취소하지 않으며, 핵심 바운티 레이더 기능은 계속 무료로 유지됩니다.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- DISCLAIMER & RISK DISCLOSURE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="disclaimer">
+        <h2>면책조항 &amp; 위험 고지</h2>
+
+        <div class="warning">
+            <p><strong>중요:</strong> BountySeeker는 오로지 참신성, 정보 제공 및 오락 목적으로만 제공됩니다. 본 앱은 어떠한 목적으로도 신뢰의 근거로 삼아서는 안 됩니다. 표시되는 모든 정보는 부정확하거나, 불완전하거나, 오래되었거나, 오해의 소지가 있거나, 허위일 수 있습니다.</p>
+        </div>
+
+        <h3>1. 보증 또는 보장의 부재</h3>
+        <p>당사는 바운티 목록, 보상 금액, 마감일, 필요 스킬, 스폰서 세부 정보, 제출 절차, 프로젝트 설명, 버그 바운티 범위, 지급 조건 또는 그 밖의 데이터를 포함하되 이에 한정되지 않는, 본 앱에 표시되는 어떠한 정보의 정확성, 완전성, 신뢰성, 적법성, 적시성, 적합성, 안전성 또는 이용 가능성에 관하여 어떠한 진술이나 보증도 하지 않습니다.</p>
+
+        <h3>2. 추천으로 간주되지 않음</h3>
+        <p>본 앱 내 목록, 스폰서, 단체, 프로젝트 또는 링크의 표시는 어떠한 형태의 승인, 추천, 검증, 확인 또는 제휴 관계도 구성하지 않습니다. 당사는 본 앱에서 언급되는 제3자 소스, 웹사이트, 플랫폼, 스폰서 또는 단체와 어떠한 관계도 없으며 이를 통제하지도 않습니다. 당사는 어떠한 바운티 스폰서나 플랫폼의 신원, 적법성 또는 신뢰성도 검증하지 않습니다.</p>
+
+        <h3>3. 제3자 콘텐츠 &amp; 외부 링크</h3>
+        <p>모든 바운티 데이터는 제휴 관계가 없는 제3자 API 및 웹사이트로부터 자동으로 가져온 것입니다. 당사는 이러한 콘텐츠에 대해 편집상의 통제권이 없습니다. 외부 링크는 각자의 약관, 개인정보처리방침 및 위험을 가진 제3자가 운영하는 웹사이트로 연결됩니다. 외부 링크에 접근하는 것은 전적으로 귀하 자신의 책임입니다. 당사는 어떠한 외부 웹사이트의 콘텐츠, 정확성, 안전성, 개인정보 처리 관행, 이용 가능성 또는 운영에 대해서도 책임을 지지 않습니다.</p>
+
+        <h3>4. 암호화폐 &amp; 디지털 자산 위험</h3>
+        <p>일부 바운티 목록은 암호화폐 보상을 수반하거나 블록체인 프로토콜과의 상호작용을 요구할 수 있습니다. 암호화폐 및 디지털 자산은 변동성이 매우 크고 투기적이며 위험합니다. 블록체인 네트워크상의 거래는 취소가 불가능합니다. 스마트 컨트랙트에는 버그나 취약점이 포함되어 있을 수 있습니다. 귀하는 자금의 일부 또는 전부를 잃을 수 있습니다. 본 앱은 어떠한 금융, 투자, 세무 또는 법률 자문도 제공하지 않습니다. 암호화폐 관련 기회에 관여하기 전에 자격을 갖춘 전문가와 상담하시기 바랍니다.</p>
+
+        <h3>5. 버그 바운티 &amp; 보안 연구 위험</h3>
+        <p>일부 목록(특히 Immunefi 및 GitHub의 목록)은 보안 연구 및 버그 바운티 프로그램과 관련이 있습니다. 보안 연구에는 법적 위험이 수반됩니다. 컴퓨터 시스템에 대한 무단 접근은 의도와 관계없이 대부분의 관할 지역에서 불법입니다. 어떠한 시스템을 테스트하기 전에도 반드시 명시적인 서면 승인을 확보하시기 바랍니다. 각 프로그램의 규칙, 범위 및 책임 있는 공개 정책을 검토하고 이를 준수하시기 바랍니다. 당사는 보안 연구 활동으로부터 발생하는 어떠한 법적 결과에 대해서도 책임을 지지 않습니다.</p>
+
+        <h3>6. 고용 &amp; 계약 위험</h3>
+        <p>바운티 목록은 프리랜서 업무, 독립 계약자 참여 또는 그 밖의 근로 형태에 해당할 수 있습니다. 당사는 고용주, 직업소개소 또는 중개자가 아닙니다. 당사는 바운티 스폰서가 보상을 지급할 것인지, 약속을 이행할 것인지, 또는 적용 가능한 고용법이나 계약법을 준수할 것인지를 검증하지 않습니다. 귀하는 귀하의 관할 지역에서 적용되는 세무, 고용 및 계약 관련 법률을 이해하고 준수할 단독 책임을 집니다.</p>
+
+        <h3>7. 사기 &amp; 스캠 위험</h3>
+        <p>일부 목록은 사기, 오해의 소지가 있는 내용 또는 스캠일 수 있습니다. 당사는 어떠한 목록의 적법성도 검증할 수 없으며 검증하지 않습니다. 각별히 주의하시기 바랍니다. 어떠한 목록에 대응하여서도 암호화폐를 전송하거나, 개인키를 제공하거나, 개인 금융 정보를 공유하거나, 선지급을 하지 마십시오. 지나치게 좋아 보이는 이야기는 대개 사실이 아닙니다.</p>
+
+        <h3>8. 금융 또는 법률 자문에 해당하지 않음</h3>
+        <p>본 앱의 어떠한 내용도 금융, 법률, 세무, 투자, 고용 또는 그 밖의 어떠한 전문적 자문에도 해당하지 않습니다. 모든 정보는 오로지 참신성 및 정보 제공 목적으로만 제공됩니다. 본 앱의 정보에 근거하여 어떠한 결정을 내리기 전에 자격을 갖춘 전문가와 상담하시기 바랍니다.</p>
+
+        <h3>9. 위험의 인수</h3>
+        <p>BountySeeker를 이용함으로써 귀하는 다음 사항을 인지하고 수용합니다. (a) 모든 정보는 오로지 참신성 및 오락 목적으로 있는 그대로 제공된다는 점, (b) 이는 어떠한 목적으로도 신뢰의 근거로 삼아서는 안 된다는 점, (c) 귀하는 자신의 결정, 행동 및 그로 인한 모든 결과에 대해 전적이고 단독인 책임을 진다는 점, (d) 귀하는 어떠한 조치를 취하기 전에 모든 정보를 원 출처와 독립적으로 확인한다는 점, (e) 귀하는 본 앱의 이용으로부터 발생하는 모든 책임으로부터 당사를 면제한다는 점.</p>
+
+        <h3>10. 책임의 제한</h3>
+        <p>적용 법률에 의해 허용되는 최대한의 범위에서, 당사는 다음으로부터 발생하거나 이와 관련된 어떠한 종류의 직접적, 간접적, 부수적, 결과적, 특별, 징벌적 또는 본보기적 손실, 손해, 위해, 상해, 비용 또는 경비에 대해서도 명시적으로 모든 책임을 부인합니다. 즉, 본 앱의 이용 또는 이용 불능, 표시된 어떠한 정보에 대한 신뢰, 본 앱의 정보에 근거하여 이루어진 제출, 신청, 거래 또는 조치, 제3자 웹사이트, 스폰서 또는 단체와의 상호작용, 그리고 어떠한 목록이나 데이터의 부정확성, 오류, 누락, 지연 또는 사기입니다.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- SANCTIONS & RESTRICTED REGIONS -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="sanctions">
+        <h2>제재 &amp; 이용 제한 지역</h2>
+        <p>BountySeeker는 다음을 포함한 국제 제재 규정을 준수합니다.</p>
+        <ul>
+            <li><strong>OFAC</strong> — 미국 재무부 해외자산통제국(U.S. Office of Foreign Assets Control)</li>
+            <li><strong>EU</strong> — 유럽연합 제한 조치</li>
+            <li><strong>UK</strong> — 영국 재무부(His Majesty's Treasury, HMT) 금융 제재</li>
+            <li><strong>Australia</strong> — 호주 외교통상부(Department of Foreign Affairs and Trade, DFAT) 통합 제재 목록, Autonomous Sanctions Act 2011</li>
+            <li><strong>UN</strong> — 국제연합 안전보장이사회 통합 제재 목록</li>
+        </ul>
+
+        <h3>이용 제한 지역</h3>
+        <p>본 앱은 포괄적인 국제 제재 및/또는 규제상의 제한으로 인해 다음 관할 지역에서는 이용할 수 없습니다.</p>
+        <ul>
+            <li><strong>포괄적 제재 대상:</strong> 쿠바 (CU), 이란 (IR), 북한 (KP), 시리아 (SY), 러시아 (RU)</li>
+            <li><strong>제재/제한 대상:</strong> 아프가니스탄 (AF), 벨라루스 (BY), 미얀마 (MM), 베네수엘라 (VE), 짐바브웨 (ZW)</li>
+            <li><strong>분쟁/불안정 지역:</strong> 수단 (SD), 남수단 (SS), 소말리아 (SO), 예멘 (YE), 리비아 (LY), 콩고민주공화국 (CD), 중앙아프리카공화국 (CF), 레바논 (LB), 말리 (ML), 아이티 (HT)</li>
+        </ul>
+
+        <h3>심사 방법</h3>
+        <p>본 앱은 SIM 카드 국가, 모바일 네트워크 국가, 기기 GPS/네트워크 위치(권한이 허용된 경우), 기기 로케일 및 시간대 매핑을 이용한 다층적 지리적 심사를 수행합니다. 본 앱이 귀하의 지역을 판단할 수 없는 경우, 기본적으로 접근이 허용됩니다.</p>
+
+        <h3>크림반도, 도네츠크 &amp; 루한스크</h3>
+        <p>우크라이나의 러시아 점령 지역(크림반도, 도네츠크, 루한스크)의 이용자는 러시아 시간대 감지에 따라 차단될 수 있습니다. 이러한 지역은 OFAC 및 EU의 특정 제재 대상입니다.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- COPYRIGHT NOTICE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="copyright">
+        <h2>저작권 고지</h2>
+        <p>&copy; 2025 MidMightBit Games. 모든 권리 보유.</p>
+
+        <h3>애플리케이션</h3>
+        <p>BountySeeker 애플리케이션은 그 원본 소스 코드, 사용자 인터페이스 디자인, 그래픽 및 브랜딩을 포함하여 MidMightBit Games의 소유이며, 적용 가능한 저작권법 및 지적재산권법에 의해 보호됩니다.</p>
+
+        <h3>제3자 상표</h3>
+        <ul>
+            <li><strong>Solana</strong>는 Solana Foundation의 상표입니다.</li>
+            <li><strong>Seeker</strong> 및 <strong>Saga</strong>는 Solana Mobile Inc.의 상표입니다.</li>
+            <li><strong>Superteam Earn</strong>은 Superteam Foundation의 상표입니다.</li>
+            <li><strong>Gibwork</strong>은 각 권리자의 상표입니다.</li>
+            <li><strong>Immunefi</strong>는 Immunefi AG의 상표입니다.</li>
+            <li><strong>Sherlock</strong>은 각 권리자의 상표입니다.</li>
+            <li><strong>Cloudflare</strong>는 Cloudflare, Inc.의 상표입니다.</li>
+            <li><strong>GitHub</strong>는 GitHub, Inc.(Microsoft Corporation의 자회사)의 상표입니다.</li>
+            <li><strong>Android</strong>는 Google LLC의 상표입니다.</li>
+        </ul>
+        <p>본 앱에서 언급되는 모든 제3자 상표는 각 권리자의 소유입니다. 이러한 상표의 사용은 승인, 제휴 관계 또는 후원을 의미하지 않습니다.</p>
+
+        <h3>데이터 출처 표시</h3>
+        <p>본 앱에 표시되는 바운티 목록 데이터는 공개적으로 이용 가능한 제3자 API로부터 제공되며, 각 플랫폼 및 콘텐츠 제작자의 지적재산으로 남습니다. BountySeeker는 공정 이용(fair use)/공정 거래(fair dealing) 원칙에 따라 정보 제공 및 참신성 목적으로 이러한 데이터를 집계합니다.</p>
+
+        <h3>DMCA / 저작권 관련 이의 제기</h3>
+        <p>본 앱에 표시된 콘텐츠가 귀하의 저작권을 침해한다고 판단되는 경우, 다음 사항을 첨부하여 <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a>로 당사에 연락하시기 바랍니다. (a) 저작권으로 보호되는 저작물의 특정, (b) 침해 자료의 특정, (c) 귀하의 연락처 정보, (d) 선의의 믿음에 관한 진술, (e) 해당 정보가 정확함을 위증죄의 벌칙 하에 서약하는 진술.</a> with: (a) identification of the copyrighted work; (b) identification of the infringing material; (c) your contact information; (d) a statement of good faith belief; and (e) a statement under penalty of perjury that the information is accurate.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- LICENCE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="licence">
+        <h2>라이선스</h2>
+
+        <h3>애플리케이션 라이선스</h3>
+        <p>BountySeeker는 독점 소유 소프트웨어입니다. 귀하에게는 본 약관 및 적용 법률에 따라, 개인적이고 비상업적인 용도로 귀하의 개인 기기에서 본 앱을 이용할 수 있는 제한적이고, 비독점적이며, 양도 불가능하고, 철회 가능한 라이선스가 부여됩니다. 귀하는 다음 행위를 할 수 없습니다. 본 앱을 재배포, 재라이선스, 판매 또는 상업적으로 이용하는 행위, 적용 법률(EU Software Directive를 포함함)에 의해 허용되는 경우를 제외하고 본 앱을 리버스 엔지니어링, 디컴파일 또는 디스어셈블하는 행위, 또는 소유권 관련 고지를 제거하거나 변경하는 행위.</p>
+
+        <h3>오픈소스 저작권 표시</h3>
+        <p>BountySeeker는 다음의 오픈소스 라이브러리 및 구성 요소를 사용합니다.</p>
+        <ul>
+            <li><strong>AndroidX Libraries</strong>(Core, Compose, Navigation, Lifecycle, DataStore, WorkManager, Security-Crypto) — Apache License 2.0</li>
+            <li><strong>Jetpack Compose</strong> — Apache License 2.0</li>
+            <li><strong>Kotlin &amp; Kotlin Coroutines</strong> — Apache License 2.0</li>
+            <li><strong>Mobile Wallet Adapter (MWA)</strong>(Solana Mobile 제공) — Apache License 2.0</li>
+            <li><strong>Seeker Verify (seeker-verify)</strong>(AarDappvark 제공) — Apache License 2.0</li>
+            <li><strong>Google Tink</strong> — Apache License 2.0</li>
+            <li><strong>Material Design 3</strong> — Apache License 2.0</li>
+        </ul>
+
+        <h3>Apache License 2.0(요약)</h3>
+        <p>본 구성 요소는 Apache License, Version 2.0(이하 "본 라이선스")에 따라 라이선스가 부여되며, 귀하는 본 라이선스를 준수하는 경우를 제외하고 이러한 구성 요소를 사용할 수 없습니다. 본 라이선스의 사본은 <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank">https://www.apache.org/licenses/LICENSE-2.0</a>에서 입수할 수 있습니다.</a>.</p>
+        <p>적용 법률에 의해 요구되거나 서면으로 합의되지 않는 한, 본 라이선스에 따라 배포되는 소프트웨어는 명시적이든 묵시적이든 어떠한 종류의 보증이나 조건도 없이 "있는 그대로"의 기준으로 배포됩니다. 본 라이선스에 따른 권한 및 제한을 규율하는 구체적인 문언에 관해서는 본 라이선스를 참조하십시오.</p>
+    </div>
+
+    <p style="text-align:center; color: var(--dim); font-size: 0.8rem; margin-top: 40px;">BountySeeker by MidMightBit Games &bull; Melbourne, VIC, Australia &bull; <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></a>
+    </p>
+</div>
+</body>
+</html>

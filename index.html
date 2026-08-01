@@ -25,6 +25,14 @@
         .warning { background: #2a1a1a; border: 1px solid #ff4444; border-radius: 8px; padding: 16px; margin: 16px 0; }
         .warning p { color: #ff8888; }
         code { background: var(--card); padding: 2px 6px; border-radius: 4px; font-size: 0.85em; }
+        .langswitch { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 8px; }
+        .langswitch a { background: var(--card); padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border); font-size: 0.78rem; color: var(--dim); }
+        .langswitch a:hover { border-color: var(--purple); color: var(--text); }
+        .langswitch a.active { border-color: var(--purple); color: var(--purple); font-weight: 600; }
+        .notice { background: #13212e; border: 1px solid #2f6f8f; border-radius: 8px; padding: 12px 16px; margin: 16px 0; font-size: 0.9rem; }
+        .notice a { color: var(--green); }
+        html[dir=rtl] body { direction: rtl; }
+        html[dir=rtl] ul, html[dir=rtl] ol { padding-left: 0; padding-right: 24px; }
         @media (max-width: 600px) { h1 { font-size: 1.5rem; } h2 { font-size: 1.2rem; } .section { padding: 16px; } }
     </style>
 </head>
@@ -34,7 +42,37 @@
     <p class="subtitle">Legal Information &amp; Policies</p>
     <p class="effective">Effective Date: February 17, 2025 | Last Updated: August 1, 2026</p>
 
-    <nav class="nav">
+        <nav class="langswitch" aria-label="Language">
+        <a href="/bountyseeker-legal/" class="active">English</a>
+        <a href="/bountyseeker-legal/es/">Español</a>
+        <a href="/bountyseeker-legal/pt-BR/">Português</a>
+        <a href="/bountyseeker-legal/fr/">Français</a>
+        <a href="/bountyseeker-legal/it/">Italiano</a>
+        <a href="/bountyseeker-legal/ro/">Română</a>
+        <a href="/bountyseeker-legal/de/">Deutsch</a>
+        <a href="/bountyseeker-legal/nl/">Nederlands</a>
+        <a href="/bountyseeker-legal/sv/">Svenska</a>
+        <a href="/bountyseeker-legal/hu/">Magyar</a>
+        <a href="/bountyseeker-legal/fil/">Filipino</a>
+        <a href="/bountyseeker-legal/ru/">Русский</a>
+        <a href="/bountyseeker-legal/uk/">Українська</a>
+        <a href="/bountyseeker-legal/pl/">Polski</a>
+        <a href="/bountyseeker-legal/cs/">Čeština</a>
+        <a href="/bountyseeker-legal/el/">Ελληνικά</a>
+        <a href="/bountyseeker-legal/ja/">日本語</a>
+        <a href="/bountyseeker-legal/ko/">한국어</a>
+        <a href="/bountyseeker-legal/zh-CN/">简体中文</a>
+        <a href="/bountyseeker-legal/zh-TW/">繁體中文</a>
+        <a href="/bountyseeker-legal/vi/">Tiếng Việt</a>
+        <a href="/bountyseeker-legal/th/">ไทย</a>
+        <a href="/bountyseeker-legal/hi/">हिन्दी</a>
+        <a href="/bountyseeker-legal/bn/">বাংলা</a>
+        <a href="/bountyseeker-legal/ur/">اردو</a>
+        <a href="/bountyseeker-legal/ar/">العربية</a>
+        <a href="/bountyseeker-legal/id/">Bahasa Indonesia</a>
+        <a href="/bountyseeker-legal/tr/">Türkçe</a>
+    </nav>
+<nav class="nav">
         <a href="#privacy">Privacy Policy</a>
         <a href="#terms">Terms of Service</a>
         <a href="#payments">Pro &amp; Payments</a>

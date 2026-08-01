@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BountySeeker — Pháp lý</title>
+    <style>
+        :root { --bg: #0a0a0f; --card: #14141f; --purple: #9945FF; --green: #14F195; --text: #e0e0e0; --dim: #888; --border: #2a2a3a; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; padding: 0 16px; }
+        .container { max-width: 800px; margin: 0 auto; padding: 40px 0 80px; }
+        h1 { color: var(--purple); font-size: 2rem; margin-bottom: 8px; }
+        h2 { color: var(--green); font-size: 1.4rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+        h3 { color: var(--purple); font-size: 1.1rem; margin: 20px 0 8px; }
+        p, li { color: var(--text); margin-bottom: 12px; }
+        ul, ol { padding-left: 24px; margin-bottom: 16px; }
+        a { color: var(--purple); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .subtitle { color: var(--dim); font-size: 0.9rem; margin-bottom: 24px; }
+        .nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0; }
+        .nav a { background: var(--card); padding: 8px 16px; border-radius: 8px; border: 1px solid var(--border); font-size: 0.85rem; }
+        .nav a:hover { border-color: var(--purple); }
+        .section { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin-bottom: 24px; }
+        .effective { color: var(--dim); font-size: 0.8rem; font-style: italic; }
+        .warning { background: #2a1a1a; border: 1px solid #ff4444; border-radius: 8px; padding: 16px; margin: 16px 0; }
+        .warning p { color: #ff8888; }
+        code { background: var(--card); padding: 2px 6px; border-radius: 4px; font-size: 0.85em; }
+        .langswitch { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 8px; }
+        .langswitch a { background: var(--card); padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border); font-size: 0.78rem; color: var(--dim); }
+        .langswitch a:hover { border-color: var(--purple); color: var(--text); }
+        .langswitch a.active { border-color: var(--purple); color: var(--purple); font-weight: 600; }
+        .notice { background: #13212e; border: 1px solid #2f6f8f; border-radius: 8px; padding: 12px 16px; margin: 16px 0; font-size: 0.9rem; }
+        .notice a { color: var(--green); }
+        html[dir=rtl] body { direction: rtl; }
+        html[dir=rtl] ul, html[dir=rtl] ol { padding-left: 0; padding-right: 24px; }
+        @media (max-width: 600px) { h1 { font-size: 1.5rem; } h2 { font-size: 1.2rem; } .section { padding: 16px; } }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>BountySeeker</h1>
+    <p class="subtitle">Thông tin pháp lý &amp; Chính sách</p>
+    <p class="effective">Ngày có hiệu lực: February 17, 2025 | Cập nhật lần cuối: August 1, 2026</p>
+
+        <nav class="langswitch" aria-label="Language">
+        <a href="/bountyseeker-legal/">English</a>
+        <a href="/bountyseeker-legal/es/">Español</a>
+        <a href="/bountyseeker-legal/pt-BR/">Português</a>
+        <a href="/bountyseeker-legal/fr/">Français</a>
+        <a href="/bountyseeker-legal/it/">Italiano</a>
+        <a href="/bountyseeker-legal/ro/">Română</a>
+        <a href="/bountyseeker-legal/de/">Deutsch</a>
+        <a href="/bountyseeker-legal/nl/">Nederlands</a>
+        <a href="/bountyseeker-legal/sv/">Svenska</a>
+        <a href="/bountyseeker-legal/hu/">Magyar</a>
+        <a href="/bountyseeker-legal/fil/">Filipino</a>
+        <a href="/bountyseeker-legal/ru/">Русский</a>
+        <a href="/bountyseeker-legal/uk/">Українська</a>
+        <a href="/bountyseeker-legal/pl/">Polski</a>
+        <a href="/bountyseeker-legal/cs/">Čeština</a>
+        <a href="/bountyseeker-legal/el/">Ελληνικά</a>
+        <a href="/bountyseeker-legal/ja/">日本語</a>
+        <a href="/bountyseeker-legal/ko/">한국어</a>
+        <a href="/bountyseeker-legal/zh-CN/">简体中文</a>
+        <a href="/bountyseeker-legal/zh-TW/">繁體中文</a>
+        <a href="/bountyseeker-legal/vi/" class="active">Tiếng Việt</a>
+        <a href="/bountyseeker-legal/th/">ไทย</a>
+        <a href="/bountyseeker-legal/hi/">हिन्दी</a>
+        <a href="/bountyseeker-legal/bn/">বাংলা</a>
+        <a href="/bountyseeker-legal/ur/">اردو</a>
+        <a href="/bountyseeker-legal/ar/">العربية</a>
+        <a href="/bountyseeker-legal/id/">Bahasa Indonesia</a>
+        <a href="/bountyseeker-legal/tr/">Türkçe</a>
+    </nav>
+    <div class="notice"><p>Bản dịch không chính thức, chỉ nhằm mục đích tham khảo. Nếu có khác biệt, bản tiếng Anh là văn bản gốc và có giá trị pháp lý ràng buộc. <a href="/bountyseeker-legal/">English</a></p></div>
+<nav class="nav">
+        <a href="#privacy">Chính sách quyền riêng tư</a>
+        <a href="#terms">Điều khoản dịch vụ</a>
+        <a href="#payments">Pro &amp; Thanh toán</a>
+        <a href="#disclaimer">Miễn trừ trách nhiệm &amp; Rủi ro</a>
+        <a href="#sanctions">Chế tài &amp; Khu vực</a>
+        <a href="#copyright">Bản quyền</a>
+        <a href="#licence">Giấy phép</a>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- PRIVACY POLICY -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="privacy">
+        <h2>Chính sách quyền riêng tư</h2>
+        <p>BountySeeker ("Ứng dụng", "chúng tôi") được phát triển bởi MidMightBit Games, đơn vị sở hữu mã số ABN, có trụ sở tại Melbourne, VIC, Australia. Chúng tôi cam kết bảo vệ quyền riêng tư của bạn theo Australian Privacy Act 1988, General Data Protection Regulation (GDPR) (EU/UK), California Consumer Privacy Act (CCPA) / California Privacy Rights Act (CPRA), Act on the Protection of Personal Information (APPI) (Nhật Bản), Personal Information Protection Act (PIPA) (Hàn Quốc), và Personal Data Protection Act (PDPA) (Singapore).</p>
+
+        <h3>1. Thông tin chúng tôi thu thập</h3>
+        <p><strong>Thông tin bạn cung cấp trực tiếp:</strong></p>
+        <ul>
+            <li><strong>Khóa công khai ví:</strong> Khi bạn đăng nhập qua Sign In With Solana (SIWS), địa chỉ công khai ví Solana của bạn được lưu trữ cục bộ trên thiết bị của bạn dưới dạng bộ nhớ được mã hóa (EncryptedSharedPreferences). Khóa công khai này chỉ được dùng để xác minh quyền sở hữu Seeker Genesis Token (SGT) thông qua tra cứu on-chain.</li>
+            <li><strong>Sở thích kỹ năng:</strong> Các danh mục kỹ năng và thẻ tùy chỉnh bạn chọn được lưu trữ cục bộ trên thiết bị của bạn bằng Android DataStore.</li>
+            <li><strong>Tùy chọn thông báo:</strong> Tần suất kiểm tra bạn chọn, các nguồn được bật/tắt, và địa chỉ URL nguồn cấp RSS được lưu trữ cục bộ trên thiết bị của bạn.</li>
+        </ul>
+        <p><strong>Thông tin được thu thập tự động:</strong></p>
+        <ul>
+            <li><strong>Vị trí gần đúng (chỉ khu vực):</strong> Nếu bạn cấp quyền ACCESS_COARSE_LOCATION tùy chọn, chúng tôi chỉ phát hiện mã quốc gia của bạn nhằm mục đích sàng lọc tuân thủ chế tài/quy định. Dữ liệu này không được lưu trữ, truyền tải hay ghi lại ngoài lần kiểm tra duy nhất đó. Nếu quyền vị trí không được cấp, chúng tôi sẽ dùng quốc gia của SIM, quốc gia của mạng, ngôn ngữ thiết bị, hoặc múi giờ để thay thế — không có thông tin nào trong số này được truyền ra khỏi thiết bị.</li>
+            <li><strong>Phân tích sử dụng ẩn danh:</strong> Ứng dụng gửi các sự kiện sử dụng ẩn danh, tổng hợp (ví dụ: mở ứng dụng, hoàn tất giới thiệu, kết nối ví, làm mới danh sách bounty, mở một bounty, mua Pro) đến một điểm cuối phân tích do chúng tôi vận hành. Mỗi sự kiện được rút gọn tại biên mạng thành mã quốc gia hai chữ cái và ngày theo lịch, và chỉ được lưu trữ dưới dạng số đếm tổng hợp. Không có địa chỉ ví, địa chỉ IP, mã định danh thiết bị, tên, hay bất kỳ dữ liệu cá nhân nào được lưu trữ hoặc gắn với một sự kiện. Dữ liệu phân tích này không chứa bất kỳ thông tin nào có thể nhận diện bạn hoặc thiết bị của bạn, và không bao giờ được dùng cho quảng cáo hay bán cho bất kỳ ai. Vì không có sự kiện nào được liên kết với bất kỳ mã định danh nào, nên không có thông tin nào về bạn để tra cứu hoặc xóa; việc gỡ cài đặt Ứng dụng sẽ dừng mọi truyền tải. Xem Mục 4 để biết về đơn vị xử lý phân tích.</li>
+        </ul>
+        <p><strong>Thông tin chúng tôi KHÔNG thu thập:</strong></p>
+        <ul>
+            <li>Chúng tôi KHÔNG thu thập tên, địa chỉ email, số điện thoại, địa chỉ IP, hay bất kỳ thông tin nhận dạng cá nhân nào (PII) của bạn.</li>
+            <li>Chúng tôi KHÔNG sử dụng SDK quảng cáo, trình theo dõi xuyên ứng dụng, thư viện lập hồ sơ hành vi, hay bất kỳ dịch vụ môi giới dữ liệu bên thứ ba nào. Dữ liệu phân tích duy nhất chúng tôi thu thập là số đếm sự kiện theo quốc gia và ngày, ẩn danh, tổng hợp như mô tả ở trên, không chứa dữ liệu cá nhân.</li>
+            <li>Chúng tôi KHÔNG thu thập hay truy cập khóa riêng tư, cụm từ khôi phục (seed phrase), hay số dư ví của bạn.</li>
+            <li>Chúng tôi KHÔNG tạo tài khoản hay hồ sơ người dùng trên bất kỳ máy chủ nào.</li>
+            <li>Chúng tôi KHÔNG thu thập mã định danh thiết bị (IMEI, Android ID, ID quảng cáo).</li>
+        </ul>
+
+        <h3>2. Cách chúng tôi sử dụng thông tin</h3>
+        <ul>
+            <li><strong>Khóa công khai ví:</strong> Để xác minh quyền sở hữu SGT thông qua Solana RPC (truy vấn on-chain chỉ đọc).</li>
+            <li><strong>Sở thích kỹ năng:</strong> Để khớp danh sách bounty với kỹ năng của bạn, hoàn toàn thực hiện trên thiết bị.</li>
+            <li><strong>Dữ liệu khu vực:</strong> Để tuân thủ các quy định chế tài quốc tế bằng cách chặn truy cập từ các khu vực bị chế tài.</li>
+        </ul>
+
+        <h3>3. Lưu trữ &amp; Bảo mật dữ liệu</h3>
+        <p>Toàn bộ dữ liệu cá nhân và dữ liệu nhận dạng người dùng chỉ được lưu trữ trên thiết bị của bạn. Thông tin duy nhất rời khỏi thiết bị của bạn đến dịch vụ do chúng tôi vận hành là dữ liệu phân tích ẩn danh, tổng hợp được mô tả tại Mục 1 (số đếm sự kiện theo quốc gia và ngày, không chứa dữ liệu cá nhân). Dữ liệu ví được mã hóa bằng EncryptedSharedPreferences của Android, được hỗ trợ bởi Android Keystore và Google Tink. Các tùy chọn được lưu trữ trong Android DataStore (không mã hóa, chỉ trên thiết bị). Ngoài điểm cuối phân tích ẩn danh, chúng tôi không vận hành bất kỳ cơ sở dữ liệu người dùng hay lưu trữ đám mây nào, không vận hành tài khoản người dùng, và không nắm giữ bất kỳ dữ liệu cá nhân nào về bạn.</p>
+
+        <h3>4. Dịch vụ bên thứ ba &amp; Chia sẻ dữ liệu</h3>
+        <p>Chúng tôi KHÔNG bán, cho thuê, trao đổi, hay chia sẻ dữ liệu cá nhân của bạn với bất kỳ bên thứ ba nào vì mục đích riêng của họ. Ứng dụng gửi các yêu cầu HTTP chỉ đọc đến các API bên thứ ba sau để lấy danh sách bounty công khai:</p>
+        <ul>
+            <li>Superteam Earn (superteam.fun) — Bounty trong hệ sinh thái Solana</li>
+            <li>Gibwork (api.gib.work) — Nhiệm vụ gốc Solana</li>
+            <li>GitHub API (api.github.com) — Vấn đề bounty mã nguồn mở</li>
+            <li>Bản sao không chính thức của Immunefi (raw.githubusercontent.com) — Chương trình bug bounty</li>
+            <li>Sherlock (audits.sherlock.xyz) — Cuộc thi kiểm toán hợp đồng thông minh</li>
+            <li>Solana RPC (api.mainnet-beta.solana.com) — Xác minh SGT on-chain, tra cứu quyền lợi Pro, và phát sóng thanh toán</li>
+        </ul>
+        <p>Các yêu cầu lấy danh sách bounty này không cần xác thực, chỉ đọc, và không truyền tải bất kỳ dữ liệu người dùng nào. Chỉ các URL công khai mới được yêu cầu. Mỗi dịch vụ bên thứ ba có chính sách quyền riêng tư riêng mà chúng tôi khuyến khích bạn xem qua.</p>
+        <p><strong>Đơn vị xử lý phân tích:</strong> Dữ liệu phân tích sử dụng ẩn danh, tổng hợp được mô tả tại Mục 1 được truyền đến một điểm cuối do chúng tôi vận hành trên Cloudflare Workers (<code>bountyseeker-analytics.aardappvark.workers.dev</code>). Cloudflare đóng vai trò là nhà cung cấp hạ tầng của chúng tôi, xử lý từng yêu cầu tại biên mạng để suy ra mã quốc gia; không có dữ liệu cá nhân, địa chỉ ví, hay địa chỉ IP nào được lưu giữ. Việc Cloudflare xử lý lưu lượng biên mạng tuân theo chính sách quyền riêng tư riêng của họ.</p>
+        <p><strong>Thanh toán on-chain:</strong> Nếu bạn mua Pro, khoản thanh toán là một giao dịch blockchain Solana tiêu chuẩn được gửi trực tiếp từ ví của chính bạn đến địa chỉ công khai của nhà phát triển. Giao dịch này được ghi lại vĩnh viễn và công khai trên sổ cái Solana, vốn phi tập trung và nằm ngoài tầm kiểm soát của chúng tôi. Giao dịch này không lưu ký (non-custodial) — chúng tôi không bao giờ nhận, giữ, hay truy cập tiền của bạn — và không kèm theo bất kỳ dữ liệu cá nhân bổ sung nào. Xem đầy đủ điều khoản tại mục <a href="#payments">Mua Pro &amp; Thanh toán</a>.</a> section for full terms.</p>
+
+        <h3>5. Quyền riêng tư trẻ em (COPPA / Giới hạn độ tuổi)</h3>
+        <p>BountySeeker không nhằm mục đích sử dụng cho bất kỳ ai dưới 18 tuổi. Chúng tôi không cố ý thu thập thông tin cá nhân từ trẻ em dưới 18 tuổi. Ứng dụng liên quan đến tương tác với danh sách bounty tiền mã hóa và công nghệ ví, không phù hợp với trẻ vị thành niên. Nếu bạn dưới 18 tuổi, bạn không được sử dụng Ứng dụng này. Nếu chúng tôi biết được rằng một người dùng dưới 18 tuổi, chúng tôi sẽ thực hiện các bước để xóa mọi dữ liệu liên quan đến người dùng đó.</p>
+
+        <h3>6. Quyền của bạn</h3>
+        <p>Vì tất cả dữ liệu đều được lưu trữ cục bộ trên thiết bị của bạn và chúng tôi không có quyền truy cập vào dữ liệu đó:</p>
+        <ul>
+            <li><strong>Quyền truy cập &amp; Tính di động:</strong> Dữ liệu của bạn đã nằm trong tay bạn, trên thiết bị của bạn.</li>
+            <li><strong>Quyền xóa:</strong> Gỡ cài đặt Ứng dụng hoặc xóa dữ liệu ứng dụng sẽ xóa vĩnh viễn toàn bộ thông tin đã lưu trữ. Bạn cũng có thể ngắt kết nối ví trong phần Cài đặt để xóa dữ liệu ví.</li>
+            <li><strong>Quyền chỉnh sửa:</strong> Bạn có thể chỉnh sửa hồ sơ kỹ năng và các tùy chọn của mình bất kỳ lúc nào trong Ứng dụng.</li>
+            <li><strong>Quyền phản đối / Hạn chế xử lý:</strong> Bạn có thể tắt bất kỳ nguồn bounty hay thông báo nào bất kỳ lúc nào.</li>
+            <li><strong>Yêu cầu của chủ thể dữ liệu theo GDPR:</strong> Cư dân EU/UK có thể liên hệ với chúng tôi tại <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a>. Tuy nhiên, vì chúng tôi không lưu giữ bất kỳ dữ liệu nào ở phía mình, việc xóa dữ liệu được thực hiện bằng cách gỡ cài đặt Ứng dụng.</a>. However, as we hold no data on our side, deletion is achieved by uninstalling the App.</li>
+            <li><strong>Yêu cầu theo CCPA/CPRA:</strong> Cư dân California: chúng tôi không bán hay chia sẻ thông tin cá nhân. Bạn có thể liên hệ với chúng tôi để xác minh tại <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a>.</a>.</li>
+            <li><strong>Không theo dõi (Do Not Track):</strong> Ứng dụng không theo dõi người dùng qua các trang web hay ứng dụng khác. Chúng tôi tôn trọng tín hiệu Do Not Track theo mặc định vì chúng tôi không thực hiện bất kỳ hoạt động theo dõi nào.</li>
+        </ul>
+
+        <h3>7. Lưu giữ dữ liệu</h3>
+        <p>Dữ liệu chỉ được lưu giữ trên thiết bị của bạn trong thời gian Ứng dụng còn được cài đặt. Gỡ cài đặt Ứng dụng sẽ xóa vĩnh viễn toàn bộ dữ liệu cục bộ và dừng mọi truyền tải dữ liệu phân tích. Số đếm phân tích ẩn danh, tổng hợp được mô tả tại Mục 1 chỉ được chúng tôi lưu giữ ở dạng tổng hợp; vì không chứa mã định danh nào, chúng không thể được quy về, hay bị xóa cho, bất kỳ người dùng cá nhân nào. Chúng tôi không lưu giữ bất kỳ dữ liệu cá nhân nào trên bất kỳ máy chủ nào.</p>
+
+        <h3>8. Chuyển dữ liệu quốc tế</h3>
+        <p>Dữ liệu cá nhân của bạn vẫn ở trên thiết bị cục bộ của bạn và không được chuyển ra quốc tế. Dữ liệu phân tích ẩn danh được mô tả tại Mục 1 được xử lý tại biên mạng toàn cầu của Cloudflare và có thể được xử lý tại một quốc gia khác với quốc gia của bạn; dữ liệu này không chứa dữ liệu cá nhân. Ứng dụng cũng gửi các yêu cầu API chỉ đọc đến các máy chủ do bên thứ ba vận hành (GitHub, Superteam, v.v.) nhưng không truyền tải dữ liệu người dùng trong các yêu cầu này.</p>
+
+        <h3>9. Thay đổi đối với Chính sách này</h3>
+        <p>Chúng tôi có thể cập nhật Chính sách quyền riêng tư này theo thời gian. Các thay đổi sẽ được thể hiện qua ngày "Cập nhật lần cuối" ở trên. Việc tiếp tục sử dụng Ứng dụng sau khi có thay đổi đồng nghĩa với việc chấp nhận chính sách đã cập nhật.</p>
+
+        <h3>10. Liên hệ</h3>
+        <p>Đối với các thắc mắc về quyền riêng tư hoặc yêu cầu của chủ thể dữ liệu:<br>
+        Email: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a><br>
+        Nhà phát triển: MidMightBit Games, Melbourne, VIC, Australia</a><br>
+        Developer: MidMightBit Games, Melbourne, VIC, Australia</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- TERMS OF SERVICE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="terms">
+        <h2>Điều khoản dịch vụ</h2>
+        <p>Bằng việc tải xuống, cài đặt, hoặc sử dụng BountySeeker ("Ứng dụng"), bạn đồng ý chịu sự ràng buộc của Điều khoản dịch vụ này ("Điều khoản"). Nếu bạn không đồng ý với Điều khoản này, bạn không được sử dụng Ứng dụng.</p>
+
+        <h3>1. Điều kiện sử dụng</h3>
+        <p>Bạn phải từ 18 tuổi trở lên để sử dụng Ứng dụng này. Bằng việc sử dụng Ứng dụng, bạn tuyên bố và cam đoan rằng bạn từ 18 tuổi trở lên và có đủ năng lực pháp lý để tham gia Điều khoản này. Ứng dụng không khả dụng đối với những người ở các khu vực bị chế tài hoặc hạn chế (xem mục Chế tài &amp; Khu vực bị hạn chế).</p>
+
+        <h3>2. Bản chất của dịch vụ</h3>
+        <p>BountySeeker là một công cụ mang tính giải trí và cung cấp thông tin, tự động tổng hợp các danh sách bounty và nhiệm vụ công khai từ các nguồn bên thứ ba không liên kết. Ứng dụng chỉ được cung cấp nghiêm ngặt cho mục đích cung cấp thông tin và giải trí. Ứng dụng KHÔNG phải là một trang việc làm, cơ quan giới thiệu việc làm, dịch vụ cung ứng lao động, nền tảng tuyển dụng, dịch vụ tư vấn tài chính, nền tảng đầu tư, hay bất kỳ hình thức trung gian nào. Chúng tôi không tạo điều kiện, môi giới, hòa giải, hay tham gia vào bất kỳ giao dịch, hợp đồng, hay thỏa thuận nào giữa bạn và bất kỳ nhà tài trợ bounty, nền tảng, hay bên thứ ba nào.</p>
+        <p>Ứng dụng cung cấp một giao dịch mua trong ứng dụng tùy chọn, một lần ("Pro") giúp mở khóa các tính năng dành cho người dùng nâng cao bổ sung <em>bên trong Ứng dụng</em>. Giao dịch mua này chỉ liên quan đến các tính năng của Ứng dụng; nó không thay đổi bản chất cung cấp thông tin, không trung gian của danh sách bounty được mô tả ở trên, và không tạo ra bất kỳ quan hệ lao động, đại lý, hay môi giới nào. Xem đầy đủ điều khoản tại mục <a href="#payments">Mua Pro &amp; Thanh toán</a>.</a> section for full terms.</p>
+
+        <h3>3. Không bảo đảm</h3>
+        <p>ỨNG DỤNG ĐƯỢC CUNG CẤP "NGUYÊN TRẠNG" VÀ "TRONG PHẠM VI CÓ SẴN" MÀ KHÔNG CÓ BẤT KỲ BẢO ĐẢM NÀO, DÙ RÕ RÀNG, NGỤ Ý, THEO LUẬT ĐỊNH, HAY HÌNH THỨC KHÁC. TRONG PHẠM VI TỐI ĐA ĐƯỢC PHÁP LUẬT HIỆN HÀNH CHO PHÉP (BAO GỒM NHƯNG KHÔNG GIỚI HẠN Ở AUSTRALIAN CONSUMER LAW, SCHEDULE 2 CỦA COMPETITION AND CONSUMER ACT 2010 (CTH)), CHÚNG TÔI TỪ CHỐI MỌI BẢO ĐẢM, BAO GỒM NHƯNG KHÔNG GIỚI HẠN Ở CÁC BẢO ĐẢM VỀ KHẢ NĂNG BÁN ĐƯỢC, SỰ PHÙ HỢP CHO MỘT MỤC ĐÍCH CỤ THỂ, TÍNH CHÍNH XÁC, TÍNH ĐẦY ĐỦ, ĐỘ TIN CẬY, TÍNH KHẢ DỤNG, TÍNH KỊP THỜI, KHÔNG XÂM PHẠM, VÀ QUYỀN SỞ HỮU.</p>
+        <p>Không có điều khoản nào trong Điều khoản này loại trừ, hạn chế, hay sửa đổi bất kỳ bảo đảm, quyền, hay biện pháp khắc phục nào dành cho người tiêu dùng được trao bởi Australian Consumer Law hoặc bất kỳ luật bảo vệ người tiêu dùng bắt buộc áp dụng nào khác mà không thể bị loại trừ, hạn chế, hay sửa đổi bằng thỏa thuận.</p>
+
+        <h3>4. Giới hạn trách nhiệm</h3>
+        <p>TRONG PHẠM VI TỐI ĐA ĐƯỢC PHÁP LUẬT HIỆN HÀNH CHO PHÉP, TRONG MỌI TRƯỜNG HỢP CHÚNG TÔI SẼ KHÔNG CHỊU TRÁCH NHIỆM VỀ BẤT KỲ THIỆT HẠI TRỰC TIẾP, GIÁN TIẾP, NGẪU NHIÊN, ĐẶC BIỆT, DO HẬU QUẢ, TRỪNG PHẠT, HAY MANG TÍNH RĂN ĐE NÀO, BAO GỒM NHƯNG KHÔNG GIỚI HẠN Ở THIỆT HẠI VỀ LỢI NHUẬN, UY TÍN, DỮ LIỆU, CƠ HỘI KINH DOANH, HAY CÁC TỔN THẤT VÔ HÌNH KHÁC, PHÁT SINH TỪ HOẶC LIÊN QUAN ĐẾN VIỆC BẠN SỬ DỤNG HOẶC KHÔNG THỂ SỬ DỤNG ỨNG DỤNG, NGAY CẢ KHI CHÚNG TÔI ĐÃ ĐƯỢC CẢNH BÁO VỀ KHẢ NĂNG XẢY RA THIỆT HẠI NHƯ VẬY.</p>
+        <p>Trong trường hợp trách nhiệm không thể bị loại trừ theo pháp luật hiện hành (chẳng hạn như Australian Consumer Law), tổng trách nhiệm của chúng tôi đối với bạn cho mọi khiếu nại được giới hạn ở mức cao hơn giữa (a) tổng số tiền bạn đã thanh toán cho chúng tôi đối với Ứng dụng và bất kỳ giao dịch mua trong ứng dụng nào trong mười hai (12) tháng trước khiếu nại, hoặc (b) AUD $50. Ứng dụng cốt lõi được tải xuống và sử dụng miễn phí; việc mở khóa Pro tùy chọn là một giao dịch mua một lần được thanh toán bằng tiền mã hóa (xem <a href="#payments">Mua Pro &amp; Thanh toán</a>). Vì các khoản thanh toán Pro được thực hiện on-chain trực tiếp đến ví của nhà phát triển và không thể đảo ngược, không có khoản hoàn tiền nào được cung cấp trừ khi một bảo đảm bắt buộc dành cho người tiêu dùng yêu cầu điều đó.</a>). Because Pro payments are made on-chain directly to the developer's wallet and are irreversible, no refund is available except where a mandatory consumer guarantee requires one.</p>
+
+        <h3>5. Nội dung &amp; Liên kết bên thứ ba</h3>
+        <p>Ứng dụng hiển thị nội dung từ và liên kết đến các trang web và dịch vụ của bên thứ ba không thuộc sở hữu hay kiểm soát của chúng tôi. Chúng tôi không kiểm soát, và không chịu trách nhiệm về, nội dung, tính chính xác, chính sách quyền riêng tư, thông lệ, hay tính khả dụng của bất kỳ trang web hay dịch vụ bên thứ ba nào. Bạn xác nhận và đồng ý rằng chúng tôi sẽ không chịu trách nhiệm đối với bất kỳ thiệt hại hay tổn thất nào gây ra bởi việc bạn sử dụng hoặc tin cậy vào bất kỳ nội dung, trang web, hay dịch vụ bên thứ ba nào được truy cập thông qua Ứng dụng.</p>
+
+        <h3>6. Sở hữu trí tuệ</h3>
+        <p>Ứng dụng BountySeeker, mã nguồn gốc, thiết kế, và thương hiệu của ứng dụng này là tài sản của MidMightBit Games. Dữ liệu danh sách bounty có nguồn gốc từ và vẫn thuộc sở hữu của các nền tảng bên thứ ba tương ứng. Solana, Seeker, và các nhãn hiệu liên quan lần lượt là tài sản của Solana Foundation và Solana Mobile Inc.</p>
+
+        <h3>7. Sử dụng được chấp nhận</h3>
+        <p>Bạn đồng ý không: (a) sử dụng Ứng dụng cho bất kỳ mục đích bất hợp pháp nào; (b) cố gắng dịch ngược (reverse-engineer), giải mã (decompile), hay sửa đổi Ứng dụng trừ khi được pháp luật hiện hành cho phép; (c) sử dụng Ứng dụng để truyền tải nội dung độc hại; (d) sử dụng Ứng dụng theo bất kỳ cách nào có thể gây hại, vô hiệu hóa, hay làm suy giảm Ứng dụng hoặc cản trở việc sử dụng của bên khác; (e) sử dụng các hệ thống tự động để thu thập hay trích xuất dữ liệu từ Ứng dụng vượt quá mức sử dụng thông thường.</p>
+
+        <h3>8. Bồi thường</h3>
+        <p>Bạn đồng ý bồi thường, bảo vệ, và giữ cho MidMightBit Games cùng các viên chức, giám đốc, nhân viên, đại lý, và các bên liên kết của công ty này không bị tổn hại trước mọi khiếu nại, thiệt hại, nghĩa vụ, tổn thất, trách nhiệm, chi phí, và phí tổn phát sinh từ: (a) việc bạn sử dụng Ứng dụng; (b) việc bạn vi phạm Điều khoản này; (c) việc bạn tương tác với bất kỳ trang web, nhà tài trợ bounty, hay nền tảng bên thứ ba nào; hoặc (d) bất kỳ hồ sơ nộp, đơn đăng ký, hay hành động nào bạn thực hiện dựa trên thông tin hiển thị trong Ứng dụng.</p>
+
+        <h3>9. Chấm dứt</h3>
+        <p>Chúng tôi bảo lưu quyền ngừng cung cấp hoặc sửa đổi Ứng dụng bất kỳ lúc nào mà không cần thông báo. Bạn có thể ngừng sử dụng Ứng dụng bất kỳ lúc nào bằng cách gỡ cài đặt Ứng dụng. Điều khoản này vẫn còn hiệu lực sau khi chấm dứt trong phạm vi cần thiết.</p>
+
+        <h3>10. Luật áp dụng &amp; Thẩm quyền xét xử</h3>
+        <p>Điều khoản này chịu sự điều chỉnh và được giải thích theo luật pháp của Bang Victoria, Australia. Mọi tranh chấp phát sinh theo Điều khoản này sẽ thuộc thẩm quyền xét xử độc quyền của tòa án Bang Victoria, Australia, trừ khi luật bảo vệ người tiêu dùng bắt buộc quy định khác.</p>
+
+        <h3>11. Tính có thể phân tách</h3>
+        <p>Nếu bất kỳ điều khoản nào trong Điều khoản này bị coi là vô hiệu hay không thể thi hành, các điều khoản còn lại vẫn giữ nguyên hiệu lực đầy đủ.</p>
+
+        <h3>12. Toàn bộ thỏa thuận</h3>
+        <p>Điều khoản này, cùng với Chính sách quyền riêng tư, Điều khoản Mua Pro &amp; Thanh toán, Miễn trừ trách nhiệm, Chính sách chế tài, Thông báo bản quyền, và Giấy phép, cấu thành toàn bộ thỏa thuận giữa bạn và MidMightBit Games liên quan đến Ứng dụng.</p>
+
+        <h3>13. Liên hệ</h3>
+        <p>Đối với các thắc mắc về Điều khoản này:<br>
+        Email: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></a></p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- PRO PURCHASES & PAYMENTS -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="payments">
+        <h2>Mua Pro &amp; Thanh toán</h2>
+        <p>Tính năng radar bounty cốt lõi luôn miễn phí. "Pro" là một tính năng mở khóa tùy chọn, một lần trong Ứng dụng — thêm các nguồn bounty (như Gibwork, Immunefi, và Sherlock), nguồn cấp RSS tùy chỉnh không giới hạn, kiểm tra nền thường xuyên hơn, và sắp xếp cùng lọc nâng cao. Việc mua Pro hoàn toàn là tùy chọn và không bao giờ là bắt buộc để sử dụng các tính năng miễn phí.</p>
+
+        <h3>1. Giá &amp; Phương thức thanh toán</h3>
+        <p>Pro được mua bằng cách thanh toán một số lượng SOL hoặc SKR cố định trực tiếp từ ví Solana của chính bạn đến địa chỉ ví công khai của nhà phát triển. Thanh toán được thực hiện trên blockchain Solana và <strong>không lưu ký (non-custodial)</strong> — Ứng dụng và MidMightBit Games không bao giờ nhận, giữ, hay truy cập tiền hoặc khóa riêng tư của bạn vào bất kỳ thời điểm nào. Giá là một số lượng token cố định; giá này <strong>không neo</strong> theo bất kỳ loại tiền pháp định nào, và giá trị quy đổi ra tiền pháp định sẽ biến động theo giá thị trường của token.</p>
+
+        <h3>2. Phí mạng</h3>
+        <p>Tất cả các khoản phí mạng blockchain (gas) đều do mạng Solana quy định, tách biệt với giá Pro, và thuộc trách nhiệm của bạn.</p>
+
+        <h3>3. Tính chung thẩm — Không hoàn tiền</h3>
+        <div class="warning">
+            <p><strong>Các giao dịch blockchain là CHUNG THẨM và KHÔNG THỂ ĐẢO NGƯỢC.</strong> Khi một khoản thanh toán đã được gửi đến mạng Solana, nó không thể bị đảo ngược, hủy bỏ, hoàn tiền, hay bị hoàn trả bởi chúng tôi hay bất kỳ ai khác. Vui lòng đảm bảo bạn thực sự muốn mua trước khi ký giao dịch.</p>
+        </div>
+        <p>Trong phạm vi tối đa được pháp luật cho phép, mọi giao dịch mua Pro đều không được hoàn tiền. Không có điều khoản nào trong mục này loại trừ, hạn chế, hay sửa đổi bất kỳ bảo đảm hay biện pháp khắc phục nào dành cho người tiêu dùng mà không thể bị loại trừ theo Australian Consumer Law hoặc luật bảo vệ người tiêu dùng bắt buộc áp dụng khác; nếu luật đó yêu cầu một biện pháp khắc phục, chúng tôi sẽ tuân thủ.</p>
+
+        <h3>4. Khôi phục &amp; Chuyển thiết bị</h3>
+        <p>Việc mở khóa Pro của bạn được gắn với ví đã thanh toán và được ghi lại on-chain. Kết nối lại cùng một ví trên bất kỳ thiết bị nào và nhấn <strong>Khôi phục</strong> trong phần Cài đặt để mở khóa lại mà không mất thêm phí — Ứng dụng xác minh quyền lợi của bạn bằng cách đọc sổ cái Solana công khai. Việc mở khóa cũng được lưu trữ cục bộ và, thông qua sao lưu Android, có thể được giữ lại sau khi cài đặt lại; bản ghi trên blockchain vẫn là nguồn xác thực cuối cùng. Người nắm giữ Seeker Genesis Token (SGT) nhận Pro miễn phí.</p>
+
+        <h3>5. Điều kiện &amp; Khả năng sử dụng</h3>
+        <p>Việc mua Pro không khả dụng tại các khu vực bị chế tài hoặc hạn chế được liệt kê trong mục <a href="#sanctions">Chế tài &amp; Khu vực bị hạn chế</a>. Bạn có trách nhiệm đảm bảo rằng việc mua và nắm giữ các token liên quan là hợp pháp tại khu vực pháp lý của bạn.</a> section. You are responsible for ensuring that purchasing and holding the relevant tokens is lawful in your jurisdiction.</p>
+
+        <h3>6. Không phải tư vấn tài chính</h3>
+        <p>Không có nội dung nào trong Ứng dụng hay Điều khoản này là tư vấn tài chính, đầu tư, hay thuế. Giá trị token có tính biến động và có thể giảm cũng như tăng. Bạn hoàn toàn chịu trách nhiệm về bất kỳ khoản thuế nào phát sinh từ việc bạn có được, nắm giữ, hay sử dụng token để thực hiện giao dịch mua.</p>
+
+        <h3>7. Thay đổi tính năng</h3>
+        <p>Chúng tôi có thể thêm, thay đổi, hay loại bỏ các tính năng cụ thể được bao gồm trong Pro theo thời gian. Chúng tôi sẽ không thu hồi việc mở khóa Pro mà bạn đã thanh toán, và tính năng radar bounty cốt lõi sẽ luôn miễn phí.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- DISCLAIMER & RISK DISCLOSURE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="disclaimer">
+        <h2>Miễn trừ trách nhiệm &amp; Công bố rủi ro</h2>
+
+        <div class="warning">
+            <p><strong>QUAN TRỌNG:</strong> BountySeeker chỉ được cung cấp nghiêm ngặt cho mục đích giải trí và cung cấp thông tin. Ứng dụng này KHÔNG được dùng làm căn cứ tin cậy cho bất kỳ mục đích nào. Mọi thông tin hiển thị có thể không chính xác, không đầy đủ, lỗi thời, gây hiểu lầm, hay gian lận.</p>
+        </div>
+
+        <h3>1. Không có bảo đảm hay cam kết</h3>
+        <p>Chúng tôi không đưa ra bất kỳ tuyên bố hay bảo đảm nào về tính chính xác, đầy đủ, độ tin cậy, tính hợp pháp, tính kịp thời, sự phù hợp, an toàn, hay khả dụng của bất kỳ thông tin nào hiển thị trong Ứng dụng này, bao gồm nhưng không giới hạn ở: danh sách bounty, số tiền thưởng, thời hạn, yêu cầu kỹ năng, chi tiết nhà tài trợ, quy trình nộp hồ sơ, mô tả dự án, phạm vi bug bounty, điều khoản thanh toán, hay bất kỳ dữ liệu nào khác.</p>
+
+        <h3>2. Không xác nhận hay chứng thực</h3>
+        <p>Việc hiển thị bất kỳ danh sách, nhà tài trợ, tổ chức, dự án, hay liên kết nào trong Ứng dụng không cấu thành sự xác nhận, giới thiệu, xác minh, kiểm chứng, hay liên kết dưới bất kỳ hình thức nào. Chúng tôi không có mối quan hệ với và không kiểm soát bất kỳ nguồn, trang web, nền tảng, nhà tài trợ, hay tổ chức bên thứ ba nào được tham chiếu trong Ứng dụng. Chúng tôi không xác minh danh tính, tính hợp pháp, hay độ tin cậy của bất kỳ nhà tài trợ bounty hay nền tảng nào.</p>
+
+        <h3>3. Nội dung bên thứ ba &amp; Liên kết bên ngoài</h3>
+        <p>Toàn bộ dữ liệu bounty được tự động lấy từ các API và trang web bên thứ ba không liên kết. Chúng tôi không có quyền kiểm soát biên tập đối với nội dung này. Các liên kết bên ngoài dẫn đến các trang web do bên thứ ba vận hành với các điều khoản, chính sách quyền riêng tư, và rủi ro riêng của họ. Việc truy cập các liên kết bên ngoài hoàn toàn là rủi ro của riêng bạn. Chúng tôi không chịu trách nhiệm về nội dung, tính chính xác, an toàn, thông lệ về quyền riêng tư, khả dụng, hay hành vi của bất kỳ trang web bên ngoài nào.</p>
+
+        <h3>4. Rủi ro tiền mã hóa &amp; Tài sản kỹ thuật số</h3>
+        <p>Một số danh sách bounty có thể liên quan đến phần thưởng bằng tiền mã hóa hoặc yêu cầu tương tác với các giao thức blockchain. Tiền mã hóa và tài sản kỹ thuật số có tính biến động cao, mang tính đầu cơ, và rủi ro. Các giao dịch trên mạng blockchain không thể đảo ngược. Các hợp đồng thông minh có thể chứa lỗi hoặc lỗ hổng bảo mật. Bạn có thể mất một phần hoặc toàn bộ số tiền của mình. Ứng dụng này KHÔNG cung cấp bất kỳ tư vấn tài chính, đầu tư, thuế, hay pháp lý nào. Bạn nên tham khảo ý kiến của các chuyên gia có trình độ trước khi tham gia vào bất kỳ cơ hội liên quan đến tiền mã hóa nào.</p>
+
+        <h3>5. Rủi ro bug bounty &amp; Nghiên cứu bảo mật</h3>
+        <p>Một số danh sách (đặc biệt là từ Immunefi và GitHub) liên quan đến nghiên cứu bảo mật và các chương trình bug bounty. Nghiên cứu bảo mật mang rủi ro pháp lý. Truy cập trái phép vào hệ thống máy tính là bất hợp pháp tại hầu hết các khu vực pháp lý, bất kể mục đích. Luôn đảm bảo bạn có sự cho phép rõ ràng, bằng văn bản trước khi kiểm tra bất kỳ hệ thống nào. Xem xét và tuân thủ các quy tắc, phạm vi, và chính sách công bố có trách nhiệm của từng chương trình. Chúng tôi không chịu trách nhiệm về bất kỳ hậu quả pháp lý nào phát sinh từ các hoạt động nghiên cứu bảo mật.</p>
+
+        <h3>6. Rủi ro về việc làm &amp; Hợp đồng</h3>
+        <p>Danh sách bounty có thể cấu thành công việc tự do, hợp đồng với nhà thầu độc lập, hay các hình thức làm việc khác. Chúng tôi không phải là người sử dụng lao động, cơ quan giới thiệu việc làm, hay trung gian. Chúng tôi không xác minh rằng các nhà tài trợ bounty sẽ trả thưởng, thực hiện các cam kết, hay tuân thủ luật lao động hay hợp đồng hiện hành. Bạn hoàn toàn chịu trách nhiệm hiểu và tuân thủ các luật về thuế, lao động, và hợp đồng hiện hành tại khu vực pháp lý của bạn.</p>
+
+        <h3>7. Rủi ro gian lận &amp; Lừa đảo</h3>
+        <p>Một số danh sách có thể là gian lận, gây hiểu lầm, hay lừa đảo. Chúng tôi không thể và không xác minh tính hợp pháp của bất kỳ danh sách nào. Hãy hết sức thận trọng. Không bao giờ gửi tiền mã hóa, cung cấp khóa riêng tư, chia sẻ thông tin tài chính cá nhân, hay thanh toán trước để phản hồi bất kỳ danh sách nào. Nếu điều gì đó có vẻ tốt đến mức khó tin, thì rất có thể đúng là như vậy.</p>
+
+        <h3>8. Không phải tư vấn tài chính hay pháp lý</h3>
+        <p>Không có nội dung nào trong Ứng dụng này cấu thành tư vấn tài chính, pháp lý, thuế, đầu tư, việc làm, hay chuyên môn dưới bất kỳ hình thức nào. Mọi thông tin chỉ được cung cấp cho mục đích giải trí và cung cấp thông tin. Hãy tham khảo ý kiến của các chuyên gia có trình độ trước khi đưa ra bất kỳ quyết định nào dựa trên thông tin trong Ứng dụng này.</p>
+
+        <h3>9. Chấp nhận rủi ro</h3>
+        <p>Bằng việc sử dụng BountySeeker, bạn thừa nhận và chấp nhận rằng: (a) mọi thông tin được cung cấp nguyên trạng chỉ cho mục đích giải trí; (b) thông tin đó không được dùng làm căn cứ tin cậy cho bất kỳ mục đích nào; (c) bạn chịu trách nhiệm đầy đủ và duy nhất đối với các quyết định, hành động của mình, và bất kỳ hậu quả nào từ đó; (d) bạn sẽ tự mình xác minh độc lập mọi thông tin trực tiếp với nguồn gốc trước khi thực hiện bất kỳ hành động nào; (e) bạn miễn trừ trách nhiệm cho chúng tôi đối với mọi nghĩa vụ phát sinh từ việc bạn sử dụng Ứng dụng.</p>
+
+        <h3>10. Giới hạn trách nhiệm</h3>
+        <p>Trong phạm vi tối đa được pháp luật hiện hành cho phép, chúng tôi minh thị từ chối mọi trách nhiệm đối với bất kỳ tổn thất, thiệt hại, tổn hại, thương tích, chi phí, hay phí tổn trực tiếp, gián tiếp, ngẫu nhiên, do hậu quả, đặc biệt, trừng phạt, hay mang tính răn đe nào dưới bất kỳ hình thức nào phát sinh từ hoặc liên quan đến: việc bạn sử dụng hoặc không thể sử dụng Ứng dụng; việc tin cậy vào bất kỳ thông tin nào được hiển thị; bất kỳ hồ sơ nộp, đơn đăng ký, giao dịch, hay hành động nào được thực hiện dựa trên thông tin trong Ứng dụng; bất kỳ tương tác nào với các trang web, nhà tài trợ, hay tổ chức bên thứ ba; hoặc bất kỳ sự không chính xác, lỗi, thiếu sót, chậm trễ, hay gian lận nào trong bất kỳ danh sách hay dữ liệu nào.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- SANCTIONS & RESTRICTED REGIONS -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="sanctions">
+        <h2>Chế tài &amp; Khu vực bị hạn chế</h2>
+        <p>BountySeeker tuân thủ các quy định chế tài quốc tế, bao gồm những quy định do các cơ quan sau quản lý:</p>
+        <ul>
+            <li><strong>OFAC</strong> — Văn phòng Kiểm soát Tài sản Nước ngoài Hoa Kỳ (U.S. Office of Foreign Assets Control), Bộ Tài chính Hoa Kỳ</li>
+            <li><strong>EU</strong> — Các biện pháp hạn chế của Liên minh Châu Âu</li>
+            <li><strong>UK</strong> — Chế tài tài chính của Bộ Tài chính Vương quốc Anh (His Majesty's Treasury, HMT)</li>
+            <li><strong>Australia</strong> — Danh sách chế tài hợp nhất của Bộ Ngoại giao và Thương mại (Department of Foreign Affairs and Trade, DFAT), Autonomous Sanctions Act 2011</li>
+            <li><strong>UN</strong> — Danh sách chế tài hợp nhất của Hội đồng Bảo an Liên Hợp Quốc</li>
+        </ul>
+
+        <h3>Khu vực bị hạn chế</h3>
+        <p>Ứng dụng không khả dụng tại các khu vực pháp lý sau do các lệnh chế tài quốc tế toàn diện và/hoặc các hạn chế quy định:</p>
+        <ul>
+            <li><strong>Bị chế tài toàn diện:</strong> Cuba (CU), Iran (IR), Triều Tiên (KP), Syria (SY), Nga (RU)</li>
+            <li><strong>Chế tài/hạn chế:</strong> Afghanistan (AF), Belarus (BY), Myanmar (MM), Venezuela (VE), Zimbabwe (ZW)</li>
+            <li><strong>Xung đột/bất ổn:</strong> Sudan (SD), Nam Sudan (SS), Somalia (SO), Yemen (YE), Libya (LY), Cộng hòa Dân chủ Congo (CD), Cộng hòa Trung Phi (CF), Lebanon (LB), Mali (ML), Haiti (HT)</li>
+        </ul>
+
+        <h3>Phương pháp sàng lọc</h3>
+        <p>Ứng dụng thực hiện sàng lọc địa lý nhiều lớp bằng cách sử dụng: quốc gia của thẻ SIM, quốc gia của mạng di động, vị trí GPS/mạng của thiết bị (nếu được cấp quyền), ngôn ngữ thiết bị, và ánh xạ múi giờ. Nếu Ứng dụng không thể xác định khu vực của bạn, quyền truy cập sẽ được cho phép theo mặc định.</p>
+
+        <h3>Crimea, Donetsk &amp; Luhansk</h3>
+        <p>Người dùng tại các khu vực bị Nga chiếm đóng của Ukraine (Crimea, Donetsk, Luhansk) có thể bị chặn theo phát hiện múi giờ của Nga. Các khu vực này chịu các biện pháp chế tài cụ thể của OFAC và EU.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- COPYRIGHT NOTICE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="copyright">
+        <h2>Thông báo bản quyền</h2>
+        <p>&copy; 2025 MidMightBit Games. Bảo lưu mọi quyền.</p>
+
+        <h3>Ứng dụng</h3>
+        <p>Ứng dụng BountySeeker, bao gồm mã nguồn gốc, thiết kế giao diện người dùng, đồ họa, và thương hiệu, là tài sản của MidMightBit Games và được bảo vệ bởi luật bản quyền và sở hữu trí tuệ hiện hành.</p>
+
+        <h3>Nhãn hiệu của bên thứ ba</h3>
+        <ul>
+            <li><strong>Solana</strong> là nhãn hiệu của Solana Foundation.</li>
+            <li><strong>Seeker</strong> và <strong>Saga</strong> là nhãn hiệu của Solana Mobile Inc.</li>
+            <li><strong>Superteam Earn</strong> là nhãn hiệu của Superteam Foundation.</li>
+            <li><strong>Gibwork</strong> là nhãn hiệu của chủ sở hữu tương ứng.</li>
+            <li><strong>Immunefi</strong> là nhãn hiệu của Immunefi AG.</li>
+            <li><strong>Sherlock</strong> là nhãn hiệu của chủ sở hữu tương ứng.</li>
+            <li><strong>Cloudflare</strong> là nhãn hiệu của Cloudflare, Inc.</li>
+            <li><strong>GitHub</strong> là nhãn hiệu của GitHub, Inc. (công ty con của Microsoft Corporation).</li>
+            <li><strong>Android</strong> là nhãn hiệu của Google LLC.</li>
+        </ul>
+        <p>Tất cả các nhãn hiệu bên thứ ba được đề cập trong Ứng dụng này là tài sản của chủ sở hữu tương ứng. Việc sử dụng các nhãn hiệu này không hàm ý bất kỳ sự xác nhận, liên kết, hay tài trợ nào.</p>
+
+        <h3>Nguồn gốc dữ liệu</h3>
+        <p>Dữ liệu danh sách bounty hiển thị trong Ứng dụng có nguồn gốc từ các API bên thứ ba công khai và vẫn là sở hữu trí tuệ của các nền tảng và người tạo nội dung tương ứng. BountySeeker tổng hợp dữ liệu này cho mục đích cung cấp thông tin và giải trí theo nguyên tắc sử dụng hợp lý / xử lý công bằng (fair use / fair dealing).</p>
+
+        <h3>DMCA / Khiếu nại bản quyền</h3>
+        <p>Nếu bạn cho rằng bất kỳ nội dung nào hiển thị trong Ứng dụng vi phạm bản quyền của bạn, vui lòng liên hệ với chúng tôi tại <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a> kèm theo: (a) xác định tác phẩm có bản quyền; (b) xác định tài liệu vi phạm; (c) thông tin liên hệ của bạn; (d) một tuyên bố về niềm tin thiện chí; và (e) một tuyên bố chịu trách nhiệm về tội khai man rằng thông tin là chính xác.</a> with: (a) identification of the copyrighted work; (b) identification of the infringing material; (c) your contact information; (d) a statement of good faith belief; and (e) a statement under penalty of perjury that the information is accurate.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- LICENCE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="licence">
+        <h2>Giấy phép</h2>
+
+        <h3>Giấy phép ứng dụng</h3>
+        <p>BountySeeker là phần mềm độc quyền. Bạn được cấp một giấy phép hạn chế, không độc quyền, không thể chuyển nhượng, có thể thu hồi để sử dụng Ứng dụng trên thiết bị cá nhân của bạn cho mục đích cá nhân, phi thương mại, tuân theo Điều khoản này và pháp luật hiện hành. Bạn không được: phân phối lại, cấp phép lại, bán, hay khai thác thương mại Ứng dụng; dịch ngược, giải mã, hay phân tách Ứng dụng trừ khi được pháp luật hiện hành cho phép (bao gồm EU Software Directive); hay xóa hay thay đổi bất kỳ thông báo sở hữu nào.</p>
+
+        <h3>Ghi công mã nguồn mở</h3>
+        <p>BountySeeker sử dụng các thư viện và thành phần mã nguồn mở sau:</p>
+        <ul>
+            <li><strong>AndroidX Libraries</strong> (Core, Compose, Navigation, Lifecycle, DataStore, WorkManager, Security-Crypto) — Apache License 2.0</li>
+            <li><strong>Jetpack Compose</strong> — Apache License 2.0</li>
+            <li><strong>Kotlin &amp; Kotlin Coroutines</strong> — Apache License 2.0</li>
+            <li><strong>Mobile Wallet Adapter (MWA)</strong> của Solana Mobile — Apache License 2.0</li>
+            <li><strong>Seeker Verify (seeker-verify)</strong> của AarDappvark — Apache License 2.0</li>
+            <li><strong>Google Tink</strong> — Apache License 2.0</li>
+            <li><strong>Material Design 3</strong> — Apache License 2.0</li>
+        </ul>
+
+        <h3>Apache License 2.0 (Tóm tắt)</h3>
+        <p>Được cấp phép theo Apache License, Version 2.0 ("Giấy phép"); bạn không được sử dụng các thành phần này trừ khi tuân thủ Giấy phép. Bạn có thể lấy một bản sao của Giấy phép tại <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank">https://www.apache.org/licenses/LICENSE-2.0</a>.</a>.</p>
+        <p>Trừ khi pháp luật hiện hành yêu cầu hoặc có thỏa thuận bằng văn bản, phần mềm được phân phối theo Giấy phép này được phân phối trên cơ sở "NGUYÊN TRẠNG", KHÔNG CÓ BẢO ĐẢM HAY ĐIỀU KIỆN DƯỚI BẤT KỲ HÌNH THỨC NÀO, dù rõ ràng hay ngụ ý. Xem Giấy phép để biết ngôn ngữ cụ thể quy định các quyền và giới hạn theo Giấy phép.</p>
+    </div>
+
+    <p style="text-align:center; color: var(--dim); font-size: 0.8rem; margin-top: 40px;">BountySeeker by MidMightBit Games &bull; Melbourne, VIC, Australia &bull; <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></a>
+    </p>
+</div>
+</body>
+</html>

@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BountySeeker — Jogi tudnivalók</title>
+    <style>
+        :root { --bg: #0a0a0f; --card: #14141f; --purple: #9945FF; --green: #14F195; --text: #e0e0e0; --dim: #888; --border: #2a2a3a; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; padding: 0 16px; }
+        .container { max-width: 800px; margin: 0 auto; padding: 40px 0 80px; }
+        h1 { color: var(--purple); font-size: 2rem; margin-bottom: 8px; }
+        h2 { color: var(--green); font-size: 1.4rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+        h3 { color: var(--purple); font-size: 1.1rem; margin: 20px 0 8px; }
+        p, li { color: var(--text); margin-bottom: 12px; }
+        ul, ol { padding-left: 24px; margin-bottom: 16px; }
+        a { color: var(--purple); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .subtitle { color: var(--dim); font-size: 0.9rem; margin-bottom: 24px; }
+        .nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0; }
+        .nav a { background: var(--card); padding: 8px 16px; border-radius: 8px; border: 1px solid var(--border); font-size: 0.85rem; }
+        .nav a:hover { border-color: var(--purple); }
+        .section { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin-bottom: 24px; }
+        .effective { color: var(--dim); font-size: 0.8rem; font-style: italic; }
+        .warning { background: #2a1a1a; border: 1px solid #ff4444; border-radius: 8px; padding: 16px; margin: 16px 0; }
+        .warning p { color: #ff8888; }
+        code { background: var(--card); padding: 2px 6px; border-radius: 4px; font-size: 0.85em; }
+        .langswitch { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 8px; }
+        .langswitch a { background: var(--card); padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border); font-size: 0.78rem; color: var(--dim); }
+        .langswitch a:hover { border-color: var(--purple); color: var(--text); }
+        .langswitch a.active { border-color: var(--purple); color: var(--purple); font-weight: 600; }
+        .notice { background: #13212e; border: 1px solid #2f6f8f; border-radius: 8px; padding: 12px 16px; margin: 16px 0; font-size: 0.9rem; }
+        .notice a { color: var(--green); }
+        html[dir=rtl] body { direction: rtl; }
+        html[dir=rtl] ul, html[dir=rtl] ol { padding-left: 0; padding-right: 24px; }
+        @media (max-width: 600px) { h1 { font-size: 1.5rem; } h2 { font-size: 1.2rem; } .section { padding: 16px; } }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>BountySeeker</h1>
+    <p class="subtitle">Jogi információk &amp; szabályzatok</p>
+    <p class="effective">Hatálybalépés napja: February 17, 2025 | Utolsó frissítés: August 1, 2026</p>
+
+        <nav class="langswitch" aria-label="Language">
+        <a href="/bountyseeker-legal/">English</a>
+        <a href="/bountyseeker-legal/es/">Español</a>
+        <a href="/bountyseeker-legal/pt-BR/">Português</a>
+        <a href="/bountyseeker-legal/fr/">Français</a>
+        <a href="/bountyseeker-legal/it/">Italiano</a>
+        <a href="/bountyseeker-legal/ro/">Română</a>
+        <a href="/bountyseeker-legal/de/">Deutsch</a>
+        <a href="/bountyseeker-legal/nl/">Nederlands</a>
+        <a href="/bountyseeker-legal/sv/">Svenska</a>
+        <a href="/bountyseeker-legal/hu/" class="active">Magyar</a>
+        <a href="/bountyseeker-legal/fil/">Filipino</a>
+        <a href="/bountyseeker-legal/ru/">Русский</a>
+        <a href="/bountyseeker-legal/uk/">Українська</a>
+        <a href="/bountyseeker-legal/pl/">Polski</a>
+        <a href="/bountyseeker-legal/cs/">Čeština</a>
+        <a href="/bountyseeker-legal/el/">Ελληνικά</a>
+        <a href="/bountyseeker-legal/ja/">日本語</a>
+        <a href="/bountyseeker-legal/ko/">한국어</a>
+        <a href="/bountyseeker-legal/zh-CN/">简体中文</a>
+        <a href="/bountyseeker-legal/zh-TW/">繁體中文</a>
+        <a href="/bountyseeker-legal/vi/">Tiếng Việt</a>
+        <a href="/bountyseeker-legal/th/">ไทย</a>
+        <a href="/bountyseeker-legal/hi/">हिन्दी</a>
+        <a href="/bountyseeker-legal/bn/">বাংলা</a>
+        <a href="/bountyseeker-legal/ur/">اردو</a>
+        <a href="/bountyseeker-legal/ar/">العربية</a>
+        <a href="/bountyseeker-legal/id/">Bahasa Indonesia</a>
+        <a href="/bountyseeker-legal/tr/">Türkçe</a>
+    </nav>
+    <div class="notice"><p>Nem hivatalos fordítás, csak a kényelem érdekében. Eltérés esetén az angol nyelvű változat az irányadó és jogilag kötelező szöveg. <a href="/bountyseeker-legal/">English</a></p></div>
+<nav class="nav">
+        <a href="#privacy">Adatvédelmi szabályzat</a>
+        <a href="#terms">Felhasználási feltételek</a>
+        <a href="#payments">Pro &amp; fizetések</a>
+        <a href="#disclaimer">Felelősségkizárás &amp; kockázat</a>
+        <a href="#sanctions">Szankciók &amp; régiók</a>
+        <a href="#copyright">Szerzői jog</a>
+        <a href="#licence">Licenc</a>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- PRIVACY POLICY -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="privacy">
+        <h2>Adatvédelmi szabályzat</h2>
+        <p>A BountySeekert ("az Alkalmazás", "mi", "minket", "miénk") a MidMightBit Games fejleszti, amely ABN-nel rendelkező vállalkozás, székhelye Melbourne, VIC, Ausztrália. Elkötelezettek vagyunk az Ön adatainak védelme mellett az Australian Privacy Act 1988, a General Data Protection Regulation (GDPR) (EU/UK), a California Consumer Privacy Act (CCPA) / California Privacy Rights Act (CPRA), az Act on the Protection of Personal Information (APPI) (Japán), a Personal Information Protection Act (PIPA) (Dél-Korea) és a Personal Data Protection Act (PDPA) (Szingapúr) rendelkezéseivel összhangban.</p>
+
+        <h3>1. Az általunk gyűjtött adatok</h3>
+        <p><strong>Az Ön által közvetlenül megadott adatok:</strong></p>
+        <ul>
+            <li><strong>Nyilvános tárcakulcs:</strong> Amikor a Sign In With Solana (SIWS) szolgáltatáson keresztül jelentkezik be, Solana-tárcájának nyilvános címe titkosított tárolóban (EncryptedSharedPreferences) helyben, az eszközén kerül mentésre. Nyilvános kulcsát kizárólag a Seeker Genesis Token (SGT) tulajdonjogának lánc-alapú (on-chain) ellenőrzésére használjuk.</li>
+            <li><strong>Készségbeállítások:</strong> Az Ön által kiválasztott készségkategóriák és egyéni címkék az Android DataStore segítségével, helyben, az eszközén kerülnek tárolásra.</li>
+            <li><strong>Értesítési beállítások:</strong> Az Ön által választott ellenőrzési gyakoriság, forráskapcsolók és RSS-hírcsatorna URL-ek helyben, az eszközén kerülnek tárolásra.</li>
+        </ul>
+        <p><strong>Automatikusan gyűjtött adatok:</strong></p>
+        <ul>
+            <li><strong>Hozzávetőleges helyzet (csak régió):</strong> Ha megadja az opcionális ACCESS_COARSE_LOCATION engedélyt, kizárólag szankciós/megfelelőségi szűrés céljából érzékeljük az országkódját. Ezek az adatok az egyszeri ellenőrzésen túl nem kerülnek tárolásra, továbbításra vagy naplózásra. Ha a helyadat-hozzáférés engedélyezése elmarad, a SIM-kártya országára, a hálózat országára, az eszköz nyelvi beállítására vagy az időzónára támaszkodunk — ezek egyike sem kerül továbbításra az eszközről.</li>
+            <li><strong>Névtelen használati statisztika:</strong> Az Alkalmazás névtelen, összesített használati eseményeket (például: alkalmazás megnyitása, bevezető folyamat befejezése, tárca csatlakoztatása, bounty-k frissítése, egy bounty megnyitása, Pro megvásárlása) küld egy általunk üzemeltetett elemzési végpontra. Minden eseményt a hálózat szélén kétbetűs országkódra és naptári napra redukálunk, és kizárólag összesített számként tárolunk. Nem kerül tárolásra vagy eseményhez rendelésre sem tárcacím, sem IP-cím, sem eszközazonosító, sem név, sem bármely egyéb személyes adat. Az elemzési adatok semmi olyat nem tartalmaznak, ami Önt vagy eszközét azonosítaná, és soha nem használjuk hirdetésre, illetve nem adjuk el senkinek. Mivel egyetlen esemény sincs azonosítóhoz kötve, nincs mit lekérdezni vagy törölni Önről; az Alkalmazás eltávolítása leállít minden továbbítást. Az elemzési szolgáltatóról lásd a 4. szakaszt.</li>
+        </ul>
+        <p><strong>Adatok, amelyeket NEM gyűjtünk:</strong></p>
+        <ul>
+            <li>NEM gyűjtjük az Ön nevét, e-mail-címét, telefonszámát, IP-címét vagy bármely más személyazonosításra alkalmas adatot (PII).</li>
+            <li>NEM használunk hirdetési SDK-kat, alkalmazások közötti nyomkövetőket, viselkedésalapú profilalkotó könyvtárakat vagy harmadik féltől származó adatközvetítői szolgáltatásokat. Az egyetlen elemzési adat, amelyet gyűjtünk, a fent leírt névtelen, összesített ország-és-nap szerinti eseményszám, amely nem tartalmaz személyes adatot.</li>
+            <li>NEM gyűjtjük és nem férünk hozzá az Ön privát kulcsaihoz, seed phrase-eihez vagy tárcaegyenlegeihez.</li>
+            <li>NEM hozunk létre felhasználói fiókokat vagy profilokat semmilyen szerveren.</li>
+            <li>NEM gyűjtünk eszközazonosítókat (IMEI, Android-azonosító, hirdetési azonosító).</li>
+        </ul>
+
+        <h3>2. Hogyan használjuk fel az adatokat</h3>
+        <ul>
+            <li><strong>Nyilvános tárcakulcs:</strong> Az SGT tulajdonjogának ellenőrzésére a Solana RPC-n keresztül (csak olvasható, lánc-alapú lekérdezés).</li>
+            <li><strong>Készségbeállítások:</strong> A bounty-ajánlatok az Ön készségeivel való összepárosítására, teljes egészében az eszközön.</li>
+            <li><strong>Régióadatok:</strong> A nemzetközi szankciós előírások betartására, a szankcionált régiókból érkező hozzáférés blokkolásával.</li>
+        </ul>
+
+        <h3>3. Adattárolás &amp; biztonság</h3>
+        <p>Minden személyes és felhasználót azonosító adat kizárólag az Ön eszközén kerül tárolásra. Az egyetlen információ, amely eszközéről egy általunk üzemeltetett szolgáltatáshoz eljut, az 1. szakaszban leírt névtelen, összesített elemzési adat (ország és nap szerinti számok, amelyek nem tartalmaznak személyes adatot). A tárcaadatokat az Android EncryptedSharedPreferences funkciója titkosítja, amelyet az Android Keystore és a Google Tink támogat. A beállítások az Android DataStore-ban kerülnek tárolásra (titkosítatlanul, kizárólag az eszközön). A névtelen elemzési végponttól eltekintve nem üzemeltetünk felhasználói adatbázist vagy felhőalapú tárolást, nem kezelünk felhasználói fiókokat, és nem tartunk fenn személyes adatot Önről.</p>
+
+        <h3>4. Harmadik féltől származó szolgáltatások &amp; adatmegosztás</h3>
+        <p>Az Ön személyes adatait NEM adjuk el, adjuk bérbe, cseréljük el vagy osztjuk meg harmadik féllel annak saját céljaira. Az Alkalmazás csak olvasási (read-only) HTTP-kéréseket küld a következő harmadik féltől származó API-knak, hogy nyilvánosan elérhető bounty-ajánlatokat kérjen le:</p>
+        <ul>
+            <li>Superteam Earn (superteam.fun) — a Solana ökoszisztémából származó bounty-k</li>
+            <li>Gibwork (api.gib.work) — Solana-natív feladatok</li>
+            <li>GitHub API (api.github.com) — nyílt forráskódú bounty-ügyek</li>
+            <li>Immunefi nem hivatalos tükörszerver (raw.githubusercontent.com) — bug bounty programok</li>
+            <li>Sherlock (audits.sherlock.xyz) — okosszerződés-auditverseny</li>
+            <li>Solana RPC (api.mainnet-beta.solana.com) — az SGT lánc-alapú ellenőrzése, a Pro-jogosultság lekérdezése és a fizetések közvetítése</li>
+        </ul>
+        <p>Ezek a bounty-ajánlatokra vonatkozó kérések hitelesítés nélküliek, csak olvashatók, és nem továbbítanak felhasználói adatot. Kizárólag nyilvánosan elérhető URL-ek kerülnek lekérésre. Minden harmadik féltől származó szolgáltatásnak saját adatvédelmi szabályzata van, amelynek elolvasását javasoljuk.</p>
+        <p><strong>Elemzési szolgáltató:</strong> Az 1. szakaszban leírt névtelen, összesített használati elemzés egy általunk üzemeltetett, a Cloudflare Workers szolgáltatáson lévő végpontra kerül továbbításra (<code>bountyseeker-analytics.aardappvark.workers.dev</code>). A Cloudflare infrastruktúra-szolgáltatóként jár el, és a hálózat szélén minden kérést feldolgoz az országkód meghatározásához; nem kerül megőrzésre sem személyes adat, sem tárcacím, sem IP-cím. A Cloudflare edge-forgalommal kapcsolatos kezelésére saját adatvédelmi szabályzata az irányadó.</p>
+        <p><strong>Lánc-alapú (on-chain) fizetések:</strong> Ha megvásárolja a Pro-t, a fizetés egy szokásos Solana blokklánc-tranzakció, amelyet közvetlenül az Ön saját tárcájából küld a fejlesztő nyilvános címére. Ez véglegesen és nyilvánosan rögzítésre kerül a Solana főkönyvben, amely decentralizált és a mi ellenőrzésünkön kívül esik. A tranzakció non-custodial (nem letétkezelői) jellegű — soha nem kapjuk meg, nem tartjuk és nem férünk hozzá az Ön pénzeszközeihez —, és nem tartalmaz további személyes adatot. A teljes feltételekért lásd a <a href="#payments">Pro vásárlások &amp; fizetések</a> szakaszt.</a> section for full terms.</p>
+
+        <h3>5. Gyermekek adatvédelme (COPPA / korhatár)</h3>
+        <p>A BountySeekert nem 18 éven aluliak általi használatra szánták. Tudatosan nem gyűjtünk személyes adatot 18 éven aluli gyermekektől. Az Alkalmazás kriptovaluta-bounty-ajánlatokkal és tárca-technológiával való interakciót foglal magában, ami kiskorúak számára nem megfelelő. Ha Ön 18 éven aluli, nem használhatja ezt az Alkalmazást. Ha tudomásunkra jut, hogy egy felhasználó 18 éven aluli, lépéseket teszünk az adott felhasználóhoz kapcsolódó adatok eltávolítására.</p>
+
+        <h3>6. Az Ön jogai</h3>
+        <p>Mivel minden adat helyben, az Ön eszközén kerül tárolásra, és ahhoz nekünk nincs hozzáférésünk:</p>
+        <ul>
+            <li><strong>Hozzáférés &amp; hordozhatóság:</strong> Az Ön adatai már most is az Ön birtokában vannak, az eszközén.</li>
+            <li><strong>Törlés:</strong> Az Alkalmazás eltávolítása vagy az alkalmazásadatok törlése véglegesen töröl minden tárolt adatot. A tárcaadatok eltávolításához a Beállításokban is leválaszthatja tárcáját.</li>
+            <li><strong>Helyesbítés:</strong> Készségprofilját és beállításait bármikor szerkesztheti az Alkalmazáson belül.</li>
+            <li><strong>Tiltakozás / korlátozás:</strong> Bármikor kikapcsolhat bármely bounty-forrást vagy értesítést.</li>
+            <li><strong>GDPR szerinti érintetti kérelmek:</strong> Az EU/UK lakosai a <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a> címen léphetnek velünk kapcsolatba. Mivel azonban a mi oldalunkon nem tárolunk adatot, a törlés az Alkalmazás eltávolításával valósul meg.</a>. However, as we hold no data on our side, deletion is achieved by uninstalling the App.</li>
+            <li><strong>CCPA/CPRA szerinti kérelmek:</strong> Kaliforniai lakosok: nem adjuk el és nem osztjuk meg a személyes adatokat. Ellenőrzés céljából felvehetik velünk a kapcsolatot a <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a> címen.</a>.</li>
+            <li><strong>Do Not Track:</strong> Az Alkalmazás nem követi nyomon a felhasználókat weboldalak vagy alkalmazások között. Alapértelmezés szerint tiszteletben tartjuk a Do Not Track jelzéseket, mivel nem végzünk nyomon követést.</li>
+        </ul>
+
+        <h3>7. Adatmegőrzés</h3>
+        <p>Az adatok csak addig kerülnek megőrzésre az Ön eszközén, amíg az Alkalmazás telepítve van. Az Alkalmazás eltávolítása véglegesen töröl minden helyi adatot, és leállít minden elemzési továbbítást. Az 1. szakaszban leírt névtelen, összesített elemzési számokat kizárólag összesített formában őrizzük meg; mivel nem tartalmaznak azonosítót, egyetlen felhasználóhoz sem köthetők, és egyetlen felhasználó számára sem törölhetők. Semmilyen szerveren nem őrzünk meg személyes adatot.</p>
+
+        <h3>8. Nemzetközi adattovábbítás</h3>
+        <p>Az Ön személyes adatai a helyi eszközén maradnak, és nem kerülnek nemzetközi továbbításra. Az 1. szakaszban leírt névtelen elemzési adatok a Cloudflare globális hálózati szélén kerülnek feldolgozásra, és előfordulhat, hogy az Ön országától eltérő országban kezelik őket; ezek nem tartalmaznak személyes adatot. Az Alkalmazás emellett csak olvasási API-kéréseket küld harmadik felek (GitHub, Superteam stb.) által üzemeltetett szervereknek, de e kérések során nem továbbít felhasználói adatot.</p>
+
+        <h3>9. E szabályzat módosításai</h3>
+        <p>Előfordulhat, hogy időről időre frissítjük ezt az Adatvédelmi szabályzatot. A módosításokat a fenti "Utolsó frissítés" dátum tükrözi. Az Alkalmazás módosítások utáni további használata a frissített szabályzat elfogadását jelenti.</p>
+
+        <h3>10. Kapcsolat</h3>
+        <p>Adatvédelmi kérdések vagy érintetti kérelmek esetén:<br>
+        E-mail: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a><br>
+        Fejlesztő: MidMightBit Games, Melbourne, VIC, Ausztrália</a><br>
+        Developer: MidMightBit Games, Melbourne, VIC, Australia</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- TERMS OF SERVICE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="terms">
+        <h2>Felhasználási feltételek</h2>
+        <p>A BountySeeker ("az Alkalmazás") letöltésével, telepítésével vagy használatával Ön elfogadja, hogy a jelen Felhasználási feltételek ("Feltételek") kötik. Ha nem fogadja el a jelen Feltételeket, nem használhatja az Alkalmazást.</p>
+
+        <h3>1. Jogosultság</h3>
+        <p>Az Alkalmazás használatához legalább 18 évesnek kell lennie. Az Alkalmazás használatával Ön kijelenti és szavatolja, hogy legalább 18 éves, és rendelkezik a jelen Feltételek megkötéséhez szükséges jogképességgel. Az Alkalmazás nem érhető el szankcionált vagy korlátozott régiókban tartózkodó személyek számára (lásd a Szankciók &amp; korlátozott régiók szakaszt).</p>
+
+        <h3>2. A szolgáltatás jellege</h3>
+        <p>A BountySeeker egy újdonságjellegű és tájékoztató célú eszköz, amely automatikusan összegyűjti a nyilvánosan elérhető, nem kapcsolt harmadik féltől származó bounty- és feladatajánlatokat. Az Alkalmazás kizárólag tájékoztató és szórakoztató célokra szolgál. Az Alkalmazás NEM állásbörze, munkaközvetítő ügynökség, munkaerő-közvetítő szolgáltatás, toborzási platform, pénzügyi tanácsadó szolgáltatás, befektetési platform vagy bármilyen típusú közvetítő. Nem segítjük elő, nem közvetítjük és nem veszünk részt semmilyen tranzakcióban, szerződésben vagy megállapodásban Ön és bármely bounty-szponzor, platform vagy harmadik fél között.</p>
+        <p>Az Alkalmazás egy opcionális, egyszeri, alkalmazáson belüli vásárlást ("Pro") kínál, amely további, haladó felhasználóknak szóló funkciókat old fel <em>az Alkalmazáson belül</em>. E vásárlás kizárólag az Alkalmazás funkcióira vonatkozik; nem változtatja meg a fent leírt tájékoztató, nem közvetítő jellegű bounty-ajánlatok jellegét, és nem hoz létre munkaviszonyt, megbízási vagy közvetítői kapcsolatot. A teljes feltételekért lásd a <a href="#payments">Pro vásárlások &amp; fizetések</a> szakaszt.</a> section for full terms.</p>
+
+        <h3>3. Szavatosság kizárása</h3>
+        <p>AZ ALKALMAZÁS "ADOTT ÁLLAPOTBAN" ÉS "AMENNYIBEN ELÉRHETŐ" ALAPON KERÜL RENDELKEZÉSRE BOCSÁTÁSRA, BÁRMINEMŰ SZAVATOSSÁG NÉLKÜL, LEGYEN AZ KIFEJEZETT, VÉLELMEZETT, JOGSZABÁLYON ALAPULÓ VAGY EGYÉB. A VONATKOZÓ JOG ÁLTAL MEGENGEDETT LEGNAGYOBB MÉRTÉKBEN (IDEÉRTVE TÖBBEK KÖZÖTT AZ AUSTRALIAN CONSUMER LAW, SCHEDULE 2 OF THE COMPETITION AND CONSUMER ACT 2010 (CTH) RENDELKEZÉSEIT IS), KIZÁRUNK MINDEN SZAVATOSSÁGOT, TÖBBEK KÖZÖTT, DE NEM KIZÁRÓLAG AZ ELADHATÓSÁGRA, AZ ADOTT CÉLRA VALÓ ALKALMASSÁGRA, A PONTOSSÁGRA, A TELJESSÉGRE, A MEGBÍZHATÓSÁGRA, AZ ELÉRHETŐSÉGRE, AZ IDŐSZERŰSÉGRE, A JOGSÉRTÉSMENTESSÉGRE ÉS A JOGCÍMRE VONATKOZÓ SZAVATOSSÁGOT.</p>
+        <p>A jelen Feltételek semmilyen rendelkezése nem zárja ki, korlátozza vagy módosítja az Australian Consumer Law vagy más alkalmazandó kötelező fogyasztóvédelmi jogszabály által biztosított fogyasztói garanciát, jogot vagy jogorvoslatot, amely megállapodással nem zárható ki, korlátozható vagy módosítható.</p>
+
+        <h3>4. Felelősségkorlátozás</h3>
+        <p>A VONATKOZÓ JOG ÁLTAL MEGENGEDETT LEGNAGYOBB MÉRTÉKBEN SEMMILYEN ESETBEN NEM VAGYUNK FELELŐSEK SEMMILYEN KÖZVETLEN, KÖZVETETT, VÉLETLENSZERŰ, KÜLÖNLEGES, KÖVETKEZMÉNYES, BÜNTETŐ JELLEGŰ VAGY PÉLDASTATUÁLÓ KÁRÉRT, IDEÉRTVE TÖBBEK KÖZÖTT AZ ELMARADT HASZONBÓL, A JÓ HÍRNÉV ELVESZTÉSÉBŐL, AZ ADATVESZTÉSBŐL, AZ ELMARADT ÜZLETI LEHETŐSÉGBŐL VAGY EGYÉB IMMATERIÁLIS VESZTESÉGBŐL EREDŐ KÁROKAT, AMELYEK AZ ALKALMAZÁS HASZNÁLATÁBÓL VAGY HASZNÁLATÁNAK LEHETETLENSÉGÉBŐL EREDNEK VAGY AZZAL ÖSSZEFÜGGÉSBEN MERÜLNEK FEL, MÉG AKKOR IS, HA TÁJÉKOZTATTAK BENNÜNKET AZ ILYEN KÁROK BEKÖVETKEZÉSÉNEK LEHETŐSÉGÉRŐL.</p>
+        <p>Amennyiben a felelősség a vonatkozó jog szerint nem zárható ki (például az Australian Consumer Law alapján), az Önnel szembeni teljes felelősségünk minden igény tekintetében a következők közül a magasabb összegre korlátozódik: (a) az igényt megelőző twelve (12) hónapban az Alkalmazásért és bármely alkalmazáson belüli vásárlásért nekünk fizetett teljes összeg, vagy (b) AUD $50. Az alap Alkalmazás ingyenesen letölthető és használható; az opcionális Pro-feloldás egy egyszeri, kriptovalutában fizetett vásárlás (lásd <a href="#payments">Pro vásárlások &amp; fizetések</a>). Mivel a Pro-fizetések lánc-alapon, közvetlenül a fejlesztő tárcájába történnek, és visszavonhatatlanok, visszatérítés nem érhető el, kivéve, ha egy kötelező fogyasztói garancia ezt előírja.</a>). Because Pro payments are made on-chain directly to the developer's wallet and are irreversible, no refund is available except where a mandatory consumer guarantee requires one.</p>
+
+        <h3>5. Harmadik féltől származó tartalom &amp; linkek</h3>
+        <p>Az Alkalmazás olyan harmadik féltől származó weboldalakról és szolgáltatásokról jelenít meg tartalmat, illetve mutat rájuk linkeket, amelyek nincsenek a tulajdonunkban, és amelyeket nem mi ellenőrzünk. Nincs ellenőrzésünk, és semmilyen felelősséget nem vállalunk bármely harmadik féltől származó weboldal vagy szolgáltatás tartalmáért, pontosságáért, adatvédelmi szabályzatáért, gyakorlatáért vagy elérhetőségéért. Ön tudomásul veszi és elfogadja, hogy nem vagyunk felelősek semmilyen kárért vagy veszteségért, amely az Alkalmazáson keresztül elért harmadik féltől származó tartalom, weboldal vagy szolgáltatás használatából vagy az azokra való hagyatkozásból ered.</p>
+
+        <h3>6. Szellemi tulajdon</h3>
+        <p>A BountySeeker alkalmazás, eredeti forráskódja, dizájnja és márkajelzése a MidMightBit Games tulajdona. A bounty-ajánlati adatok a megfelelő harmadik féltől származó platformoktól származnak, és azok tulajdonában maradnak. A Solana, a Seeker és a kapcsolódó védjegyek a Solana Foundation, illetve a Solana Mobile Inc. tulajdonát képezik.</p>
+
+        <h3>7. Elfogadható használat</h3>
+        <p>Ön vállalja, hogy nem: (a) használja az Alkalmazást semmilyen jogellenes célra; (b) kísérli meg az Alkalmazás visszafejtését, dekompilálását vagy módosítását, kivéve amennyiben azt a vonatkozó jog megengedi; (c) használja az Alkalmazást rosszindulatú tartalom továbbítására; (d) használja az Alkalmazást olyan módon, amely károsíthatja, működésképtelenné teheti vagy akadályozhatja az Alkalmazást, illetve zavarhatja bármely más fél használatát; (e) automatizált rendszereket használ adatok kinyerésére vagy lekaparására az Alkalmazásból a normál használatot meghaladó mértékben.</p>
+
+        <h3>8. Kártalanítás</h3>
+        <p>Ön vállalja, hogy kártalanítja, megvédi és mentesíti a MidMightBit Gamest, annak tisztségviselőit, igazgatóit, alkalmazottait, megbízottait és kapcsolt vállalkozásait minden olyan igény, kár, kötelezettség, veszteség, felelősség, költség és kiadás alól, amely a következőkből ered: (a) az Alkalmazás Ön általi használata; (b) a jelen Feltételek Ön általi megszegése; (c) bármely harmadik féltől származó weboldallal, bounty-szponzorral vagy platformmal való interakciója; vagy (d) bármely, az Alkalmazásban megjelenített információ alapján Ön által tett beadvány, jelentkezés vagy intézkedés.</p>
+
+        <h3>9. Megszüntetés</h3>
+        <p>Fenntartjuk a jogot, hogy bármikor, előzetes értesítés nélkül megszüntessük vagy módosítsuk az Alkalmazást. Ön bármikor abbahagyhatja az Alkalmazás használatát annak eltávolításával. A jelen Feltételek a megszüntetést követően is hatályban maradnak, amennyiben az szükséges.</p>
+
+        <h3>10. Irányadó jog &amp; joghatóság</h3>
+        <p>A jelen Feltételekre Victoria állam (Ausztrália) joga irányadó, és azokat e jog szerint kell értelmezni. A jelen Feltételekből eredő bármely jogvita a Victoria állam (Ausztrália) bíróságainak kizárólagos joghatósága alá tartozik, kivéve, ha a kötelező fogyasztóvédelmi jogszabályok másként rendelkeznek.</p>
+
+        <h3>11. Részleges érvénytelenség</h3>
+        <p>Ha a jelen Feltételek bármely rendelkezése érvénytelennek vagy végrehajthatatlannak minősül, a fennmaradó rendelkezések teljes mértékben hatályban maradnak.</p>
+
+        <h3>12. Teljes megállapodás</h3>
+        <p>A jelen Feltételek az Adatvédelmi szabályzattal, a Pro vásárlások &amp; fizetések feltételeivel, a Felelősségkizárással, a Szankciós szabályzattal, a Szerzői jogi közleménnyel és a Licenccel együtt alkotják az Ön és a MidMightBit Games közötti teljes megállapodást az Alkalmazással kapcsolatban.</p>
+
+        <h3>13. Kapcsolat</h3>
+        <p>A jelen Feltételekkel kapcsolatos kérdések esetén:<br>
+        E-mail: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></a></p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- PRO PURCHASES & PAYMENTS -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="payments">
+        <h2>Pro vásárlások &amp; fizetések</h2>
+        <p>Az alap bounty-radar örökre ingyenes marad. A "Pro" egy opcionális, egyszeri feloldása az Alkalmazáson belüli, haladó felhasználóknak szóló további funkcióknak — további bounty-források (mint a Gibwork, az Immunefi és a Sherlock), korlátlan egyéni RSS-hírcsatornák, gyakoribb háttérellenőrzések, valamint fejlett rendezési és szűrési lehetőségek. A Pro megvásárlása teljesen opcionális, és soha nem szükséges az ingyenes funkciók használatához.</p>
+
+        <h3>1. Ár &amp; fizetési mód</h3>
+        <p>A Pro megvásárlása úgy történik, hogy Ön egy fix összegű SOL-t vagy SKR-t fizet közvetlenül a saját Solana-tárcájából a fejlesztő nyilvános tárcacímére. A fizetés a Solana blokkláncon történik, és <strong>non-custodial</strong> (nem letétkezelői) jellegű — az Alkalmazás és a MidMightBit Games soha, egyetlen pillanatban sem kapja meg, tartja vagy éri el az Ön pénzeszközeit vagy privát kulcsait. Az ár egy fix mennyiségű token; ez <strong>nincs rögzítve</strong> semmilyen fiat valutához, és a fiat-egyenértékű érték a token piaci árával együtt fog ingadozni.</p>
+
+        <h3>2. Hálózati díjak</h3>
+        <p>Minden blokklánc-hálózati (gas) díjat a Solana hálózat határoz meg, ezek elkülönülnek a Pro árától, és az Ön felelősségét képezik.</p>
+
+        <h3>3. Véglegesség — nincs visszatérítés</h3>
+        <div class="warning">
+            <p><strong>A blokklánc-tranzakciók VÉGLEGESEK és VISSZAVONHATATLANOK.</strong> Amint egy fizetés elküldésre kerül a Solana hálózatnak, azt sem mi, sem senki más nem tudja visszavonni, törölni, visszatéríteni vagy visszaterhelni. Kérjük, győződjön meg róla, hogy valóban vásárolni kíván, mielőtt aláírja a tranzakciót.</p>
+        </div>
+        <p>A jog által megengedett legnagyobb mértékben minden Pro-vásárlás vissza nem téríthető. E szakasz egyetlen rendelkezése sem zárja ki, korlátozza vagy módosítja az Australian Consumer Law vagy más alkalmazandó kötelező fogyasztóvédelmi jogszabály alapján ki nem zárható fogyasztói garanciát vagy jogorvoslatot; ahol egy ilyen jogszabály jogorvoslatot ír elő, azt biztosítani fogjuk.</p>
+
+        <h3>4. Visszaállítás &amp; eszközök közötti átvitel</h3>
+        <p>Az Ön Pro-feloldása ahhoz a tárcához van kötve, amely fizetett, és lánc-alapon kerül rögzítésre. Csatlakoztassa ugyanazt a tárcát bármely eszközön, majd koppintson a <strong>Visszaállítás</strong> gombra a Beállításokban, hogy további díj nélkül újra feloldja azt — az Alkalmazás a nyilvános Solana főkönyv beolvasásával ellenőrzi az Ön jogosultságát. A feloldás emellett helyben is tárolásra kerül, és Android biztonsági mentés révén túlélheti az újratelepítést; a blokklánc-bejegyzés marad a mérvadó forrás. A Seeker Genesis Token (SGT) birtokosai díjmentesen kapják meg a Pro-t.</p>
+
+        <h3>5. Jogosultság &amp; elérhetőség</h3>
+        <p>A Pro-vásárlások nem érhetők el a <a href="#sanctions">Szankciók &amp; korlátozott régiók</a> szakaszban felsorolt szankcionált vagy korlátozott régiókban. Ön felelős annak biztosításáért, hogy a vonatkozó tokenek megvásárlása és tartása jogszerű az Ön joghatósága szerint.</a> section. You are responsible for ensuring that purchasing and holding the relevant tokens is lawful in your jurisdiction.</p>
+
+        <h3>6. Nem minősül pénzügyi tanácsadásnak</h3>
+        <p>Sem az Alkalmazásban, sem a jelen Feltételekben foglaltak nem minősülnek pénzügyi, befektetési vagy adótanácsadásnak. A tokenek értéke volatilis, és csökkenhet, illetve emelkedhet is. Ön kizárólagosan felelős a token vásárlás céljából történő megszerzéséből, tartásából vagy felhasználásából eredő bármely adóért.</p>
+
+        <h3>7. Funkciók módosítása</h3>
+        <p>Idővel hozzáadhatjuk, módosíthatjuk vagy eltávolíthatjuk a Pro-ban foglalt konkrét funkciókat. Nem vonjuk vissza az Ön által már kifizetett Pro-feloldást, és az alap bounty-radar ingyenes marad.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- DISCLAIMER & RISK DISCLOSURE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="disclaimer">
+        <h2>Felelősségkizárás &amp; kockázati tájékoztató</h2>
+
+        <div class="warning">
+            <p><strong>FONTOS:</strong> A BountySeeker kizárólag újdonságjellegű, tájékoztató és szórakoztató célokra szolgál. Erre az Alkalmazásra semmilyen célból nem szabad hagyatkozni. A megjelenített összes információ pontatlan, hiányos, elavult, félrevezető vagy csalárd lehet.</p>
+        </div>
+
+        <h3>1. Nincsenek szavatosságok vagy garanciák</h3>
+        <p>Semmilyen kijelentést vagy szavatosságot nem vállalunk az ezen Alkalmazásban megjelenített információk pontosságával, teljességével, megbízhatóságával, jogszerűségével, időszerűségével, alkalmasságával, biztonságával vagy elérhetőségével kapcsolatban, ideértve többek között: a bounty-ajánlatokat, a jutalom összegeket, a határidőket, a készségkövetelményeket, a szponzori adatokat, a beadási folyamatokat, a projektleírásokat, a bug bounty hatóköröket, a kifizetési feltételeket vagy bármely egyéb adatot.</p>
+
+        <h3>2. Nincs jóváhagyás</h3>
+        <p>Bármely ajánlat, szponzor, szervezet, projekt vagy link megjelenítése az Alkalmazásban nem jelent semmilyen jóváhagyást, ajánlást, ellenőrzést, validálást vagy kapcsolódást. Nincs kapcsolatunk, és nincs ellenőrzésünk semmilyen, az Alkalmazásban hivatkozott harmadik féltől származó forrás, weboldal, platform, szponzor vagy szervezet felett. Nem ellenőrizzük egyetlen bounty-szponzor vagy platform személyazonosságát, jogszerűségét vagy megbízhatóságát sem.</p>
+
+        <h3>3. Harmadik féltől származó tartalom &amp; külső linkek</h3>
+        <p>Minden bounty-adat automatikusan, nem kapcsolt, harmadik féltől származó API-kból és weboldalakról kerül lekérésre. Nincs szerkesztői ellenőrzésünk e tartalom felett. A külső linkek olyan weboldalakra vezetnek, amelyeket harmadik felek üzemeltetnek saját feltételekkel, adatvédelmi szabályzatokkal és kockázatokkal. A külső linkek megnyitása kizárólag saját felelősségre történik. Nem vagyunk felelősek egyetlen külső weboldal tartalmáért, pontosságáért, biztonságáért, adatvédelmi gyakorlatáért, elérhetőségéért vagy magatartásáért sem.</p>
+
+        <h3>4. Kriptovaluta &amp; digitális eszköz kockázatok</h3>
+        <p>Egyes bounty-ajánlatok kriptovaluta-jutalmakat foglalhatnak magukban, vagy blokklánc-protokollokkal való interakciót igényelhetnek. A kriptovaluták és digitális eszközök rendkívül volatilisek, spekulatívak és kockázatosak. A blokklánc-hálózatokon végzett tranzakciók visszavonhatatlanok. Az okosszerződések hibákat vagy sebezhetőségeket tartalmazhatnak. Előfordulhat, hogy pénzeszközeinek egy részét vagy egészét elveszíti. Ez az Alkalmazás NEM nyújt pénzügyi, befektetési, adó- vagy jogi tanácsadást. Bármely kriptovalutával kapcsolatos lehetőséggel való foglalkozás előtt szakképzett szakembert kell konzultálnia.</p>
+
+        <h3>5. Bug bounty &amp; biztonsági kutatási kockázatok</h3>
+        <p>Egyes ajánlatok (különösen az Immunefitől és a GitHubtól) biztonsági kutatáshoz és bug bounty programokhoz kapcsolódnak. A biztonsági kutatás jogi kockázattal jár. A számítógépes rendszerekhez való jogosulatlan hozzáférés a legtöbb joghatóságban a szándéktól függetlenül jogellenes. Mielőtt bármely rendszert tesztelne, mindig győződjön meg arról, hogy kifejezett, írásbeli felhatalmazással rendelkezik. Tekintse át és tartsa be az egyes programok szabályait, hatókörét és felelős nyilvánosságra hozatali szabályzatát. Nem vállalunk felelősséget a biztonsági kutatási tevékenységekből eredő jogi következményekért.</p>
+
+        <h3>6. Foglalkoztatási &amp; szerződéses kockázatok</h3>
+        <p>A bounty-ajánlatok szabadúszó munkát, önálló vállalkozói megbízásokat vagy egyéb munkavégzési formákat jelenthetnek. Nem vagyunk munkáltató, munkaközvetítő ügynökség vagy közvetítő. Nem ellenőrizzük, hogy a bounty-szponzorok kifizetik-e a jutalmakat, teljesítik-e kötelezettségvállalásaikat, vagy betartják-e az alkalmazandó munkajogot vagy szerződési jogot. Ön kizárólagosan felelős az Ön joghatósága szerint alkalmazandó adó-, munka- és szerződési jogszabályok megértéséért és betartásáért.</p>
+
+        <h3>7. Csalás &amp; átverés kockázata</h3>
+        <p>Egyes ajánlatok csalárdak, félrevezetők vagy átverések lehetnek. Nem tudjuk és nem is ellenőrizzük egyetlen ajánlat jogszerűségét sem. Járjon el rendkívüli óvatossággal. Soha ne küldjön kriptovalutát, ne adjon meg privát kulcsokat, ne osszon meg személyes pénzügyi adatokat, és ne teljesítsen előlegfizetést egyetlen ajánlatra válaszul sem. Ha valami túl szépnek tűnik ahhoz, hogy igaz legyen, valószínűleg az is.</p>
+
+        <h3>8. Nincs pénzügyi vagy jogi tanácsadás</h3>
+        <p>Ebben az Alkalmazásban semmi nem minősül pénzügyi, jogi, adó-, befektetési, foglalkoztatási vagy bármilyen egyéb szakmai tanácsadásnak. Minden információt kizárólag újdonságjellegű és tájékoztató céllal biztosítunk. Mielőtt az ebben az Alkalmazásban található információk alapján bármilyen döntést hozna, konzultáljon szakképzett szakemberekkel.</p>
+
+        <h3>9. A kockázat vállalása</h3>
+        <p>A BountySeeker használatával Ön elismeri és elfogadja, hogy: (a) minden információ adott állapotban kerül biztosításra, kizárólag újdonságjellegű és szórakoztató céllal; (b) arra semmilyen célból nem szabad hagyatkozni; (c) Ön viseli a teljes és kizárólagos felelősséget saját döntéseiért, cselekedeteiért és azok bármely következményéért; (d) bármely intézkedés megtétele előtt Ön önállóan, közvetlenül az eredeti forrásnál ellenőrzi az összes információt; (e) Ön mentesít bennünket minden, az Alkalmazás Ön általi használatából eredő felelősség alól.</p>
+
+        <h3>10. Felelősségkorlátozás</h3>
+        <p>A vonatkozó jog által megengedett legnagyobb mértékben kifejezetten kizárunk minden felelősséget bármely közvetlen, közvetett, véletlenszerű, következményes, különleges, büntető jellegű vagy példastatuáló veszteségért, kárért, sérelemért, sérülésért, költségért vagy kiadásért, amely az alábbiakból ered vagy azokkal összefüggésben merül fel: az Alkalmazás Ön általi használata vagy használatának lehetetlensége; a megjelenített információra való hagyatkozás; bármely, az Alkalmazásban található információ alapján tett beadvány, jelentkezés, tranzakció vagy intézkedés; harmadik féltől származó weboldalakkal, szponzorokkal vagy szervezetekkel való bármely interakció; vagy bármely ajánlatban vagy adatban előforduló pontatlanság, hiba, mulasztás, késedelem vagy csalás.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- SANCTIONS & RESTRICTED REGIONS -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="sanctions">
+        <h2>Szankciók &amp; korlátozott régiók</h2>
+        <p>A BountySeeker megfelel a nemzetközi szankciós előírásoknak, ideértve a következők által kezelt előírásokat is:</p>
+        <ul>
+            <li><strong>OFAC</strong> — az Amerikai Egyesült Államok Office of Foreign Assets Control szerve (az Amerikai Egyesült Államok Pénzügyminisztériuma)</li>
+            <li><strong>EU</strong> — az Európai Unió korlátozó intézkedései</li>
+            <li><strong>UK</strong> — Őfelsége Kincstárának (HMT) pénzügyi szankciói</li>
+            <li><strong>Ausztrália</strong> — a Külügyi és Kereskedelmi Minisztérium (DFAT) összevont szankciólistája, Autonomous Sanctions Act 2011</li>
+            <li><strong>UN</strong> — az Egyesült Nemzetek Szervezete Biztonsági Tanácsának összevont szankciói</li>
+        </ul>
+
+        <h3>Korlátozott régiók</h3>
+        <p>Az Alkalmazás a következő joghatóságokban átfogó nemzetközi szankciók és/vagy szabályozási korlátozások miatt nem érhető el:</p>
+        <ul>
+            <li><strong>Teljes körűen szankcionált:</strong> Kuba (CU), Irán (IR), Észak-Korea (KP), Szíria (SY), Oroszország (RU)</li>
+            <li><strong>Szankciók/korlátozások:</strong> Afganisztán (AF), Fehéroroszország (BY), Mianmar (MM), Venezuela (VE), Zimbabwe (ZW)</li>
+            <li><strong>Konfliktus/instabilitás:</strong> Szudán (SD), Dél-Szudán (SS), Szomália (SO), Jemen (YE), Líbia (LY), Kongói Demokratikus Köztársaság (CD), Közép-afrikai Köztársaság (CF), Libanon (LB), Mali (ML), Haiti (HT)</li>
+        </ul>
+
+        <h3>Szűrési módszerek</h3>
+        <p>Az Alkalmazás többrétegű földrajzi szűrést végez a következők felhasználásával: SIM-kártya országa, mobilhálózat országa, az eszköz GPS-/hálózati helyzete (ha engedélyezve van), az eszköz nyelvi beállítása és időzóna-hozzárendelés. Ha az Alkalmazás nem tudja meghatározni az Ön régióját, a hozzáférés alapértelmezés szerint engedélyezett.</p>
+
+        <h3>Krím, Donyeck &amp; Luhanszk</h3>
+        <p>Ukrajna Oroszország által megszállt régióiban (Krím, Donyeck, Luhanszk) élő felhasználók az orosz időzóna érzékelése alapján blokkolásra kerülhetnek. Ezekre a régiókra egyedi OFAC- és EU-szankciók vonatkoznak.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- COPYRIGHT NOTICE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="copyright">
+        <h2>Szerzői jogi közlemény</h2>
+        <p>&copy; 2025 MidMightBit Games. Minden jog fenntartva.</p>
+
+        <h3>Alkalmazás</h3>
+        <p>A BountySeeker alkalmazás, ideértve eredeti forráskódját, felhasználói felületének dizájnját, grafikáit és márkajelzését, a MidMightBit Games tulajdona, és a vonatkozó szerzői jogi és szellemi tulajdonjogi jogszabályok védelme alatt áll.</p>
+
+        <h3>Harmadik felek védjegyei</h3>
+        <ul>
+            <li><strong>A Solana</strong> a Solana Foundation védjegye.</li>
+            <li><strong>A Seeker</strong> és a <strong>Saga</strong> a Solana Mobile Inc. védjegyei.</li>
+            <li><strong>A Superteam Earn</strong> a Superteam Foundation védjegye.</li>
+            <li><strong>A Gibwork</strong> a megfelelő tulajdonosok védjegye.</li>
+            <li><strong>Az Immunefi</strong> az Immunefi AG védjegye.</li>
+            <li><strong>A Sherlock</strong> a megfelelő tulajdonosok védjegye.</li>
+            <li><strong>A Cloudflare</strong> a Cloudflare, Inc. védjegye.</li>
+            <li><strong>A GitHub</strong> a GitHub, Inc. (a Microsoft Corporation leányvállalata) védjegye.</li>
+            <li><strong>Az Android</strong> a Google LLC védjegye.</li>
+        </ul>
+        <p>Az ebben az Alkalmazásban hivatkozott összes harmadik féltől származó védjegy a megfelelő tulajdonosok tulajdonát képezi. E védjegyek használata nem jelent jóváhagyást, kapcsolódást vagy szponzorálást.</p>
+
+        <h3>Adatforrás-hivatkozás</h3>
+        <p>Az Alkalmazásban megjelenített bounty-ajánlati adatok nyilvánosan elérhető, harmadik féltől származó API-kból származnak, és a megfelelő platformok és tartalomkészítők szellemi tulajdonában maradnak. A BountySeeker ezeket az adatokat tájékoztató és újdonságjellegű célból, a fair use / fair dealing elvei alapján gyűjti össze.</p>
+
+        <h3>DMCA / szerzői jogi panaszok</h3>
+        <p>Ha úgy véli, hogy az Alkalmazásban megjelenített bármely tartalom sérti az Ön szerzői jogát, kérjük, lépjen kapcsolatba velünk a <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a> címen, megadva: (a) a szerzői jogi védelem alatt álló mű azonosítását; (b) a jogsértő anyag azonosítását; (c) az Ön elérhetőségi adatait; (d) egy jóhiszeműségi nyilatkozatot; és (e) egy hamis tanúzás büntetőjogi következményeinek terhe melletti nyilatkozatot arról, hogy az adatok pontosak.</a> with: (a) identification of the copyrighted work; (b) identification of the infringing material; (c) your contact information; (d) a statement of good faith belief; and (e) a statement under penalty of perjury that the information is accurate.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- LICENCE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="licence">
+        <h2>Licenc</h2>
+
+        <h3>Alkalmazáslicenc</h3>
+        <p>A BountySeeker szerzői jogvédelem alá eső, saját tulajdonú szoftver. Ön korlátozott, nem kizárólagos, át nem ruházható, visszavonható licencet kap arra, hogy az Alkalmazást személyes eszközén, személyes, nem kereskedelmi célra használja, a jelen Feltételek és a vonatkozó jog függvényében. Ön nem jogosult: az Alkalmazást terjeszteni, allicencbe adni, eladni vagy kereskedelmileg hasznosítani; az Alkalmazást visszafejteni, dekompilálni vagy szétszerelni, kivéve amennyiben azt a vonatkozó jog (ideértve az EU Software Directive-ot is) megengedi; vagy bármely tulajdonjogi közleményt eltávolítani vagy módosítani.</p>
+
+        <h3>Nyílt forráskódú hivatkozások</h3>
+        <p>A BountySeeker a következő nyílt forráskódú könyvtárakat és összetevőket használja:</p>
+        <ul>
+            <li><strong>AndroidX könyvtárak</strong> (Core, Compose, Navigation, Lifecycle, DataStore, WorkManager, Security-Crypto) — Apache License 2.0</li>
+            <li><strong>Jetpack Compose</strong> — Apache License 2.0</li>
+            <li><strong>Kotlin &amp; Kotlin Coroutines</strong> — Apache License 2.0</li>
+            <li><strong>Mobile Wallet Adapter (MWA)</strong>, a Solana Mobile fejlesztése — Apache License 2.0</li>
+            <li><strong>Seeker Verify (seeker-verify)</strong>, az AarDappvark fejlesztése — Apache License 2.0</li>
+            <li><strong>Google Tink</strong> — Apache License 2.0</li>
+            <li><strong>Material Design 3</strong> — Apache License 2.0</li>
+        </ul>
+
+        <h3>Apache License 2.0 (összefoglaló)</h3>
+        <p>Az Apache License, Version 2.0 (a "License") alapján licencelve; Ön ezeket az összetevőket kizárólag a License-nek megfelelően használhatja. A License egy példánya a <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank">https://www.apache.org/licenses/LICENSE-2.0</a> címen szerezhető be.</a>.</p>
+        <p>Amennyiben a vonatkozó jog nem írja elő, vagy írásban másként nem állapodtak meg, a License alapján terjesztett szoftver "ADOTT ÁLLAPOTBAN" kerül terjesztésre, MINDENFÉLE KIFEJEZETT VAGY VÉLELMEZETT SZAVATOSSÁG VAGY FELTÉTEL NÉLKÜL. A License alapján fennálló engedélyekre és korlátozásokra vonatkozó konkrét rendelkezéseket lásd a License-ben.</p>
+    </div>
+
+    <p style="text-align:center; color: var(--dim); font-size: 0.8rem; margin-top: 40px;">BountySeeker, a MidMightBit Games terméke &bull; Melbourne, VIC, Ausztrália &bull; <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></a>
+    </p>
+</div>
+</body>
+</html>

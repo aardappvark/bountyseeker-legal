@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BountySeeker — 法律資訊</title>
+    <style>
+        :root { --bg: #0a0a0f; --card: #14141f; --purple: #9945FF; --green: #14F195; --text: #e0e0e0; --dim: #888; --border: #2a2a3a; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; padding: 0 16px; }
+        .container { max-width: 800px; margin: 0 auto; padding: 40px 0 80px; }
+        h1 { color: var(--purple); font-size: 2rem; margin-bottom: 8px; }
+        h2 { color: var(--green); font-size: 1.4rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+        h3 { color: var(--purple); font-size: 1.1rem; margin: 20px 0 8px; }
+        p, li { color: var(--text); margin-bottom: 12px; }
+        ul, ol { padding-left: 24px; margin-bottom: 16px; }
+        a { color: var(--purple); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .subtitle { color: var(--dim); font-size: 0.9rem; margin-bottom: 24px; }
+        .nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0; }
+        .nav a { background: var(--card); padding: 8px 16px; border-radius: 8px; border: 1px solid var(--border); font-size: 0.85rem; }
+        .nav a:hover { border-color: var(--purple); }
+        .section { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin-bottom: 24px; }
+        .effective { color: var(--dim); font-size: 0.8rem; font-style: italic; }
+        .warning { background: #2a1a1a; border: 1px solid #ff4444; border-radius: 8px; padding: 16px; margin: 16px 0; }
+        .warning p { color: #ff8888; }
+        code { background: var(--card); padding: 2px 6px; border-radius: 4px; font-size: 0.85em; }
+        .langswitch { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 8px; }
+        .langswitch a { background: var(--card); padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border); font-size: 0.78rem; color: var(--dim); }
+        .langswitch a:hover { border-color: var(--purple); color: var(--text); }
+        .langswitch a.active { border-color: var(--purple); color: var(--purple); font-weight: 600; }
+        .notice { background: #13212e; border: 1px solid #2f6f8f; border-radius: 8px; padding: 12px 16px; margin: 16px 0; font-size: 0.9rem; }
+        .notice a { color: var(--green); }
+        html[dir=rtl] body { direction: rtl; }
+        html[dir=rtl] ul, html[dir=rtl] ol { padding-left: 0; padding-right: 24px; }
+        @media (max-width: 600px) { h1 { font-size: 1.5rem; } h2 { font-size: 1.2rem; } .section { padding: 16px; } }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>BountySeeker</h1>
+    <p class="subtitle">法律資訊 &amp; 政策</p>
+    <p class="effective">生效日期:February 17, 2025 | 最後更新日期:August 1, 2026</p>
+
+        <nav class="langswitch" aria-label="Language">
+        <a href="/bountyseeker-legal/">English</a>
+        <a href="/bountyseeker-legal/es/">Español</a>
+        <a href="/bountyseeker-legal/pt-BR/">Português</a>
+        <a href="/bountyseeker-legal/fr/">Français</a>
+        <a href="/bountyseeker-legal/it/">Italiano</a>
+        <a href="/bountyseeker-legal/ro/">Română</a>
+        <a href="/bountyseeker-legal/de/">Deutsch</a>
+        <a href="/bountyseeker-legal/nl/">Nederlands</a>
+        <a href="/bountyseeker-legal/sv/">Svenska</a>
+        <a href="/bountyseeker-legal/hu/">Magyar</a>
+        <a href="/bountyseeker-legal/fil/">Filipino</a>
+        <a href="/bountyseeker-legal/ru/">Русский</a>
+        <a href="/bountyseeker-legal/uk/">Українська</a>
+        <a href="/bountyseeker-legal/pl/">Polski</a>
+        <a href="/bountyseeker-legal/cs/">Čeština</a>
+        <a href="/bountyseeker-legal/el/">Ελληνικά</a>
+        <a href="/bountyseeker-legal/ja/">日本語</a>
+        <a href="/bountyseeker-legal/ko/">한국어</a>
+        <a href="/bountyseeker-legal/zh-CN/">简体中文</a>
+        <a href="/bountyseeker-legal/zh-TW/" class="active">繁體中文</a>
+        <a href="/bountyseeker-legal/vi/">Tiếng Việt</a>
+        <a href="/bountyseeker-legal/th/">ไทย</a>
+        <a href="/bountyseeker-legal/hi/">हिन्दी</a>
+        <a href="/bountyseeker-legal/bn/">বাংলা</a>
+        <a href="/bountyseeker-legal/ur/">اردو</a>
+        <a href="/bountyseeker-legal/ar/">العربية</a>
+        <a href="/bountyseeker-legal/id/">Bahasa Indonesia</a>
+        <a href="/bountyseeker-legal/tr/">Türkçe</a>
+    </nav>
+    <div class="notice"><p>非官方翻譯，僅供參考。如有出入，概以英文版本為準，英文版本為具有法律約束力的正式文本。 <a href="/bountyseeker-legal/">English</a></p></div>
+<nav class="nav">
+        <a href="#privacy">隱私政策</a>
+        <a href="#terms">服務條款</a>
+        <a href="#payments">Pro &amp; 支付</a>
+        <a href="#disclaimer">免責宣告 &amp; 風險提示</a>
+        <a href="#sanctions">制裁 &amp; 地區</a>
+        <a href="#copyright">版權</a>
+        <a href="#licence">授權</a>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- PRIVACY POLICY -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="privacy">
+        <h2>隱私政策</h2>
+        <p>BountySeeker(以下簡稱“本應用”“我們”“我方”)由總部位於澳大利亞維多利亞州墨爾本、持有 ABN 的 MidMightBit Games 開發。我們致力於遵守 Australian Privacy Act 1988、General Data Protection Regulation (GDPR)(EU/UK)、California Consumer Privacy Act (CCPA)/California Privacy Rights Act (CPRA)、Act on the Protection of Personal Information (APPI)(日本)、Personal Information Protection Act (PIPA)(韓國)以及 Personal Data Protection Act (PDPA)(新加坡),保護您的隱私。</p>
+
+        <h3>1. 我們收集的資訊</h3>
+        <p><strong>您直接提供的資訊:</strong></p>
+        <ul>
+            <li><strong>錢包公鑰:</strong> 當您透過 Sign In With Solana (SIWS) 登入時,您的 Solana 錢包公開地址會以加密儲存(EncryptedSharedPreferences)的形式儲存在您裝置本地。該公鑰僅用於透過鏈上查詢驗證 Seeker Genesis Token (SGT) 的持有情況。</li>
+            <li><strong>技能偏好:</strong> 您選擇的技能類別及自定義標籤會使用 Android DataStore 儲存在您的裝置本地。</li>
+            <li><strong>通知偏好:</strong> 您選擇的檢查頻率、資訊源開關及 RSS 訂閱源網址會儲存在您的裝置本地。</li>
+        </ul>
+        <p><strong>自動收集的資訊:</strong></p>
+        <ul>
+            <li><strong>大致位置(僅限地區):</strong> 如果您授予可選的 ACCESS_COARSE_LOCATION 權限,我們僅出於制裁/合規審查的目的檢測您的國家代碼。該資料除用於本次檢查外,不會被儲存、傳輸或記錄。如果未授予位置權限,我們將回退至 SIM 卡所屬國家、網路所屬國家、裝置語言區域或時區,以上均不會傳輸至裝置之外。</li>
+            <li><strong>匿名使用分析:</strong> 本應用會向我們營運的分析端點傳送匿名、彙總的使用事件(例如:開啟應用、完成引導、連線錢包、重新整理賞金任務、開啟某個賞金任務、購買 Pro 等)。每個事件在網路邊緣會被簡化為兩位字母的國家代碼和日曆日期,僅作為彙總計數儲存。事件中不會儲存或關聯任何錢包地址、IP 地址、裝置識別符號、姓名或其他個人資料。該分析資料不包含任何可識別您或您裝置的資訊,也絕不會用於廣告或出售給任何人。由於任何事件都不與任何識別符號相關聯,因此不存在可供查詢或刪除的與您有關的資訊;解除安裝本應用即可停止所有傳輸。有關分析處理方,請參見第4項。</li>
+        </ul>
+        <p><strong>我們不收集的資訊:</strong></p>
+        <ul>
+            <li>我們不收集您的姓名、電子郵箱地址、電話號碼、IP 地址或任何個人身份資訊(PII)。</li>
+            <li>我們不使用廣告 SDK、跨應用追蹤器、行為畫像庫或任何第三方資料經紀服務。我們收集的唯一分析資料是上述匿名、彙總的國家與日期事件計數,其中不包含個人資料。</li>
+            <li>我們不收集或訪問您的私鑰、助記詞或錢包餘額。</li>
+            <li>我們不會在任何伺服器上建立使用者帳戶或個人資料。</li>
+            <li>我們不收集裝置識別符號(IMEI、Android ID、廣告 ID 等)。</li>
+        </ul>
+
+        <h3>2. 我們如何使用資訊</h3>
+        <ul>
+            <li><strong>錢包公鑰:</strong> 用於透過 Solana RPC(只讀鏈上查詢)驗證 SGT 持有情況。</li>
+            <li><strong>技能偏好:</strong> 用於將賞金任務列表與您的技能匹配,該過程完全在裝置本地完成。</li>
+            <li><strong>地區資料:</strong> 用於阻止來自受制裁地區的訪問,以遵守國際制裁法規。</li>
+        </ul>
+
+        <h3>3. 資料儲存 &amp; 安全</h3>
+        <p>所有個人資料及可識別使用者身份的資料均僅儲存在您的裝置上。從您的裝置傳輸至我們營運的服務的唯一資訊,是第1項所述的匿名、彙總分析資料(不含個人資料的國家與日期事件計數)。錢包資料使用基於 Android Keystore 與 Google Tink 的 Android EncryptedSharedPreferences 進行加密。偏好設定儲存於 Android DataStore(未加密,僅限裝置本地)。除匿名分析端點外,我們不營運任何使用者資料庫或雲端儲存,不營運使用者帳戶,也不持有任何與您有關的個人資料。</p>
+
+        <h3>4. 第三方服務 &amp; 資料共享</h3>
+        <p>我們不會為了第三方自身的目的而出售、出租、交易或共享您的個人資料。本應用會向以下第三方 API 傳送只讀 HTTP 請求,以獲取公開可用的賞金任務列表:</p>
+        <ul>
+            <li>Superteam Earn(superteam.fun)— Solana 生態系統賞金任務</li>
+            <li>Gibwork(api.gib.work)— Solana 原生任務</li>
+            <li>GitHub API(api.github.com)— 開源賞金任務議題</li>
+            <li>Immunefi 非官方映象(raw.githubusercontent.com)— 漏洞賞金計劃</li>
+            <li>Sherlock(audits.sherlock.xyz)— 智慧合約審計競賽</li>
+            <li>Solana RPC(api.mainnet-beta.solana.com)— SGT 鏈上驗證、Pro 權益查詢及支付廣播</li>
+        </ul>
+        <p>這些賞金任務列表請求均為無需身份驗證的只讀請求,不會傳輸任何使用者資料。僅請求公開可用的網址。每個第三方服務均有其自身的隱私政策,我們建議您予以查閱。</p>
+        <p><strong>分析處理方:</strong> 第1項所述的匿名、彙總使用分析資料會被發送至我們在 Cloudflare Workers 上營運的端點(<code>bountyseeker-analytics.aardappvark.workers.dev</code>)。Cloudflare 作為我們的基礎設施提供方,在網路邊緣處理每個請求以得出國家代碼;不會保留任何個人資料、錢包地址或 IP 地址。Cloudflare 對邊緣流量的處理受其自身隱私政策約束。</p>
+        <p><strong>鏈上支付:</strong> 如果您購買 Pro,該筆支付即為一筆標準的 Solana 區塊鏈交易,直接從您自己的錢包傳送至開發者的公開地址。該交易會被永久、公開地記錄在去中心化且不受我們控制的 Solana 帳本上。該交易為非託管型——我們絕不會收取、持有或訪問您的資金——且不涉及任何額外的個人資料。完整條款請參見<a href="#payments">Pro 購買 &amp; 支付</a>部分。</a> section for full terms.</p>
+
+        <h3>5. 兒童隱私(COPPA / 年齡限制)</h3>
+        <p>BountySeeker 無意供 18 週歲以下人士使用。我們不會故意收集 18 週歲以下兒童的個人資訊。本應用涉及與加密貨幣賞金任務列表及錢包技術的互動,不適合未成年人使用。如果您未滿 18 週歲,您不得使用本應用。如果我們獲悉某使用者未滿 18 週歲,我們將採取措施刪除與該使用者相關的任何資料。</p>
+
+        <h3>6. 您的權利</h3>
+        <p>由於所有資料均僅儲存在您的裝置本地,且我們對此無法訪問:</p>
+        <ul>
+            <li><strong>訪問權 &amp; 可攜帶權:</strong> 您的資料已在您的裝置上由您自行持有。</li>
+            <li><strong>刪除權:</strong> 解除安裝本應用或清除應用資料將永久刪除所有已儲存的資訊。您也可以在設定中斷開錢包連線以移除錢包資料。</li>
+            <li><strong>更正權:</strong> 您可以隨時在本應用內編輯您的技能資料及各項偏好設定。</li>
+            <li><strong>反對權 / 限制處理權:</strong> 您可以隨時停用任何賞金任務資訊源或通知。</li>
+            <li><strong>GDPR 資料主體請求:</strong> EU/UK居民可透過 <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a> 與我們聯絡。但由於我們並未持有任何資料,刪除操作可透過解除安裝本應用實現。</a>. However, as we hold no data on our side, deletion is achieved by uninstalling the App.</li>
+            <li><strong>CCPA/CPRA 請求:</strong> 加州居民:我們不出售或共享個人資訊。如需核實,請透過 <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a> 與我們聯絡。</a>.</li>
+            <li><strong>請勿追蹤(Do Not Track):</strong> 本應用不會跨網站或應用追蹤使用者。由於我們不進行任何追蹤,因此預設遵循“請勿追蹤”訊號。</li>
+        </ul>
+
+        <h3>7. 資料保留</h3>
+        <p>資料僅在本應用安裝期間保留在您的裝置上。解除安裝本應用會永久刪除所有本地資料,並停止所有分析資料傳輸。第1項所述的匿名、彙總分析計數僅以彙總形式由我們保留;由於其中不包含任何識別符號,因此無法歸屬於任何特定使用者,也無法針對特定使用者進行刪除。我們不會在任何伺服器上保留個人資料。</p>
+
+        <h3>8. 國際資料傳輸</h3>
+        <p>您的個人資料保留在您的本地裝置上,不會進行國際傳輸。第1項所述的匿名分析資料在 Cloudflare 的全球網路邊緣處理,可能在您所在國家/地區以外的國家處理;其中不包含個人資料。本應用還會向第三方(GitHub、Superteam 等)營運的伺服器傳送只讀 API 請求,但這些請求不會傳輸使用者資料。</p>
+
+        <h3>9. 本政策的變更</h3>
+        <p>我們可能會不時更新本隱私政策。變更將體現在上方的“最後更新”日期中。變更後繼續使用本應用即視為接受更新後的政策。</p>
+
+        <h3>10. 聯絡方式</h3>
+        <p>如有隱私相關問題或資料主體請求:<br>
+        電子郵箱:<a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a><br>
+        開發者:MidMightBit Games, Melbourne, VIC, Australia</a><br>
+        Developer: MidMightBit Games, Melbourne, VIC, Australia</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- TERMS OF SERVICE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="terms">
+        <h2>服務條款</h2>
+        <p>透過下載、安裝或使用 BountySeeker(“本應用”),即表示您同意受本服務條款(“本條款”)約束。如果您不同意本條款,則不得使用本應用。</p>
+
+        <h3>1. 使用資格</h3>
+        <p>您必須年滿 18 週歲才能使用本應用。使用本應用即表示您宣告並保證您已年滿 18 週歲,並具備訂立本條款的法律行為能力。本應用不向位於受制裁或受限地區的人士提供(參見“制裁 &amp; 受限地區”部分)。</p>
+
+        <h3>2. 服務性質</h3>
+        <p>BountySeeker 是一款新奇性、資訊性工具,可自動彙總來自無關聯第三方來源的公開賞金任務及任務列表。本應用僅嚴格用於資訊提供及娛樂目的。本應用並非招聘網站、職業介紹機構、勞務派遣服務、招聘平臺、金融諮詢服務、投資平臺或任何形式的中介。我們不為您與任何賞金發起方、平臺或第三方之間的任何交易、合同或協議提供便利、經紀、調解或參與。</p>
+        <p>本應用提供一項可選的一次性應用內購買(“Pro”),可解鎖<em>本應用內</em>的額外高階功能。該購買僅涉及本應用功能,不會改變上述賞金任務列表的資訊性、非中介性質,也不會產生任何僱傭、代理或經紀關係。完整條款請參見<a href="#payments">Pro 購買 &amp; 支付</a>部分。</a> section for full terms.</p>
+
+        <h3>3. 無擔保宣告</h3>
+        <p>本應用按“現狀”及“可用狀態”提供,不附帶任何明示、默示、法定或其他形式的擔保。在適用法律(包括但不限於作為 Australian Consumer Law 第2附表的 Competition and Consumer Act 2010 (Cth))允許的最大範圍內,我們不承擔任何擔保責任,包括但不限於適銷性、特定用途適用性、準確性、完整性、可靠性、可用性、及時性、非侵權性及所有權方面的擔保。</p>
+        <p>本條款中的任何內容均不排除、限制或修改 Australian Consumer Law 或其他適用的、依合意不可排除、限制或修改的強制性消費者保護法所賦予的任何消費者保證、權利或救濟。</p>
+
+        <h3>4. 責任限制</h3>
+        <p>在適用法律允許的最大範圍內,無論我們是否已被告知可能發生此類損害,我們在任何情況下均不對因您使用或無法使用本應用而產生或與之相關的任何直接、間接、附帶、特殊、後果性、懲罰性或懲戒性損害承擔責任,包括但不限於利潤損失、商譽損失、資料損失、商業機會損失或其他無形損失。</p>
+        <p>如適用法律(如 Australian Consumer Law)不允許排除責任,則我們對您就所有索賠承擔的總責任,以下列兩者中較高者為限:(a) 在索賠發生前12個月內,您就本應用及任何應用內購買向我們支付的總金額;或 (b) AUD $50。本應用的核心功能可免費下載和使用;可選的 Pro 解鎖為使用加密貨幣支付的一次性購買(參見<a href="#payments">Pro 購買 &amp; 支付</a>)。由於 Pro 支付是直接在鏈上支付至開發者錢包且不可撤銷,除強制性消費者保證要求退款的情形外,概不退款。</a>). Because Pro payments are made on-chain directly to the developer's wallet and are irreversible, no refund is available except where a mandatory consumer guarantee requires one.</p>
+
+        <h3>5. 第三方內容 &amp; 連結</h3>
+        <p>本應用會顯示並連結至並非由我們擁有或控制的第三方網站及服務的內容。對於任何第三方網站或服務的內容、準確性、隱私政策、做法或可用性,我們不作任何控制,亦不承擔任何責任。您確認並同意,對於您透過本應用訪問、使用或信賴任何第三方內容、網站或服務所造成的任何損害或損失,我們概不負責。</p>
+
+        <h3>6. 智慧財產權</h3>
+        <p>BountySeeker 應用及其原始碼、設計和品牌標識歸 MidMightBit Games 所有。賞金任務列表資料來源於各第三方平臺,並仍歸該平臺所有。Solana、Seeker 及相關商標分別歸 Solana Foundation 及 Solana Mobile Inc. 所有。</p>
+
+        <h3>7. 可接受使用</h3>
+        <p>您同意不得:(a) 將本應用用於任何非法目的;(b) 除適用法律允許外,試圖對本應用進行逆向工程、反編譯或修改;(c) 利用本應用傳輸惡意內容;(d) 以可能損害、禁用或削弱本應用,或干擾他人使用本應用的任何方式使用本應用;(e) 使用自動化系統在正常使用範圍之外抓取或提取本應用中的資料。</p>
+
+        <h3>8. 賠償</h3>
+        <p>您同意就因以下事由引起的一切索賠、損害、義務、損失、責任、成本及費用,對 MidMightBit Games 及其高階職員、董事、員工、代理人和關聯方進行賠償、為其抗辯並使其免受損害:(a) 您對本應用的使用;(b) 您對本條款的違反;(c) 您與任何第三方網站、賞金發起方或平臺之間的互動;或 (d) 您基於本應用中顯示的資訊所作出的任何提交、申請或行動。</p>
+
+        <h3>9. 終止</h3>
+        <p>我們保留隨時無需通知即可終止或修改本應用的權利。您可以隨時透過解除安裝本應用停止使用。本條款在必要範圍內於終止後繼續有效。</p>
+
+        <h3>10. 適用法律 &amp; 管轄權</h3>
+        <p>本條款受澳大利亞維多利亞州法律管轄並據其解釋。除強制性消費者保護法另有規定外,因本條款引起的任何爭議均應受澳大利亞維多利亞州法院的專屬管轄。</p>
+
+        <h3>11. 可分割性</h3>
+        <p>如本條款的任何條款被認定為無效或不可執行,其餘條款仍應保持完全效力。</p>
+
+        <h3>12. 完整協議</h3>
+        <p>本條款連同隱私政策、Pro 購買 &amp; 支付條款、免責宣告、制裁政策、版權宣告及授權,構成您與 MidMightBit Games 之間就本應用達成的完整協議。</p>
+
+        <h3>13. 聯絡方式</h3>
+        <p>如對本條款有任何疑問:<br>
+        電子郵箱:<a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></a></p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- PRO PURCHASES & PAYMENTS -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="payments">
+        <h2>Pro 購買 &amp; 支付</h2>
+        <p>核心賞金雷達功能永久免費。“Pro”是本應用內一項可選的一次性解鎖功能——額外的賞金任務資訊源(如 Gibwork、Immunefi 及 Sherlock)、無限自定義 RSS 訂閱源、更頻繁的背景檢查,以及高階排序與篩選功能。購買 Pro 完全是可選的,使用免費功能絕不需要購買 Pro。</p>
+
+        <h3>1. 價格 &amp; 支付方式</h3>
+        <p>購買 Pro 需直接從您自己的 Solana 錢包向開發者的公開錢包地址支付固定數量的 SOL 或 SKR。支付在 Solana 區塊鏈上完成,且為<strong>非託管型</strong>——本應用及 MidMightBit Games 在任何時候都不會收取、持有或訪問您的資金或私鑰。價格為固定數量的代幣,<strong>不與任何法定貨幣掛鉤</strong>,其法定貨幣等值將隨代幣的市場價格波動。</p>
+
+        <h3>2. 網路費用</h3>
+        <p>所有區塊鏈網路(Gas)費用均由 Solana 網路設定,與 Pro 價格無關,由您自行承擔。</p>
+
+        <h3>3. 終局性 — 不予退款</h3>
+        <div class="warning">
+            <p><strong>區塊鏈交易具有終局性且不可撤銷。</strong>支付一旦提交至 Solana 網路,我們或任何人均無法將其撤銷、取消、退款或拒付。請在簽署交易前務必確認您確實希望購買。</p>
+        </div>
+        <p>在法律允許的最大範圍內,所有 Pro 購買均不予退款。本部分內容不排除、限制或修改依 Australian Consumer Law 或其他適用的強制性消費者保護法不可排除的任何消費者保證或救濟;如該等法律要求提供救濟,我們將予以遵守。</p>
+
+        <h3>4. 恢復 &amp; 裝置轉移</h3>
+        <p>您的 Pro 解鎖與用於支付的錢包相繫結,並記錄在鏈上。在任意裝置上重新連線同一錢包,並在設定中點選<strong>恢復</strong>,即可免費重新解鎖——本應用透過讀取公開的 Solana 帳本來驗證您的權益。該解鎖狀態也會儲存在本地,並可能透過 Android 備份在重新安裝後予以保留;但區塊鏈記錄始終是最終依據。Seeker Genesis Token (SGT) 持有者可免費獲得 Pro。</p>
+
+        <h3>5. 使用資格 &amp; 可用性</h3>
+        <p>Pro 購買在<a href="#sanctions">“制裁 &amp; 受限地區”</a>部分所列的受制裁或受限地區不可用。您有責任確保在您所在的司法管轄區購買及持有相關代幣是合法的。</a> section. You are responsible for ensuring that purchasing and holding the relevant tokens is lawful in your jurisdiction.</p>
+
+        <h3>6. 非投資建議</h3>
+        <p>本應用或本條款中的任何內容均不構成金融、投資或稅務建議。代幣價值具有波動性,可能上漲也可能下跌。因購買而獲取、持有或使用代幣所產生的任何稅費,均由您自行承擔全部責任。</p>
+
+        <h3>7. 功能變更</h3>
+        <p>我們可能會隨時間推移增加、更改或移除 Pro 所包含的具體功能。我們不會撤銷您已經付費獲得的 Pro 解鎖,且核心賞金雷達功能將始終保持免費。</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- DISCLAIMER & RISK DISCLOSURE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="disclaimer">
+        <h2>免責宣告 &amp; 風險提示</h2>
+
+        <div class="warning">
+            <p><strong>重要提示:</strong> BountySeeker 僅嚴格用於新奇性、資訊性及娛樂目的提供。本應用不得用於任何用途的依賴。所顯示的所有資訊均可能存在不準確、不完整、過時、誤導性或欺詐性的情況。</p>
+        </div>
+
+        <h3>1. 無任何擔保或保證</h3>
+        <p>對於本應用中顯示的任何資訊(包括但不限於賞金任務列表、獎勵金額、截止日期、技能要求、發起方詳情、提交流程、專案描述、漏洞賞金範圍、付款條款或任何其他資料)的準確性、完整性、可靠性、合法性、及時性、適用性、安全性或可用性,我們不作任何形式的陳述或保證。</p>
+
+        <h3>2. 不構成認可</h3>
+        <p>本應用中顯示任何列表、發起方、組織、專案或連結,均不構成任何形式的認可、推薦、驗證、確認或關聯關係。我們與本應用中提及的任何第三方來源、網站、平臺、發起方或組織均無任何關係,也不對其進行任何控制。我們不核實任何賞金發起方或平臺的身份、合法性或可信度。</p>
+
+        <h3>3. 第三方內容 &amp; 外部連結</h3>
+        <p>所有賞金任務資料均自動獲取自無關聯的第三方 API 及網站。我們對該等內容不具有任何編輯控制權。外部連結指向由第三方營運的網站,這些網站有其自身的條款、隱私政策及風險。訪問外部連結完全由您自行承擔風險。對於任何外部網站的內容、準確性、安全性、隱私做法、可用性或行為,我們概不負責。</p>
+
+        <h3>4. 加密貨幣 &amp; 數字資產風險</h3>
+        <p>部分賞金任務列表可能涉及加密貨幣獎勵,或需要與區塊鏈協議進行互動。加密貨幣及數字資產具有高度波動性、投機性及風險性。區塊鏈網路上的交易不可撤銷。智慧合約可能存在漏洞或安全缺陷。您可能損失部分或全部資金。本應用不提供任何金融、投資、稅務或法律建議。在參與任何與加密貨幣相關的機會前,您應諮詢具備相應資質的專業人士。</p>
+
+        <h3>5. 漏洞賞金 &amp; 安全研究風險</h3>
+        <p>部分列表(尤其是來自 Immunefi 及 GitHub 的列表)與安全研究及漏洞賞金計劃相關。安全研究存在法律風險。無論出於何種意圖,未經授權訪問計算機系統在大多數司法管轄區均屬違法行為。在測試任何系統之前,請務必確保已獲得明確的書面授權。請查閱並遵守各計劃的規則、範圍及負責任的披露政策。對於因安全研究活動而產生的任何法律後果,我們概不負責。</p>
+
+        <h3>6. 僱傭 &amp; 合同風險</h3>
+        <p>賞金任務列表可能構成自由職業工作、獨立承包商關係或其他工作安排。我們並非僱主、職業介紹機構或中介。我們不核實賞金發起方是否會支付獎勵、履行承諾,或遵守適用的勞動法或合同法。您應自行全權負責瞭解並遵守您所在司法管轄區適用的稅務、勞動及合同相關法律。</p>
+
+        <h3>7. 欺詐 &amp; 詐騙風險</h3>
+        <p>部分列表可能存在欺詐、誤導或詐騙行為。我們無法也不會核實任何列表的合法性。請務必格外謹慎。切勿針對任何列表傳送加密貨幣、提供私鑰、共享個人財務資訊或進行預付款。如果某件事看起來好得令人難以置信,那麼它很可能確實如此。</p>
+
+        <h3>8. 不構成金融或法律建議</h3>
+        <p>本應用中的任何內容均不構成任何形式的金融、法律、稅務、投資、僱傭或專業建議。所有資訊僅出於新奇性及資訊提供目的而提供。在根據本應用中的資訊作出任何決定之前,請諮詢具備相應資質的專業人士。</p>
+
+        <h3>9. 風險自擔</h3>
+        <p>使用 BountySeeker 即表示您確認並接受:(a) 所有資訊均按現狀提供,僅用於新奇性及娛樂目的;(b) 不應將其用於任何用途的依賴;(c) 您對自己的決定、行為及由此產生的任何後果承擔全部及唯一責任;(d) 在採取任何行動之前,您將直接向原始來源獨立核實所有資訊;(e) 您免除我們因您使用本應用而產生的一切責任。</p>
+
+        <h3>10. 責任限制</h3>
+        <p>在適用法律允許的最大範圍內,我們明確不承擔因以下事由引起或與之相關的任何種類的直接、間接、附帶、後果性、特殊、懲罰性或懲戒性損失、損害、傷害、損傷、成本或費用的責任:您對本應用的使用或無法使用;對所顯示任何資訊的依賴;基於本應用中資訊所作出的任何提交、申請、交易或行動;與任何第三方網站、發起方或組織的互動;或任何列表或資料中的不準確、錯誤、遺漏、延遲或欺詐。</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- SANCTIONS & RESTRICTED REGIONS -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="sanctions">
+        <h2>制裁 &amp; 受限地區</h2>
+        <p>BountySeeker 遵守國際制裁法規,包括但不限於以下機構所執行的制裁:</p>
+        <ul>
+            <li><strong>OFAC</strong> — 美國財政部外國資產管制辦公室(U.S. Office of Foreign Assets Control)</li>
+            <li><strong>EU</strong> — 歐盟限制性措施</li>
+            <li><strong>UK</strong> — 英國財政部(His Majesty's Treasury,HMT)金融制裁</li>
+            <li><strong>Australia</strong> — 澳大利亞外交貿易部(Department of Foreign Affairs and Trade,DFAT)綜合制裁名單、Autonomous Sanctions Act 2011</li>
+            <li><strong>UN</strong> — 聯合國安全理事會綜合制裁名單</li>
+        </ul>
+
+        <h3>受限地區</h3>
+        <p>由於全面的國際制裁及/或監管限制,本應用在以下司法管轄區不可用:</p>
+        <ul>
+            <li><strong>全面受制裁地區:</strong> 古巴 (CU)、伊朗 (IR)、朝鮮 (KP)、敘利亞 (SY)、俄羅斯 (RU)</li>
+            <li><strong>制裁/限制地區:</strong> 阿富汗 (AF)、白俄羅斯 (BY)、緬甸 (MM)、委內瑞拉 (VE)、辛巴威 (ZW)</li>
+            <li><strong>衝突/局勢不穩定地區:</strong> 蘇丹 (SD)、南蘇丹 (SS)、索馬利亞 (SO)、葉門 (YE)、利比亞 (LY)、剛果民主共和國 (CD)、中非共和國 (CF)、黎巴嫩 (LB)、馬里 (ML)、海地 (HT)</li>
+        </ul>
+
+        <h3>篩查方法</h3>
+        <p>本應用採用多層地理篩查,方式包括:SIM 卡所屬國家、行動網路所屬國家、裝置 GPS/網路位置(如已授予權限)、裝置語言區域及時區對映。如果本應用無法確定您所在的地區,則預設允許訪問。</p>
+
+        <h3>克里米亞、頓涅茨克 &amp; 盧甘斯克</h3>
+        <p>烏克蘭境內被俄羅斯佔領地區(克里米亞、頓涅茨克、盧甘斯克)的使用者可能因俄羅斯時區檢測而被遮蔽。這些地區受到 OFAC 及 EU 特定制裁措施的約束。</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- COPYRIGHT NOTICE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="copyright">
+        <h2>版權宣告</h2>
+        <p>&copy; 2025 MidMightBit Games. 保留所有權利。</p>
+
+        <h3>應用程式</h3>
+        <p>BountySeeker 應用程式,包括其原始碼、使用者介面設計、圖形及品牌標識,歸 MidMightBit Games 所有,並受適用的版權法及智慧財產權法保護。</p>
+
+        <h3>第三方商標</h3>
+        <ul>
+            <li><strong>Solana</strong> 是 Solana Foundation 的商標。</li>
+            <li><strong>Seeker</strong> 及 <strong>Saga</strong> 是 Solana Mobile Inc. 的商標。</li>
+            <li><strong>Superteam Earn</strong> 是 Superteam Foundation 的商標。</li>
+            <li><strong>Gibwork</strong> 是其各自所有者的商標。</li>
+            <li><strong>Immunefi</strong> 是 Immunefi AG 的商標。</li>
+            <li><strong>Sherlock</strong> 是其各自所有者的商標。</li>
+            <li><strong>Cloudflare</strong> 是 Cloudflare, Inc. 的商標。</li>
+            <li><strong>GitHub</strong> 是 GitHub, Inc.(Microsoft Corporation 的子公司)的商標。</li>
+            <li><strong>Android</strong> 是 Google LLC 的商標。</li>
+        </ul>
+        <p>本應用中提及的所有第三方商標均歸其各自所有者所有。使用這些商標並不意味著任何認可、關聯或贊助關係。</p>
+
+        <h3>資料來源說明</h3>
+        <p>本應用中顯示的賞金任務列表資料來源於公開可用的第三方 API,並仍屬於各相應平臺及內容創作者的智慧財產權。BountySeeker 依據合理使用/公平處理原則,出於資訊提供及新奇性目的彙總此類資料。</p>
+
+        <h3>DMCA / 版權投訴</h3>
+        <p>如果您認為本應用中顯示的任何內容侵犯了您的版權,請透過 <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a> 與我們聯絡,並提供以下資訊:(a) 受版權保護作品的說明;(b) 侵權材料的說明;(c) 您的聯絡方式;(d) 一份善意宣告;以及 (e) 一份在偽證責任下保證資訊準確的宣告。</a> with: (a) identification of the copyrighted work; (b) identification of the infringing material; (c) your contact information; (d) a statement of good faith belief; and (e) a statement under penalty of perjury that the information is accurate.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- LICENCE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="licence">
+        <h2>授權</h2>
+
+        <h3>應用程式授權</h3>
+        <p>BountySeeker 為專有軟體。根據本條款及適用法律,我們授予您有限、非獨佔、不可轉讓、可撤銷的授權,允許您在個人裝置上出於個人非商業用途使用本應用。您不得:再分發、再授權、出售或對本應用進行商業性利用;除適用法律(包括 EU Software Directive)允許外,對本應用進行逆向工程、反編譯或反彙編;或移除、更改任何所有權宣告。</p>
+
+        <h3>開源致謝</h3>
+        <p>BountySeeker 使用以下開源庫及元件:</p>
+        <ul>
+            <li><strong>AndroidX Libraries</strong>(Core、Compose、Navigation、Lifecycle、DataStore、WorkManager、Security-Crypto)— Apache License 2.0</li>
+            <li><strong>Jetpack Compose</strong> — Apache License 2.0</li>
+            <li><strong>Kotlin &amp; Kotlin Coroutines</strong> — Apache License 2.0</li>
+            <li><strong>Mobile Wallet Adapter (MWA)</strong>(由 Solana Mobile 提供)— Apache License 2.0</li>
+            <li><strong>Seeker Verify (seeker-verify)</strong>(由 AarDappvark 提供)— Apache License 2.0</li>
+            <li><strong>Google Tink</strong> — Apache License 2.0</li>
+            <li><strong>Material Design 3</strong> — Apache License 2.0</li>
+        </ul>
+
+        <h3>Apache License 2.0(摘要)</h3>
+        <p>根據 Apache License, Version 2.0(以下簡稱“本授權”)獲得授權;除非遵守本授權,否則您不得使用這些元件。您可以在 <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank">https://www.apache.org/licenses/LICENSE-2.0</a> 獲取本授權的副本。</a>.</p>
+        <p>除非適用法律另有要求或經書面同意,根據本授權分發的軟體均按“現狀”提供,不附帶任何明示或默示的擔保或條件。有關本授權下權限及限制的具體規定,請參見本授權。</p>
+    </div>
+
+    <p style="text-align:center; color: var(--dim); font-size: 0.8rem; margin-top: 40px;">BountySeeker by MidMightBit Games &bull; Melbourne, VIC, Australia &bull; <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></a>
+    </p>
+</div>
+</body>
+</html>

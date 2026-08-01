@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BountySeeker — Informacje prawne</title>
+    <style>
+        :root { --bg: #0a0a0f; --card: #14141f; --purple: #9945FF; --green: #14F195; --text: #e0e0e0; --dim: #888; --border: #2a2a3a; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; padding: 0 16px; }
+        .container { max-width: 800px; margin: 0 auto; padding: 40px 0 80px; }
+        h1 { color: var(--purple); font-size: 2rem; margin-bottom: 8px; }
+        h2 { color: var(--green); font-size: 1.4rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+        h3 { color: var(--purple); font-size: 1.1rem; margin: 20px 0 8px; }
+        p, li { color: var(--text); margin-bottom: 12px; }
+        ul, ol { padding-left: 24px; margin-bottom: 16px; }
+        a { color: var(--purple); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .subtitle { color: var(--dim); font-size: 0.9rem; margin-bottom: 24px; }
+        .nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0; }
+        .nav a { background: var(--card); padding: 8px 16px; border-radius: 8px; border: 1px solid var(--border); font-size: 0.85rem; }
+        .nav a:hover { border-color: var(--purple); }
+        .section { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin-bottom: 24px; }
+        .effective { color: var(--dim); font-size: 0.8rem; font-style: italic; }
+        .warning { background: #2a1a1a; border: 1px solid #ff4444; border-radius: 8px; padding: 16px; margin: 16px 0; }
+        .warning p { color: #ff8888; }
+        code { background: var(--card); padding: 2px 6px; border-radius: 4px; font-size: 0.85em; }
+        .langswitch { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 8px; }
+        .langswitch a { background: var(--card); padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border); font-size: 0.78rem; color: var(--dim); }
+        .langswitch a:hover { border-color: var(--purple); color: var(--text); }
+        .langswitch a.active { border-color: var(--purple); color: var(--purple); font-weight: 600; }
+        .notice { background: #13212e; border: 1px solid #2f6f8f; border-radius: 8px; padding: 12px 16px; margin: 16px 0; font-size: 0.9rem; }
+        .notice a { color: var(--green); }
+        html[dir=rtl] body { direction: rtl; }
+        html[dir=rtl] ul, html[dir=rtl] ol { padding-left: 0; padding-right: 24px; }
+        @media (max-width: 600px) { h1 { font-size: 1.5rem; } h2 { font-size: 1.2rem; } .section { padding: 16px; } }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>BountySeeker</h1>
+    <p class="subtitle">Informacje prawne &amp; zasady</p>
+    <p class="effective">Data wejścia w życie: February 17, 2025 | Ostatnia aktualizacja: August 1, 2026</p>
+
+        <nav class="langswitch" aria-label="Language">
+        <a href="/bountyseeker-legal/">English</a>
+        <a href="/bountyseeker-legal/es/">Español</a>
+        <a href="/bountyseeker-legal/pt-BR/">Português</a>
+        <a href="/bountyseeker-legal/fr/">Français</a>
+        <a href="/bountyseeker-legal/it/">Italiano</a>
+        <a href="/bountyseeker-legal/ro/">Română</a>
+        <a href="/bountyseeker-legal/de/">Deutsch</a>
+        <a href="/bountyseeker-legal/nl/">Nederlands</a>
+        <a href="/bountyseeker-legal/sv/">Svenska</a>
+        <a href="/bountyseeker-legal/hu/">Magyar</a>
+        <a href="/bountyseeker-legal/fil/">Filipino</a>
+        <a href="/bountyseeker-legal/ru/">Русский</a>
+        <a href="/bountyseeker-legal/uk/">Українська</a>
+        <a href="/bountyseeker-legal/pl/" class="active">Polski</a>
+        <a href="/bountyseeker-legal/cs/">Čeština</a>
+        <a href="/bountyseeker-legal/el/">Ελληνικά</a>
+        <a href="/bountyseeker-legal/ja/">日本語</a>
+        <a href="/bountyseeker-legal/ko/">한국어</a>
+        <a href="/bountyseeker-legal/zh-CN/">简体中文</a>
+        <a href="/bountyseeker-legal/zh-TW/">繁體中文</a>
+        <a href="/bountyseeker-legal/vi/">Tiếng Việt</a>
+        <a href="/bountyseeker-legal/th/">ไทย</a>
+        <a href="/bountyseeker-legal/hi/">हिन्दी</a>
+        <a href="/bountyseeker-legal/bn/">বাংলা</a>
+        <a href="/bountyseeker-legal/ur/">اردو</a>
+        <a href="/bountyseeker-legal/ar/">العربية</a>
+        <a href="/bountyseeker-legal/id/">Bahasa Indonesia</a>
+        <a href="/bountyseeker-legal/tr/">Türkçe</a>
+    </nav>
+    <div class="notice"><p>Nieoficjalne tłumaczenie, wyłącznie dla wygody. W razie rozbieżności wersja angielska jest tekstem autentycznym i prawnie wiążącym. <a href="/bountyseeker-legal/">English</a></p></div>
+<nav class="nav">
+        <a href="#privacy">Polityka prywatności</a>
+        <a href="#terms">Regulamin</a>
+        <a href="#payments">Pro &amp; płatności</a>
+        <a href="#disclaimer">Zastrzeżenia &amp; ryzyko</a>
+        <a href="#sanctions">Sankcje &amp; regiony</a>
+        <a href="#copyright">Prawa autorskie</a>
+        <a href="#licence">Licencja</a>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- PRIVACY POLICY -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="privacy">
+        <h2>Polityka prywatności</h2>
+        <p>BountySeeker ("Aplikacja", "my", "nas", "nasz") jest opracowywana przez MidMightBit Games, posiadacza numeru ABN, z siedzibą w Melbourne, VIC, Australia. Zobowiązujemy się do ochrony Twojej prywatności zgodnie z Australian Privacy Act 1988, General Data Protection Regulation (GDPR) (EU/UK), California Consumer Privacy Act (CCPA) / California Privacy Rights Act (CPRA), Act on the Protection of Personal Information (APPI) (Japonia), Personal Information Protection Act (PIPA) (Korea Południowa) oraz Personal Data Protection Act (PDPA) (Singapur).</p>
+
+        <h3>1. Informacje, które gromadzimy</h3>
+        <p><strong>Informacje podawane bezpośrednio przez Ciebie:</strong></p>
+        <ul>
+            <li><strong>Publiczny klucz portfela:</strong> Gdy logujesz się za pomocą Sign In With Solana (SIWS), publiczny adres Twojego portfela Solana jest przechowywany lokalnie na Twoim urządzeniu w zaszyfrowanej pamięci (EncryptedSharedPreferences). Twój klucz publiczny jest wykorzystywany wyłącznie do weryfikacji posiadania Seeker Genesis Token (SGT) poprzez zapytanie on-chain.</li>
+            <li><strong>Preferencje dotyczące umiejętności:</strong> Wybrane przez Ciebie kategorie umiejętności i własne tagi są przechowywane lokalnie na Twoim urządzeniu przy użyciu Android DataStore.</li>
+            <li><strong>Preferencje powiadomień:</strong> Wybrana przez Ciebie częstotliwość sprawdzania, przełączniki źródeł oraz adresy URL kanałów RSS są przechowywane lokalnie na Twoim urządzeniu.</li>
+        </ul>
+        <p><strong>Informacje zbierane automatycznie:</strong></p>
+        <ul>
+            <li><strong>Przybliżona lokalizacja (tylko region):</strong> Jeśli udzielisz opcjonalnego uprawnienia ACCESS_COARSE_LOCATION, wykrywamy kod Twojego kraju wyłącznie w celu weryfikacji zgodności z sankcjami/przepisami. Dane te nie są przechowywane, przesyłane ani rejestrowane poza pojedynczą kontrolą. Jeśli uprawnienie do lokalizacji nie zostanie udzielone, korzystamy z kraju karty SIM, kraju sieci, ustawień regionalnych urządzenia lub strefy czasowej — żadne z nich nie są przesyłane poza urządzenie.</li>
+            <li><strong>Anonimowa analityka użytkowania:</strong> Aplikacja wysyła anonimowe, zagregowane zdarzenia dotyczące użytkowania (na przykład: otwarcie aplikacji, ukończenie onboardingu, połączenie portfela, odświeżenie ofert bounty, otwarcie oferty bounty, zakup Pro) do prowadzonego przez nas punktu końcowego analitycznego. Każde zdarzenie jest redukowane na brzegu sieci (network edge) do dwuliterowego kodu kraju i dnia kalendarzowego oraz przechowywane wyłącznie jako zagregowana liczba. Żaden adres portfela, adres IP, identyfikator urządzenia, nazwa ani żadne dane osobowe nie są przechowywane ani powiązane ze zdarzeniem. Dane analityczne nie zawierają niczego, co identyfikowałoby Ciebie lub Twoje urządzenie, i nigdy nie są wykorzystywane do celów reklamowych ani sprzedawane komukolwiek. Ponieważ żadne zdarzenie nie jest powiązane z jakimkolwiek identyfikatorem, nie ma niczego dotyczącego Ciebie, co można by wyszukać lub usunąć; odinstalowanie Aplikacji zatrzymuje całą transmisję. Informacje o podmiocie przetwarzającym dane analityczne znajdują się w Sekcji 4.</li>
+        </ul>
+        <p><strong>Informacje, których NIE gromadzimy:</strong></p>
+        <ul>
+            <li>NIE gromadzimy Twojego imienia i nazwiska, adresu e-mail, numeru telefonu, adresu IP ani żadnych danych umożliwiających identyfikację osoby (PII).</li>
+            <li>NIE wykorzystujemy zestawów SDK do celów reklamowych, mechanizmów śledzenia między aplikacjami, bibliotek do profilowania behawioralnego ani żadnych usług brokerów danych osób trzecich. Jedyne gromadzone przez nas dane analityczne to opisane powyżej anonimowe, zagregowane liczby zdarzeń według kraju i dnia, które nie zawierają żadnych danych osobowych.</li>
+            <li>NIE gromadzimy ani nie uzyskujemy dostępu do Twoich kluczy prywatnych, fraz seed ani sald portfela.</li>
+            <li>NIE tworzymy kont użytkowników ani profili na żadnym serwerze.</li>
+            <li>NIE gromadzimy identyfikatorów urządzeń (IMEI, Android ID, identyfikator reklamowy).</li>
+        </ul>
+
+        <h3>2. Jak wykorzystujemy informacje</h3>
+        <ul>
+            <li><strong>Publiczny klucz portfela:</strong> W celu weryfikacji posiadania SGT za pomocą Solana RPC (zapytanie on-chain tylko do odczytu).</li>
+            <li><strong>Preferencje dotyczące umiejętności:</strong> W celu dopasowania ofert bounty do Twoich umiejętności, w całości na urządzeniu.</li>
+            <li><strong>Dane regionalne:</strong> W celu zapewnienia zgodności z międzynarodowymi przepisami sankcyjnymi poprzez blokowanie dostępu z regionów objętych sankcjami.</li>
+        </ul>
+
+        <h3>3. Przechowywanie danych &amp; bezpieczeństwo</h3>
+        <p>Wszystkie dane osobowe i identyfikujące użytkownika są przechowywane wyłącznie na Twoim urządzeniu. Jedyną informacją, która opuszcza Twoje urządzenie i trafia do prowadzonej przez nas usługi, są anonimowe, zagregowane dane analityczne opisane w Sekcji 1 (liczby zdarzeń według kraju i dnia, które nie zawierają danych osobowych). Dane portfela są szyfrowane za pomocą Android EncryptedSharedPreferences, wspieranego przez Android Keystore i Google Tink. Preferencje są przechowywane w Android DataStore (niezaszyfrowane, wyłącznie na urządzeniu). Poza punktem końcowym anonimowej analityki, nie prowadzimy żadnej bazy danych użytkowników ani pamięci masowej w chmurze, nie obsługujemy kont użytkowników i nie przechowujemy żadnych danych osobowych na Twój temat.</p>
+
+        <h3>4. Usługi stron trzecich &amp; udostępnianie danych</h3>
+        <p>NIE sprzedajemy, nie wynajmujemy, nie wymieniamy ani nie udostępniamy Twoich danych osobowych żadnym stronom trzecim do ich własnych celów. Aplikacja wysyła zapytania HTTP tylko do odczytu do następujących interfejsów API stron trzecich w celu pobrania publicznie dostępnych ofert bounty:</p>
+        <ul>
+            <li>Superteam Earn (superteam.fun) — oferty bounty ekosystemu Solana</li>
+            <li>Gibwork (api.gib.work) — zadania natywne dla Solana</li>
+            <li>GitHub API (api.github.com) — zgłoszenia bounty open source</li>
+            <li>Nieoficjalne lustro Immunefi (raw.githubusercontent.com) — programy bug bounty</li>
+            <li>Sherlock (audits.sherlock.xyz) — konkursy audytów smart kontraktów</li>
+            <li>Solana RPC (api.mainnet-beta.solana.com) — weryfikacja SGT on-chain, sprawdzanie uprawnień Pro oraz nadawanie płatności</li>
+        </ul>
+        <p>Te zapytania dotyczące ofert bounty są niewymagające uwierzytelnienia, tylko do odczytu i nie przesyłają żadnych danych użytkownika. Żądane są wyłącznie publicznie dostępne adresy URL. Każda usługa strony trzeciej posiada własną politykę prywatności, z którą zachęcamy się zapoznać.</p>
+        <p><strong>Podmiot przetwarzający dane analityczne:</strong> Anonimowe, zagregowane dane analityczne dotyczące użytkowania opisane w Sekcji 1 są przesyłane do punktu końcowego, który prowadzimy na Cloudflare Workers (<code>bountyseeker-analytics.aardappvark.workers.dev</code>). Cloudflare pełni rolę naszego dostawcy infrastruktury, przetwarzając każde żądanie na brzegu sieci (network edge) w celu ustalenia kodu kraju; żadne dane osobowe, adres portfela ani adres IP nie są zachowywane. Sposób obsługi ruchu brzegowego przez Cloudflare podlega jego własnej polityce prywatności.</p>
+        <p><strong>Płatności on-chain:</strong> W przypadku zakupu Pro płatność stanowi standardową transakcję w łańcuchu bloków Solana, wysyłaną bezpośrednio z Twojego własnego portfela na publiczny adres dewelopera. Jest ona rejestrowana trwale i publicznie w rejestrze Solana, który jest zdecentralizowany i pozostaje poza naszą kontrolą. Transakcja ma charakter niedepozytowy (non-custodial) — nigdy nie otrzymujemy, nie przechowujemy ani nie mamy dostępu do Twoich środków — i nie niesie ze sobą żadnych dodatkowych danych osobowych. Pełne warunki znajdują się w sekcji <a href="#payments">Zakupy Pro &amp; płatności</a>.</a> section for full terms.</p>
+
+        <h3>5. Prywatność dzieci (COPPA / ograniczenie wiekowe)</h3>
+        <p>BountySeeker nie jest przeznaczony do użytku przez osoby poniżej 18. roku życia. Nie gromadzimy świadomie danych osobowych dzieci poniżej 18. roku życia. Aplikacja wiąże się z interakcją z ofertami bounty w kryptowalutach oraz technologią portfeli, co nie jest odpowiednie dla osób niepełnoletnich. Jeśli nie masz ukończonych 18 lat, nie wolno Ci używać tej Aplikacji. Jeśli dowiemy się, że użytkownik ma mniej niż 18 lat, podejmiemy kroki w celu usunięcia wszelkich danych powiązanych z tym użytkownikiem.</p>
+
+        <h3>6. Twoje prawa</h3>
+        <p>Ponieważ wszystkie dane są przechowywane lokalnie na Twoim urządzeniu, a my nie mamy do nich dostępu:</p>
+        <ul>
+            <li><strong>Dostęp &amp; przenoszenie danych:</strong> Twoje dane znajdują się już w Twoim posiadaniu, na Twoim urządzeniu.</li>
+            <li><strong>Usunięcie:</strong> Odinstalowanie Aplikacji lub wyczyszczenie danych aplikacji trwale usuwa wszystkie przechowywane informacje. Możesz również odłączyć swój portfel w Ustawieniach, aby usunąć dane portfela.</li>
+            <li><strong>Poprawianie:</strong> Możesz w dowolnym momencie edytować swój profil umiejętności i preferencje w Aplikacji.</li>
+            <li><strong>Sprzeciw / ograniczenie:</strong> W dowolnym momencie możesz wyłączyć dowolne źródło ofert bounty lub powiadomienie.</li>
+            <li><strong>Żądania osób, których dane dotyczą (GDPR):</strong> Mieszkańcy EU/UK mogą skontaktować się z nami pod adresem <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a>. Jednak ponieważ nie przechowujemy żadnych danych po naszej stronie, usunięcie danych następuje poprzez odinstalowanie Aplikacji.</a>. However, as we hold no data on our side, deletion is achieved by uninstalling the App.</li>
+            <li><strong>Żądania CCPA/CPRA:</strong> Mieszkańcy Kalifornii: nie sprzedajemy ani nie udostępniamy danych osobowych. W celu weryfikacji możesz skontaktować się z nami pod adresem <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a>.</a>.</li>
+            <li><strong>Do Not Track:</strong> Aplikacja nie śledzi użytkowników na różnych stronach internetowych ani w aplikacjach. Domyślnie honorujemy sygnały Do Not Track, ponieważ nie prowadzimy żadnego śledzenia.</li>
+        </ul>
+
+        <h3>7. Przechowywanie danych</h3>
+        <p>Dane są przechowywane na Twoim urządzeniu wyłącznie tak długo, jak długo Aplikacja jest zainstalowana. Odinstalowanie Aplikacji trwale usuwa wszystkie dane lokalne i zatrzymuje całą transmisję danych analitycznych. Anonimowe, zagregowane liczby analityczne opisane w Sekcji 1 są przechowywane przez nas wyłącznie w formie zagregowanej; ponieważ nie zawierają żadnego identyfikatora, nie można ich przypisać do żadnego indywidualnego użytkownika ani usunąć dla niego. Nie przechowujemy żadnych danych osobowych na żadnym serwerze.</p>
+
+        <h3>8. Międzynarodowe przekazywanie danych</h3>
+        <p>Twoje dane osobowe pozostają na Twoim lokalnym urządzeniu i nie są przekazywane za granicę. Anonimowe dane analityczne opisane w Sekcji 1 są przetwarzane na globalnym brzegu sieci Cloudflare i mogą być obsługiwane w kraju innym niż Twój własny; nie zawierają one żadnych danych osobowych. Aplikacja wysyła również zapytania API tylko do odczytu do serwerów obsługiwanych przez strony trzecie (GitHub, Superteam itd.), lecz nie przesyła w tych zapytaniach żadnych danych użytkownika.</p>
+
+        <h3>9. Zmiany niniejszej Polityki</h3>
+        <p>Możemy od czasu do czasu aktualizować niniejszą Politykę prywatności. Zmiany będą odzwierciedlane przez powyższą datę "Ostatnia aktualizacja". Dalsze korzystanie z Aplikacji po wprowadzeniu zmian oznacza akceptację zaktualizowanej polityki.</p>
+
+        <h3>10. Kontakt</h3>
+        <p>W sprawach dotyczących prywatności lub żądań osób, których dane dotyczą:<br>
+        E-mail: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a><br>
+        Deweloper: MidMightBit Games, Melbourne, VIC, Australia</a><br>
+        Developer: MidMightBit Games, Melbourne, VIC, Australia</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- TERMS OF SERVICE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="terms">
+        <h2>Regulamin</h2>
+        <p>Pobierając, instalując lub korzystając z BountySeeker ("Aplikacja"), zgadzasz się przestrzegać niniejszego Regulaminu ("Warunki"). Jeśli nie zgadzasz się z niniejszymi Warunkami, nie wolno Ci korzystać z Aplikacji.</p>
+
+        <h3>1. Uprawnienia do korzystania</h3>
+        <p>Aby korzystać z tej Aplikacji, musisz mieć ukończone co najmniej 18 lat. Korzystając z Aplikacji, oświadczasz i gwarantujesz, że masz ukończone co najmniej 18 lat oraz posiadasz zdolność prawną do zawarcia niniejszych Warunków. Aplikacja nie jest dostępna dla osób znajdujących się w regionach objętych sankcjami lub ograniczeniami (patrz sekcja Sankcje &amp; regiony objęte ograniczeniami).</p>
+
+        <h3>2. Charakter usługi</h3>
+        <p>BountySeeker to narzędzie o charakterze rozrywkowo-informacyjnym, które automatycznie agreguje publicznie dostępne oferty bounty i zadań z niepowiązanych źródeł stron trzecich. Aplikacja jest udostępniana wyłącznie w celach informacyjnych i rozrywkowych. Aplikacja NIE jest tablicą ogłoszeń o pracę, agencją zatrudnienia, usługą pośrednictwa pracy, platformą rekrutacyjną, usługą doradztwa finansowego, platformą inwestycyjną ani pośrednikiem jakiegokolwiek rodzaju. Nie ułatwiamy, nie pośredniczymy, nie mediujemy ani nie uczestniczymy w żadnej transakcji, umowie lub porozumieniu między Tobą a jakimkolwiek sponsorem bounty, platformą lub stroną trzecią.</p>
+        <p>Aplikacja oferuje opcjonalny, jednorazowy zakup w aplikacji ("Pro"), który odblokowuje dodatkowe funkcje dla zaawansowanych użytkowników <em>w ramach Aplikacji</em>. Zakup ten dotyczy wyłącznie funkcji Aplikacji; nie zmienia informacyjnego, niepośredniczącego charakteru opisanych powyżej ofert bounty i nie tworzy żadnego stosunku zatrudnienia, przedstawicielstwa ani pośrednictwa. Pełne warunki znajdują się w sekcji <a href="#payments">Zakupy Pro &amp; płatności</a>.</a> section for full terms.</p>
+
+        <h3>3. Brak gwarancji</h3>
+        <p>APLIKACJA JEST UDOSTĘPNIANA "W STANIE, W JAKIM SIĘ ZNAJDUJE" ORAZ "W MIARĘ DOSTĘPNOŚCI", BEZ JAKICHKOLWIEK GWARANCJI, WYRAŹNYCH, DOROZUMIANYCH, USTAWOWYCH LUB INNYCH. W MAKSYMALNYM ZAKRESIE DOZWOLONYM PRZEZ OBOWIĄZUJĄCE PRAWO (W TYM MIĘDZY INNYMI PRZEZ AUSTRALIAN CONSUMER LAW, SCHEDULE 2 OF THE COMPETITION AND CONSUMER ACT 2010 (CTH)), WYŁĄCZAMY WSZELKIE GWARANCJE, W TYM MIĘDZY INNYMI GWARANCJE PRZYDATNOŚCI HANDLOWEJ, PRZYDATNOŚCI DO OKREŚLONEGO CELU, DOKŁADNOŚCI, KOMPLETNOŚCI, NIEZAWODNOŚCI, DOSTĘPNOŚCI, TERMINOWOŚCI, NIENARUSZALNOŚCI PRAW ORAZ TYTUŁU PRAWNEGO.</p>
+        <p>Żadne postanowienie niniejszych Warunków nie wyklucza, nie ogranicza ani nie zmienia jakiejkolwiek gwarancji, prawa lub środka ochrony prawnej przysługującego konsumentowi na mocy Australian Consumer Law lub innego obowiązującego bezwzględnie wiążącego prawa ochrony konsumentów, którego nie można wykluczyć, ograniczyć ani zmienić w drodze umowy.</p>
+
+        <h3>4. Ograniczenie odpowiedzialności</h3>
+        <p>W MAKSYMALNYM ZAKRESIE DOZWOLONYM PRZEZ OBOWIĄZUJĄCE PRAWO W ŻADNYM WYPADKU NIE PONOSIMY ODPOWIEDZIALNOŚCI ZA JAKIEKOLWIEK SZKODY BEZPOŚREDNIE, POŚREDNIE, UBOCZNE, SZCZEGÓLNE, WYNIKOWE, KARNE LUB PRZYKŁADOWE, W TYM MIĘDZY INNYMI ZA SZKODY Z TYTUŁU UTRATY ZYSKÓW, RENOMY, DANYCH, MOŻLIWOŚCI BIZNESOWYCH LUB INNYCH STRAT NIEMATERIALNYCH, WYNIKAJĄCE Z LUB POZOSTAJĄCE W ZWIĄZKU Z KORZYSTANIEM PRZEZ CIEBIE Z APLIKACJI LUB NIEMOŻNOŚCIĄ KORZYSTANIA Z NIEJ, NAWET JEŚLI ZOSTALIŚMY POINFORMOWANI O MOŻLIWOŚCI WYSTĄPIENIA TAKICH SZKÓD.</p>
+        <p>W przypadku, gdy odpowiedzialności nie można wyłączyć na mocy obowiązującego prawa (np. Australian Consumer Law), nasza całkowita odpowiedzialność wobec Ciebie z tytułu wszystkich roszczeń jest ograniczona do wyższej z następujących kwot: (a) łącznej kwoty zapłaconej nam za Aplikację oraz wszelkie zakupy w aplikacji w okresie twelve (12) miesięcy poprzedzających roszczenie, lub (b) AUD $50. Podstawowa wersja Aplikacji jest bezpłatna do pobrania i użytkowania; opcjonalne odblokowanie Pro stanowi jednorazowy zakup opłacany w kryptowalucie (patrz <a href="#payments">Zakupy Pro &amp; płatności</a>). Ponieważ płatności za Pro są dokonywane on-chain bezpośrednio na portfel dewelopera i są nieodwracalne, zwrot środków nie jest możliwy, z wyjątkiem sytuacji, gdy wymaga tego bezwzględnie obowiązująca gwarancja konsumencka.</a>). Because Pro payments are made on-chain directly to the developer's wallet and are irreversible, no refund is available except where a mandatory consumer guarantee requires one.</p>
+
+        <h3>5. Treści stron trzecich &amp; linki</h3>
+        <p>Aplikacja wyświetla treści pochodzące od stron trzecich oraz linki do witryn i usług stron trzecich, które nie są przez nas posiadane ani kontrolowane. Nie sprawujemy kontroli nad treścią, dokładnością, politykami prywatności, praktykami ani dostępnością jakiejkolwiek witryny lub usługi strony trzeciej i nie ponosimy za nie żadnej odpowiedzialności. Przyjmujesz do wiadomości i zgadzasz się, że nie będziemy odpowiedzialni za jakiekolwiek szkody lub straty spowodowane korzystaniem przez Ciebie z treści, witryny lub usługi strony trzeciej dostępnej za pośrednictwem Aplikacji, lub poleganiem na nich.</p>
+
+        <h3>6. Własność intelektualna</h3>
+        <p>Aplikacja BountySeeker, jej oryginalny kod źródłowy, projekt oraz identyfikacja marki stanowią własność MidMightBit Games. Dane dotyczące ofert bounty pochodzą z odpowiednich platform stron trzecich i pozostają ich własnością. Solana, Seeker oraz powiązane znaki towarowe są własnością odpowiednio Solana Foundation i Solana Mobile Inc.</p>
+
+        <h3>7. Dopuszczalny sposób korzystania</h3>
+        <p>Zobowiązujesz się nie: (a) wykorzystywać Aplikacji do jakichkolwiek celów niezgodnych z prawem; (b) podejmować prób inżynierii wstecznej, dekompilacji ani modyfikacji Aplikacji, chyba że jest to dozwolone przez obowiązujące prawo; (c) wykorzystywać Aplikacji do przesyłania złośliwych treści; (d) wykorzystywać Aplikacji w jakikolwiek sposób, który mógłby uszkodzić, wyłączyć lub upośledzić działanie Aplikacji bądź zakłócić korzystanie z niej przez inne osoby; (e) wykorzystywać zautomatyzowanych systemów do zbierania (scraping) lub wydobywania danych z Aplikacji wykraczających poza normalne użytkowanie.</p>
+
+        <h3>8. Zwolnienie z odpowiedzialności</h3>
+        <p>Zobowiązujesz się zwolnić z odpowiedzialności, bronić oraz zabezpieczyć MidMightBit Games, jej urzędników, dyrektorów, pracowników, przedstawicieli i podmioty powiązane przed wszelkimi roszczeniami, szkodami, zobowiązaniami, stratami, odpowiedzialnością, kosztami i wydatkami wynikającymi z: (a) korzystania przez Ciebie z Aplikacji; (b) naruszenia przez Ciebie niniejszych Warunków; (c) Twojej interakcji z jakąkolwiek witryną, sponsorem bounty lub platformą strony trzeciej; lub (d) jakiegokolwiek zgłoszenia, aplikacji lub działania podjętego przez Ciebie na podstawie informacji wyświetlanych w Aplikacji.</p>
+
+        <h3>9. Rozwiązanie</h3>
+        <p>Zastrzegamy sobie prawo do zaprzestania świadczenia lub modyfikacji Aplikacji w dowolnym momencie bez uprzedzenia. Możesz zaprzestać korzystania z Aplikacji w dowolnym momencie poprzez jej odinstalowanie. Niniejsze Warunki pozostają w mocy po rozwiązaniu w zakresie, w jakim jest to konieczne.</p>
+
+        <h3>10. Prawo właściwe &amp; jurysdykcja</h3>
+        <p>Niniejsze Warunki podlegają prawu stanu Victoria w Australii oraz będą interpretowane zgodnie z tym prawem. Wszelkie spory wynikające z niniejszych Warunków podlegają wyłącznej jurysdykcji sądów stanu Victoria w Australii, z wyjątkiem przypadków, gdy bezwzględnie obowiązujące przepisy ochrony konsumentów stanowią inaczej.</p>
+
+        <h3>11. Rozdzielność postanowień</h3>
+        <p>Jeżeli którekolwiek postanowienie niniejszych Warunków zostanie uznane za nieważne lub niewykonalne, pozostałe postanowienia zachowują pełną moc i skuteczność.</p>
+
+        <h3>12. Całość porozumienia</h3>
+        <p>Niniejsze Warunki, wraz z Polityką prywatności, Warunkami zakupów Pro &amp; płatności, Zastrzeżeniem, Polityką sankcji, Informacją o prawach autorskich oraz Licencją, stanowią całość porozumienia między Tobą a MidMightBit Games dotyczącego Aplikacji.</p>
+
+        <h3>13. Kontakt</h3>
+        <p>W przypadku pytań dotyczących niniejszych Warunków:<br>
+        E-mail: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></a></p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- PRO PURCHASES & PAYMENTS -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="payments">
+        <h2>Zakupy Pro &amp; płatności</h2>
+        <p>Podstawowy radar ofert bounty jest bezpłatny na zawsze. "Pro" to opcjonalne, jednorazowe odblokowanie dodatkowych funkcji dla zaawansowanych użytkowników w ramach Aplikacji — dodatkowe źródła ofert bounty (takie jak Gibwork, Immunefi i Sherlock), nieograniczone własne kanały RSS, częstsze sprawdzanie w tle oraz zaawansowane sortowanie i filtrowanie. Zakup Pro jest całkowicie opcjonalny i nigdy nie jest wymagany do korzystania z bezpłatnych funkcji.</p>
+
+        <h3>1. Cena &amp; metoda płatności</h3>
+        <p>Pro nabywa się poprzez zapłatę stałej kwoty SOL lub SKR bezpośrednio z Twojego własnego portfela Solana na publiczny adres portfela dewelopera. Płatność jest dokonywana w łańcuchu bloków Solana i ma charakter <strong>niedepozytowy (non-custodial)</strong> — Aplikacja i MidMightBit Games nigdy nie otrzymują, nie przechowują ani nie mają dostępu do Twoich środków ani kluczy prywatnych na żadnym etapie. Cena stanowi stałą ilość tokenów; <strong>nie jest powiązana (pegged)</strong> z żadną walutą fiducjarną, a jej równowartość w walucie fiducjarnej będzie zmieniać się wraz z ceną rynkową tokena.</p>
+
+        <h3>2. Opłaty sieciowe</h3>
+        <p>Wszystkie opłaty sieciowe (gas) w łańcuchu bloków są ustalane przez sieć Solana, są niezależne od ceny Pro i obciążają Ciebie.</p>
+
+        <h3>3. Ostateczność — brak zwrotów</h3>
+        <div class="warning">
+            <p><strong>Transakcje w łańcuchu bloków są OSTATECZNE i NIEODWRACALNE.</strong> Po przesłaniu płatności do sieci Solana nie może ona zostać cofnięta, anulowana, zwrócona ani obciążona zwrotnie (chargeback) przez nas ani przez nikogo innego. Upewnij się, że rzeczywiście chcesz dokonać zakupu, zanim podpiszesz transakcję.</p>
+        </div>
+        <p>W maksymalnym zakresie dozwolonym przez prawo wszystkie zakupy Pro są bezzwrotne. Żadne postanowienie niniejszej sekcji nie wyklucza, nie ogranicza ani nie zmienia jakiejkolwiek gwarancji konsumenckiej lub środka ochrony prawnej, których nie można wykluczyć na mocy Australian Consumer Law lub innego obowiązującego bezwzględnie wiążącego prawa ochrony konsumentów; jeżeli takie prawo wymaga zastosowania środka ochrony prawnej, uwzględnimy go.</p>
+
+        <h3>4. Przywracanie &amp; przenoszenie na inne urządzenie</h3>
+        <p>Odblokowanie Pro jest powiązane z portfelem, z którego dokonano płatności, i jest zapisane on-chain. Podłącz ponownie ten sam portfel na dowolnym urządzeniu i dotknij <strong>Przywróć</strong> w Ustawieniach, aby ponownie odblokować funkcje bez dodatkowej opłaty — Aplikacja weryfikuje Twoje uprawnienie, odczytując publiczny rejestr Solana. Odblokowanie jest również przechowywane lokalnie i za pośrednictwem kopii zapasowej Android może zostać zachowane po ponownej instalacji; zapis w łańcuchu bloków pozostaje źródłem rozstrzygającym. Posiadacze Seeker Genesis Token (SGT) otrzymują Pro bezpłatnie.</p>
+
+        <h3>5. Uprawnienia &amp; dostępność</h3>
+        <p>Zakupy Pro są niedostępne w regionach objętych sankcjami lub ograniczeniami wymienionych w sekcji <a href="#sanctions">Sankcje &amp; regiony objęte ograniczeniami</a>. Jesteś odpowiedzialny(-a) za upewnienie się, że zakup i posiadanie odpowiednich tokenów jest zgodne z prawem w Twojej jurysdykcji.</a> section. You are responsible for ensuring that purchasing and holding the relevant tokens is lawful in your jurisdiction.</p>
+
+        <h3>6. Brak porady finansowej</h3>
+        <p>Żadna treść w Aplikacji ani w niniejszych Warunkach nie stanowi porady finansowej, inwestycyjnej ani podatkowej. Wartość tokenów jest zmienna i może zarówno spadać, jak i rosnąć. Ponosisz wyłączną odpowiedzialność za wszelkie podatki wynikające z nabycia, posiadania lub wykorzystania tokenów w celu dokonania zakupu.</p>
+
+        <h3>7. Zmiany funkcji</h3>
+        <p>Z biegiem czasu możemy dodawać, zmieniać lub usuwać poszczególne funkcje wchodzące w skład Pro. Nie cofniemy odblokowania Pro, za które już zapłaciłeś(-aś), a podstawowy radar ofert bounty pozostanie bezpłatny.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- DISCLAIMER & RISK DISCLOSURE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="disclaimer">
+        <h2>Zastrzeżenie &amp; ujawnienie ryzyka</h2>
+
+        <div class="warning">
+            <p><strong>WAŻNE:</strong> BountySeeker jest udostępniany wyłącznie w celach rozrywkowych, informacyjnych i dla zabawy. Ta Aplikacja NIE powinna być podstawą do polegania na niej w jakimkolwiek celu. Wszystkie wyświetlane informacje mogą być niedokładne, niekompletne, nieaktualne, wprowadzające w błąd lub fałszywe.</p>
+        </div>
+
+        <h3>1. Brak gwarancji i rękojmi</h3>
+        <p>Nie składamy żadnych oświadczeń ani gwarancji jakiegokolwiek rodzaju dotyczących dokładności, kompletności, niezawodności, legalności, terminowości, przydatności, bezpieczeństwa lub dostępności jakichkolwiek informacji wyświetlanych w tej Aplikacji, w tym między innymi: ofert bounty, kwot nagród, terminów, wymagań dotyczących umiejętności, danych sponsora, procesów zgłaszania, opisów projektów, zakresów bug bounty, warunków wypłat ani jakichkolwiek innych danych.</p>
+
+        <h3>2. Brak rekomendacji</h3>
+        <p>Wyświetlenie jakiejkolwiek oferty, sponsora, organizacji, projektu lub linku w Aplikacji nie stanowi rekomendacji, zalecenia, weryfikacji, walidacji ani powiązania jakiegokolwiek rodzaju. Nie posiadamy żadnego związku ani kontroli nad jakimkolwiek źródłem, witryną, platformą, sponsorem lub organizacją strony trzeciej, do których odnosi się Aplikacja. Nie weryfikujemy tożsamości, legalności ani wiarygodności żadnego sponsora bounty ani platformy.</p>
+
+        <h3>3. Treści stron trzecich &amp; linki zewnętrzne</h3>
+        <p>Wszystkie dane dotyczące ofert bounty są automatycznie pobierane z niepowiązanych interfejsów API i witryn stron trzecich. Nie sprawujemy żadnej kontroli redakcyjnej nad tymi treściami. Linki zewnętrzne prowadzą do witryn obsługiwanych przez strony trzecie, posiadających własne warunki, polityki prywatności i ryzyka. Korzystanie z linków zewnętrznych odbywa się wyłącznie na Twoje własne ryzyko. Nie ponosimy odpowiedzialności za treść, dokładność, bezpieczeństwo, praktyki w zakresie prywatności, dostępność ani postępowanie jakiejkolwiek witryny zewnętrznej.</p>
+
+        <h3>4. Ryzyka związane z kryptowalutami &amp; aktywami cyfrowymi</h3>
+        <p>Niektóre oferty bounty mogą wiązać się z nagrodami w kryptowalutach lub wymagać interakcji z protokołami blockchain. Kryptowaluty i aktywa cyfrowe cechują się wysoką zmiennością, spekulacyjnym charakterem i wysokim ryzykiem. Transakcje w sieciach blockchain są nieodwracalne. Smart kontrakty mogą zawierać błędy lub luki w zabezpieczeniach. Możesz stracić część lub całość swoich środków. Ta Aplikacja NIE udziela żadnych porad finansowych, inwestycyjnych, podatkowych ani prawnych. Przed podjęciem jakiejkolwiek okazji związanej z kryptowalutami należy skonsultować się z wykwalifikowanymi specjalistami.</p>
+
+        <h3>5. Ryzyka związane z bug bounty &amp; badaniami bezpieczeństwa</h3>
+        <p>Niektóre oferty (w szczególności z Immunefi i GitHub) dotyczą badań bezpieczeństwa i programów bug bounty. Badania bezpieczeństwa wiążą się z ryzykiem prawnym. Nieuprawniony dostęp do systemów komputerowych jest nielegalny w większości jurysdykcji, niezależnie od intencji. Zawsze upewnij się, że posiadasz wyraźne, pisemne upoważnienie przed przetestowaniem jakiegokolwiek systemu. Zapoznaj się z zasadami, zakresem i polityką odpowiedzialnego ujawniania (responsible disclosure) każdego programu i przestrzegaj ich. Nie ponosimy żadnej odpowiedzialności za jakiekolwiek konsekwencje prawne wynikające z działań związanych z badaniami bezpieczeństwa.</p>
+
+        <h3>6. Ryzyka związane z zatrudnieniem &amp; umowami</h3>
+        <p>Oferty bounty mogą stanowić pracę freelance, współpracę w charakterze niezależnego kontrahenta lub inne formy zaangażowania zawodowego. Nie jesteśmy pracodawcą, agencją zatrudnienia ani pośrednikiem. Nie weryfikujemy, czy sponsorzy bounty wypłacą nagrody, wywiążą się ze zobowiązań lub będą przestrzegać obowiązującego prawa pracy lub prawa umów. Ponosisz wyłączną odpowiedzialność za zrozumienie i przestrzeganie obowiązujących przepisów podatkowych, prawa pracy i prawa umów w Twojej jurysdykcji.</p>
+
+        <h3>7. Ryzyko oszustw &amp; wyłudzeń</h3>
+        <p>Niektóre oferty mogą być fałszywe, wprowadzające w błąd lub stanowić oszustwo. Nie możemy i nie weryfikujemy legalności żadnej oferty. Zachowaj skrajną ostrożność. Nigdy nie wysyłaj kryptowaluty, nie udostępniaj kluczy prywatnych, nie ujawniaj osobistych informacji finansowych ani nie dokonuj płatności z góry w odpowiedzi na jakąkolwiek ofertę. Jeśli coś wydaje się zbyt piękne, aby było prawdziwe, prawdopodobnie takie właśnie jest.</p>
+
+        <h3>8. Brak porady finansowej lub prawnej</h3>
+        <p>Żadna treść w tej Aplikacji nie stanowi porady finansowej, prawnej, podatkowej, inwestycyjnej, dotyczącej zatrudnienia ani żadnej innej porady zawodowej. Wszystkie informacje są udostępniane wyłącznie w celach rozrywkowych i informacyjnych. Przed podjęciem jakichkolwiek decyzji na podstawie informacji zawartych w tej Aplikacji skonsultuj się z wykwalifikowanymi specjalistami.</p>
+
+        <h3>9. Przyjęcie ryzyka</h3>
+        <p>Korzystając z BountySeeker, przyjmujesz do wiadomości i akceptujesz, że: (a) wszystkie informacje są udostępniane w stanie, w jakim się znajdują, wyłącznie w celach rozrywkowych i dla zabawy; (b) nie należy na nich polegać w żadnym celu; (c) ponosisz pełną i wyłączną odpowiedzialność za własne decyzje, działania oraz wszelkie ich konsekwencje; (d) samodzielnie zweryfikujesz wszystkie informacje bezpośrednio u pierwotnego źródła przed podjęciem jakiegokolwiek działania; (e) zwalniasz nas z wszelkiej odpowiedzialności wynikającej z korzystania przez Ciebie z Aplikacji.</p>
+
+        <h3>10. Ograniczenie odpowiedzialności</h3>
+        <p>W maksymalnym zakresie dozwolonym przez obowiązujące prawo wyraźnie wyłączamy wszelką odpowiedzialność za jakiekolwiek szkody bezpośrednie, pośrednie, uboczne, wynikowe, szczególne, karne lub przykładowe, straty, krzywdy, obrażenia, koszty lub wydatki jakiegokolwiek rodzaju, wynikające z lub pozostające w związku z: korzystaniem przez Ciebie z Aplikacji lub niemożnością korzystania z niej; poleganiem na jakichkolwiek wyświetlanych informacjach; jakimkolwiek zgłoszeniem, aplikacją, transakcją lub działaniem podjętym na podstawie informacji zawartych w Aplikacji; jakąkolwiek interakcją z witrynami, sponsorami lub organizacjami stron trzecich; lub jakąkolwiek niedokładnością, błędem, pominięciem, opóźnieniem lub oszustwem w jakiejkolwiek ofercie lub danych.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- SANCTIONS & RESTRICTED REGIONS -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="sanctions">
+        <h2>Sankcje &amp; regiony objęte ograniczeniami</h2>
+        <p>BountySeeker przestrzega międzynarodowych przepisów sankcyjnych, w tym administrowanych przez:</p>
+        <ul>
+            <li><strong>OFAC</strong> — U.S. Office of Foreign Assets Control (Departament Skarbu USA)</li>
+            <li><strong>EU</strong> — środki restrykcyjne Unii Europejskiej</li>
+            <li><strong>UK</strong> — sankcje finansowe His Majesty's Treasury (HMT)</li>
+            <li><strong>Australia</strong> — skonsolidowana lista sankcji Department of Foreign Affairs and Trade (DFAT), Autonomous Sanctions Act 2011</li>
+            <li><strong>UN</strong> — skonsolidowane sankcje Rady Bezpieczeństwa Organizacji Narodów Zjednoczonych</li>
+        </ul>
+
+        <h3>Regiony objęte ograniczeniami</h3>
+        <p>Aplikacja nie jest dostępna w następujących jurysdykcjach z powodu kompleksowych międzynarodowych sankcji i/lub ograniczeń regulacyjnych:</p>
+        <ul>
+            <li><strong>Objęte pełnymi sankcjami:</strong> Kuba (CU), Iran (IR), Korea Północna (KP), Syria (SY), Rosja (RU)</li>
+            <li><strong>Sankcje/ograniczenia:</strong> Afganistan (AF), Białoruś (BY), Mjanma (MM), Wenezuela (VE), Zimbabwe (ZW)</li>
+            <li><strong>Konflikt/niestabilność:</strong> Sudan (SD), Sudan Południowy (SS), Somalia (SO), Jemen (YE), Libia (LY), Demokratyczna Republika Konga (CD), Republika Środkowoafrykańska (CF), Liban (LB), Mali (ML), Haiti (HT)</li>
+        </ul>
+
+        <h3>Metody weryfikacji</h3>
+        <p>Aplikacja przeprowadza wielowarstwową weryfikację geograficzną z wykorzystaniem: kraju karty SIM, kraju sieci komórkowej, lokalizacji GPS/sieciowej urządzenia (jeśli udzielono uprawnienia), ustawień regionalnych urządzenia oraz mapowania strefy czasowej. Jeśli Aplikacja nie jest w stanie ustalić Twojego regionu, dostęp jest domyślnie dozwolony.</p>
+
+        <h3>Krym, Donieck &amp; Ługańsk</h3>
+        <p>Użytkownicy znajdujący się w okupowanych przez Rosję regionach Ukrainy (Krym, Donieck, Ługańsk) mogą zostać zablokowani na podstawie wykrycia rosyjskiej strefy czasowej. Regiony te podlegają szczególnym sankcjom OFAC i EU.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- COPYRIGHT NOTICE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="copyright">
+        <h2>Informacja o prawach autorskich</h2>
+        <p>&copy; 2025 MidMightBit Games. Wszelkie prawa zastrzeżone.</p>
+
+        <h3>Aplikacja</h3>
+        <p>Aplikacja BountySeeker, w tym jej oryginalny kod źródłowy, projekt interfejsu użytkownika, grafika oraz identyfikacja marki, stanowi własność MidMightBit Games i jest chroniona obowiązującymi przepisami prawa autorskiego i własności intelektualnej.</p>
+
+        <h3>Znaki towarowe stron trzecich</h3>
+        <ul>
+            <li><strong>Solana</strong> jest znakiem towarowym Solana Foundation.</li>
+            <li><strong>Seeker</strong> i <strong>Saga</strong> są znakami towarowymi Solana Mobile Inc.</li>
+            <li><strong>Superteam Earn</strong> jest znakiem towarowym Superteam Foundation.</li>
+            <li><strong>Gibwork</strong> jest znakiem towarowym należącym do jego właścicieli.</li>
+            <li><strong>Immunefi</strong> jest znakiem towarowym Immunefi AG.</li>
+            <li><strong>Sherlock</strong> jest znakiem towarowym należącym do jego właścicieli.</li>
+            <li><strong>Cloudflare</strong> jest znakiem towarowym Cloudflare, Inc.</li>
+            <li><strong>GitHub</strong> jest znakiem towarowym GitHub, Inc. (spółki zależnej Microsoft Corporation).</li>
+            <li><strong>Android</strong> jest znakiem towarowym Google LLC.</li>
+        </ul>
+        <p>Wszystkie znaki towarowe stron trzecich, do których odnosi się ta Aplikacja, stanowią własność ich odpowiednich właścicieli. Użycie tych znaków towarowych nie oznacza rekomendacji, powiązania ani sponsorowania.</p>
+
+        <h3>Atrybucja źródeł danych</h3>
+        <p>Dane dotyczące ofert bounty wyświetlane w Aplikacji pochodzą z publicznie dostępnych interfejsów API stron trzecich i pozostają własnością intelektualną odpowiednich platform i twórców treści. BountySeeker agreguje te dane w celach informacyjnych i rozrywkowych na zasadach fair use / fair dealing.</p>
+
+        <h3>DMCA / skargi dotyczące praw autorskich</h3>
+        <p>Jeśli uważasz, że jakakolwiek treść wyświetlana w Aplikacji narusza Twoje prawa autorskie, skontaktuj się z nami pod adresem <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a> podając: (a) identyfikację utworu chronionego prawem autorskim; (b) identyfikację materiału naruszającego prawa; (c) swoje dane kontaktowe; (d) oświadczenie o działaniu w dobrej wierze; oraz (e) oświadczenie złożone pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań, że podane informacje są dokładne.</a> with: (a) identification of the copyrighted work; (b) identification of the infringing material; (c) your contact information; (d) a statement of good faith belief; and (e) a statement under penalty of perjury that the information is accurate.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- LICENCE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="licence">
+        <h2>Licencja</h2>
+
+        <h3>Licencja na aplikację</h3>
+        <p>BountySeeker jest oprogramowaniem zastrzeżonym. Udziela się Tobie ograniczonej, niewyłącznej, niezbywalnej i odwołalnej licencji na korzystanie z Aplikacji na Twoim osobistym urządzeniu wyłącznie do celów osobistych i niekomercyjnych, z zastrzeżeniem niniejszych Warunków i obowiązującego prawa. Nie wolno Ci: rozpowszechniać, udzielać sublicencji, sprzedawać ani komercyjnie wykorzystywać Aplikacji; poddawać Aplikacji inżynierii wstecznej, dekompilacji ani deasemblacji, chyba że jest to dozwolone przez obowiązujące prawo (w tym EU Software Directive); ani usuwać lub zmieniać jakichkolwiek informacji o zastrzeżonych prawach.</p>
+
+        <h3>Atrybucje oprogramowania open source</h3>
+        <p>BountySeeker wykorzystuje następujące biblioteki i komponenty open source:</p>
+        <ul>
+            <li><strong>Biblioteki AndroidX</strong> (Core, Compose, Navigation, Lifecycle, DataStore, WorkManager, Security-Crypto) — Apache License 2.0</li>
+            <li><strong>Jetpack Compose</strong> — Apache License 2.0</li>
+            <li><strong>Kotlin &amp; Kotlin Coroutines</strong> — Apache License 2.0</li>
+            <li><strong>Mobile Wallet Adapter (MWA)</strong> firmy Solana Mobile — Apache License 2.0</li>
+            <li><strong>Seeker Verify (seeker-verify)</strong> firmy AarDappvark — Apache License 2.0</li>
+            <li><strong>Google Tink</strong> — Apache License 2.0</li>
+            <li><strong>Material Design 3</strong> — Apache License 2.0</li>
+        </ul>
+
+        <h3>Apache License 2.0 (Podsumowanie)</h3>
+        <p>Licencjonowane na warunkach Apache License, Version 2.0 ("Licencja"); nie wolno Ci korzystać z tych komponentów inaczej niż zgodnie z Licencją. Kopię Licencji można uzyskać pod adresem <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank">https://www.apache.org/licenses/LICENSE-2.0</a>.</a>.</p>
+        <p>O ile nie jest to wymagane przez obowiązujące prawo lub uzgodnione na piśmie, oprogramowanie rozpowszechniane na podstawie Licencji jest rozpowszechniane na zasadzie "W STANIE, W JAKIM SIĘ ZNAJDUJE", BEZ JAKICHKOLWIEK GWARANCJI ANI WARUNKÓW, WYRAŹNYCH LUB DOROZUMIANYCH. Szczegółowe zapisy dotyczące uprawnień i ograniczeń wynikających z Licencji zawiera treść Licencji.</p>
+    </div>
+
+    <p style="text-align:center; color: var(--dim); font-size: 0.8rem; margin-top: 40px;">BountySeeker autorstwa MidMightBit Games &bull; Melbourne, VIC, Australia &bull; <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></a>
+    </p>
+</div>
+</body>
+</html>

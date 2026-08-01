@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BountySeeker — právní informace</title>
+    <style>
+        :root { --bg: #0a0a0f; --card: #14141f; --purple: #9945FF; --green: #14F195; --text: #e0e0e0; --dim: #888; --border: #2a2a3a; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; padding: 0 16px; }
+        .container { max-width: 800px; margin: 0 auto; padding: 40px 0 80px; }
+        h1 { color: var(--purple); font-size: 2rem; margin-bottom: 8px; }
+        h2 { color: var(--green); font-size: 1.4rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+        h3 { color: var(--purple); font-size: 1.1rem; margin: 20px 0 8px; }
+        p, li { color: var(--text); margin-bottom: 12px; }
+        ul, ol { padding-left: 24px; margin-bottom: 16px; }
+        a { color: var(--purple); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .subtitle { color: var(--dim); font-size: 0.9rem; margin-bottom: 24px; }
+        .nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0; }
+        .nav a { background: var(--card); padding: 8px 16px; border-radius: 8px; border: 1px solid var(--border); font-size: 0.85rem; }
+        .nav a:hover { border-color: var(--purple); }
+        .section { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin-bottom: 24px; }
+        .effective { color: var(--dim); font-size: 0.8rem; font-style: italic; }
+        .warning { background: #2a1a1a; border: 1px solid #ff4444; border-radius: 8px; padding: 16px; margin: 16px 0; }
+        .warning p { color: #ff8888; }
+        code { background: var(--card); padding: 2px 6px; border-radius: 4px; font-size: 0.85em; }
+        .langswitch { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 8px; }
+        .langswitch a { background: var(--card); padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border); font-size: 0.78rem; color: var(--dim); }
+        .langswitch a:hover { border-color: var(--purple); color: var(--text); }
+        .langswitch a.active { border-color: var(--purple); color: var(--purple); font-weight: 600; }
+        .notice { background: #13212e; border: 1px solid #2f6f8f; border-radius: 8px; padding: 12px 16px; margin: 16px 0; font-size: 0.9rem; }
+        .notice a { color: var(--green); }
+        html[dir=rtl] body { direction: rtl; }
+        html[dir=rtl] ul, html[dir=rtl] ol { padding-left: 0; padding-right: 24px; }
+        @media (max-width: 600px) { h1 { font-size: 1.5rem; } h2 { font-size: 1.2rem; } .section { padding: 16px; } }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>BountySeeker</h1>
+    <p class="subtitle">Právní informace &amp; zásady</p>
+    <p class="effective">Datum účinnosti: February 17, 2025 | Poslední aktualizace: August 1, 2026</p>
+
+        <nav class="langswitch" aria-label="Language">
+        <a href="/bountyseeker-legal/">English</a>
+        <a href="/bountyseeker-legal/es/">Español</a>
+        <a href="/bountyseeker-legal/pt-BR/">Português</a>
+        <a href="/bountyseeker-legal/fr/">Français</a>
+        <a href="/bountyseeker-legal/it/">Italiano</a>
+        <a href="/bountyseeker-legal/ro/">Română</a>
+        <a href="/bountyseeker-legal/de/">Deutsch</a>
+        <a href="/bountyseeker-legal/nl/">Nederlands</a>
+        <a href="/bountyseeker-legal/sv/">Svenska</a>
+        <a href="/bountyseeker-legal/hu/">Magyar</a>
+        <a href="/bountyseeker-legal/fil/">Filipino</a>
+        <a href="/bountyseeker-legal/ru/">Русский</a>
+        <a href="/bountyseeker-legal/uk/">Українська</a>
+        <a href="/bountyseeker-legal/pl/">Polski</a>
+        <a href="/bountyseeker-legal/cs/" class="active">Čeština</a>
+        <a href="/bountyseeker-legal/el/">Ελληνικά</a>
+        <a href="/bountyseeker-legal/ja/">日本語</a>
+        <a href="/bountyseeker-legal/ko/">한국어</a>
+        <a href="/bountyseeker-legal/zh-CN/">简体中文</a>
+        <a href="/bountyseeker-legal/zh-TW/">繁體中文</a>
+        <a href="/bountyseeker-legal/vi/">Tiếng Việt</a>
+        <a href="/bountyseeker-legal/th/">ไทย</a>
+        <a href="/bountyseeker-legal/hi/">हिन्दी</a>
+        <a href="/bountyseeker-legal/bn/">বাংলা</a>
+        <a href="/bountyseeker-legal/ur/">اردو</a>
+        <a href="/bountyseeker-legal/ar/">العربية</a>
+        <a href="/bountyseeker-legal/id/">Bahasa Indonesia</a>
+        <a href="/bountyseeker-legal/tr/">Türkçe</a>
+    </nav>
+    <div class="notice"><p>Neoficiální překlad, pouze pro pohodlí. V případě rozporu je závazným a právně platným zněním anglická verze. <a href="/bountyseeker-legal/">English</a></p></div>
+<nav class="nav">
+        <a href="#privacy">Zásady ochrany osobních údajů</a>
+        <a href="#terms">Podmínky používání služby</a>
+        <a href="#payments">Pro &amp; platby</a>
+        <a href="#disclaimer">Vyloučení odpovědnosti &amp; rizika</a>
+        <a href="#sanctions">Sankce &amp; regiony</a>
+        <a href="#copyright">Autorská práva</a>
+        <a href="#licence">Licence</a>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- PRIVACY POLICY -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="privacy">
+        <h2>Zásady ochrany osobních údajů</h2>
+        <p>Aplikaci BountySeeker („Aplikace“, „my“, „nás“, „naše“) vyvíjí společnost MidMightBit Games, držitel ABN, se sídlem v Melbourne, VIC, Austrálie. Zavazujeme se chránit vaše soukromí v souladu s Australian Privacy Act 1988, General Data Protection Regulation (GDPR) (EU/UK), California Consumer Privacy Act (CCPA) / California Privacy Rights Act (CPRA), Act on the Protection of Personal Information (APPI) (Japonsko), Personal Information Protection Act (PIPA) (Jižní Korea) a Personal Data Protection Act (PDPA) (Singapur).</p>
+
+        <h3>1. Informace, které shromažďujeme</h3>
+        <p><strong>Informace, které poskytujete přímo:</strong></p>
+        <ul>
+            <li><strong>Veřejný klíč peněženky:</strong> Když se přihlásíte prostřednictvím Sign In With Solana (SIWS), veřejná adresa vaší peněženky Solana se ukládá lokálně ve vašem zařízení v šifrovaném úložišti (EncryptedSharedPreferences). Váš veřejný klíč slouží výhradně k ověření vlastnictví Seeker Genesis Token (SGT) prostřednictvím on-chain vyhledávání.</li>
+            <li><strong>Preference dovedností:</strong> Kategorie dovedností a vlastní štítky, které vyberete, se ukládají lokálně ve vašem zařízení pomocí Android DataStore.</li>
+            <li><strong>Předvolby oznámení:</strong> Vámi zvolená frekvence kontrol, přepínače zdrojů a adresy URL RSS kanálů se ukládají lokálně ve vašem zařízení.</li>
+        </ul>
+        <p><strong>Informace shromažďované automaticky:</strong></p>
+        <ul>
+            <li><strong>Přibližná poloha (pouze region):</strong> Pokud udělíte volitelné oprávnění ACCESS_COARSE_LOCATION, zjišťujeme kód vaší země výhradně za účelem prověření souladu se sankcemi/regulatorními požadavky. Tyto údaje nejsou ukládány, přenášeny ani zaznamenávány nad rámec jediné kontroly. Pokud oprávnění k poloze není uděleno, použijeme namísto toho zemi SIM karty, zemi sítě, jazykové nastavení zařízení nebo časové pásmo — žádný z těchto údajů se nepřenáší mimo zařízení.</li>
+            <li><strong>Anonymní analytika používání:</strong> Aplikace odesílá anonymní, agregované události o používání (například: otevření aplikace, dokončení onboardingu, připojení peněženky, aktualizace bounty nabídek, otevření bounty nabídky, zakoupení Pro) na koncový bod analytiky, který provozujeme. Každá událost je na okraji sítě zredukována na dvoumístný kód země a kalendářní den a ukládá se pouze jako agregovaný počet. K žádné události se neukládá ani nepřiřazuje adresa peněženky, IP adresa, identifikátor zařízení, jméno ani jiné osobní údaje. Analytika neobsahuje nic, co by identifikovalo vás nebo vaše zařízení, a nikdy se nepoužívá k reklamě ani neprodává třetím stranám. Vzhledem k tomu, že žádná událost není spojena s žádným identifikátorem, neexistuje o vás nic, co by bylo možné vyhledat nebo smazat; odinstalováním aplikace se veškerý přenos zastaví. Zpracovatele analytiky naleznete v oddíle 4.</li>
+        </ul>
+        <p><strong>Informace, které NESHROMAŽĎUJEME:</strong></p>
+        <ul>
+            <li>NESHROMAŽĎUJEME vaše jméno, e-mailovou adresu, telefonní číslo, IP adresu ani jiné osobně identifikovatelné údaje (PII).</li>
+            <li>NEPOUŽÍVÁME reklamní SDK, sledovací nástroje napříč aplikacemi, knihovny pro behaviorální profilování ani žádné služby zprostředkovatelů dat třetích stran. Jedinou analytikou, kterou shromažďujeme, jsou výše popsané anonymní, agregované počty událostí podle země a dne, které neobsahují žádné osobní údaje.</li>
+            <li>NESHROMAŽĎUJEME ani nepřistupujeme k vašim soukromým klíčům, seed frázím ani zůstatkům peněženky.</li>
+            <li>NEVYTVÁŘÍME uživatelské účty ani profily na žádném serveru.</li>
+            <li>NESHROMAŽĎUJEME identifikátory zařízení (IMEI, Android ID, reklamní ID).</li>
+        </ul>
+
+        <h3>2. Jak informace používáme</h3>
+        <ul>
+            <li><strong>Veřejný klíč peněženky:</strong> K ověření vlastnictví SGT prostřednictvím Solana RPC (on-chain dotaz pouze pro čtení).</li>
+            <li><strong>Preference dovedností:</strong> Ke spárování bounty nabídek s vašimi dovednostmi, výhradně na zařízení.</li>
+            <li><strong>Údaje o regionu:</strong> K zajištění souladu s mezinárodními sankčními předpisy blokováním přístupu ze sankcionovaných regionů.</li>
+        </ul>
+
+        <h3>3. Ukládání &amp; zabezpečení údajů</h3>
+        <p>Veškeré osobní a uživatele identifikující údaje se ukládají výhradně ve vašem zařízení. Jedinými informacemi, které opouštějí vaše zařízení směrem ke službě, kterou provozujeme, je anonymní agregovaná analytika popsaná v oddíle 1 (počty událostí podle země a dne, které neobsahují žádné osobní údaje). Údaje o peněžence jsou šifrovány pomocí Android EncryptedSharedPreferences podporovaného Android Keystore a Google Tink. Předvolby se ukládají v Android DataStore (nešifrované, pouze na zařízení). Kromě koncového bodu anonymní analytiky neprovozujeme žádnou uživatelskou databázi ani cloudové úložiště, nevedeme žádné uživatelské účty a neuchováváme o vás žádné osobní údaje.</p>
+
+        <h3>4. Služby třetích stran &amp; sdílení údajů</h3>
+        <p>NEPRODÁVÁME, nepronajímáme, neobchodujeme s vašimi osobními údaji ani je nesdílíme s žádnou třetí stranou pro její vlastní účely. Aplikace odesílá HTTP požadavky pouze pro čtení na následující rozhraní API třetích stran za účelem získání veřejně dostupných bounty nabídek:</p>
+        <ul>
+            <li>Superteam Earn (superteam.fun) — bounty nabídky ekosystému Solana</li>
+            <li>Gibwork (api.gib.work) — nativní úkoly Solana</li>
+            <li>GitHub API (api.github.com) — bounty úkoly (issues) v projektech s otevřeným zdrojovým kódem</li>
+            <li>Neoficiální zrcadlo Immunefi (raw.githubusercontent.com) — programy bug bounty</li>
+            <li>Sherlock (audits.sherlock.xyz) — soutěže v auditu smart kontraktů</li>
+            <li>Solana RPC (api.mainnet-beta.solana.com) — on-chain ověření SGT, zjišťování nároku na Pro a odeslání platby</li>
+        </ul>
+        <p>Tyto požadavky na bounty nabídky jsou neautentizované, pouze pro čtení a nepřenášejí žádné uživatelské údaje. Vyžadovány jsou pouze veřejně dostupné adresy URL. Každá služba třetí strany má vlastní zásady ochrany osobních údajů, které doporučujeme prostudovat.</p>
+        <p><strong>Zpracovatel analytiky:</strong> Anonymní, agregovaná analytika používání popsaná v oddíle 1 je přenášena na koncový bod, který provozujeme na Cloudflare Workers (<code>bountyseeker-analytics.aardappvark.workers.dev</code>). Cloudflare působí jako náš poskytovatel infrastruktury a zpracovává každý požadavek na okraji sítě za účelem odvození kódu země; žádné osobní údaje, adresa peněženky ani IP adresa nejsou uchovávány. Zpracování provozu na okraji sítě společností Cloudflare se řídí jejími vlastními zásadami ochrany osobních údajů.</p>
+        <p><strong>On-chain platby:</strong> Pokud zakoupíte Pro, jedná se o standardní transakci na blockchainu Solana odeslanou přímo z vaší vlastní peněženky na veřejnou adresu vývojáře. Transakce je trvale a veřejně zaznamenána v evidenci Solana, která je decentralizovaná a mimo naši kontrolu. Transakce je nekustodiální — nikdy nepřijímáme, nedržíme ani nemáme přístup k vašim prostředkům — a neobsahuje žádné další osobní údaje. Úplné podmínky naleznete v oddílu <a href="#payments">Nákupy Pro &amp; platby</a>.</a> section for full terms.</p>
+
+        <h3>5. Ochrana soukromí dětí (COPPA / věkové omezení)</h3>
+        <p>BountySeeker není určen k použití osobami mladšími 18 let. Vědomě neshromažďujeme osobní údaje od dětí mladších 18 let. Aplikace zahrnuje interakci s kryptoměnovými bounty nabídkami a technologií peněženek, což není vhodné pro nezletilé. Pokud je vám méně než 18 let, tuto aplikaci nesmíte používat. Pokud zjistíme, že je uživatel mladší 18 let, podnikneme kroky k odstranění veškerých údajů souvisejících s tímto uživatelem.</p>
+
+        <h3>6. Vaše práva</h3>
+        <p>Vzhledem k tomu, že veškeré údaje jsou uloženy lokálně ve vašem zařízení a nemáme k nim přístup:</p>
+        <ul>
+            <li><strong>Přístup &amp; přenositelnost:</strong> Vaše údaje již máte ve svém držení ve vašem zařízení.</li>
+            <li><strong>Smazání:</strong> Odinstalováním aplikace nebo vymazáním dat aplikace trvale smažete všechny uložené informace. Údaje o peněžence můžete odstranit také odpojením peněženky v Nastavení.</li>
+            <li><strong>Oprava:</strong> Svůj profil dovedností a předvolby můžete kdykoli upravit přímo v aplikaci.</li>
+            <li><strong>Námitka / omezení:</strong> Kdykoli můžete deaktivovat libovolný zdroj bounty nabídek nebo oznámení.</li>
+            <li><strong>Žádosti subjektů údajů podle GDPR:</strong> Obyvatelé EU/UK nás mohou kontaktovat na adrese <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a>. Vzhledem k tomu, že na naší straně neuchováváme žádné údaje, smazání dosáhnete odinstalováním aplikace.</a>. However, as we hold no data on our side, deletion is achieved by uninstalling the App.</li>
+            <li><strong>Žádosti podle CCPA/CPRA:</strong> Obyvatelé Kalifornie: neprodáváme ani nesdílíme osobní údaje. Za účelem ověření nás můžete kontaktovat na adrese <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a>.</a>.</li>
+            <li><strong>Do Not Track:</strong> Aplikace nesleduje uživatele napříč webovými stránkami ani aplikacemi. Signály Do Not Track ve výchozím nastavení respektujeme, jelikož neprovádíme žádné sledování.</li>
+        </ul>
+
+        <h3>7. Uchovávání údajů</h3>
+        <p>Údaje jsou ve vašem zařízení uchovávány pouze po dobu, po kterou je aplikace nainstalována. Odinstalováním aplikace se trvale smažou všechna lokální data a zastaví se veškerý přenos analytiky. Anonymní, agregované počty analytiky popsané v oddíle 1 uchováváme pouze v agregované podobě; jelikož neobsahují žádný identifikátor, nelze je přiřadit žádnému konkrétnímu uživateli ani je pro něj smazat. Na žádném serveru neuchováváme žádné osobní údaje.</p>
+
+        <h3>8. Mezinárodní přenosy údajů</h3>
+        <p>Vaše osobní údaje zůstávají ve vašem lokálním zařízení a nejsou mezinárodně přenášeny. Anonymní analytika popsaná v oddíle 1 je zpracovávána na okraji globální sítě Cloudflare a může být zpracována v jiné zemi, než je vaše vlastní; neobsahuje žádné osobní údaje. Aplikace rovněž odesílá požadavky API pouze pro čtení na servery provozované třetími stranami (GitHub, Superteam atd.), avšak tyto požadavky nepřenášejí žádné uživatelské údaje.</p>
+
+        <h3>9. Změny těchto zásad</h3>
+        <p>Tyto zásady ochrany osobních údajů můžeme čas od času aktualizovat. Změny se projeví v datu „Poslední aktualizace“ uvedeném výše. Další používání aplikace po provedení změn představuje souhlas s aktualizovanými zásadami.</p>
+
+        <h3>10. Kontakt</h3>
+        <p>V případě dotazů týkajících se ochrany soukromí nebo žádostí subjektů údajů:<br>
+        E-mail: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a><br>
+        Vývojář: MidMightBit Games, Melbourne, VIC, Austrálie</a><br>
+        Developer: MidMightBit Games, Melbourne, VIC, Australia</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- TERMS OF SERVICE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="terms">
+        <h2>Podmínky používání služby</h2>
+        <p>Stažením, instalací nebo používáním aplikace BountySeeker („Aplikace“) souhlasíte s tím, že se budete řídit těmito Podmínkami používání služby („Podmínky“). Pokud s těmito Podmínkami nesouhlasíte, nesmíte Aplikaci používat.</p>
+
+        <h3>1. Způsobilost</h3>
+        <p>Abyste mohli tuto aplikaci používat, musí vám být alespoň 18 let. Používáním aplikace prohlašujete a zaručujete, že je vám alespoň 18 let a že máte právní způsobilost uzavřít tyto Podmínky. Aplikace není dostupná osobám nacházejícím se v sankcionovaných nebo omezených regionech (viz oddíl Sankce &amp; omezené regiony).</p>
+
+        <h3>2. Povaha služby</h3>
+        <p>BountySeeker je novinkový a informační nástroj, který automaticky agreguje veřejně dostupné bounty nabídky a nabídky úkolů z nezávislých zdrojů třetích stran. Aplikace je poskytována výhradně pro informační a zábavní účely. Aplikace NENÍ pracovní portál, personální agentura, agentura zprostředkování zaměstnání, náborová platforma, finančně poradenská služba, investiční platforma ani zprostředkovatel jakéhokoli druhu. Neusnadňujeme, nezprostředkováváme ani se nepodílíme na žádné transakci, smlouvě ani dohodě mezi vámi a jakýmkoli sponzorem bounty, platformou nebo třetí stranou.</p>
+        <p>Aplikace nabízí volitelný jednorázový nákup v aplikaci („Pro“), který odemyká další pokročilé funkce <em>v rámci Aplikace</em>. Tento nákup se týká pouze funkcí Aplikace; nemění informační, nezprostředkovatelskou povahu výše popsaných bounty nabídek a nezakládá žádný pracovněprávní, zastupitelský ani zprostředkovatelský vztah. Úplné podmínky naleznete v oddílu <a href="#payments">Nákupy Pro &amp; platby</a>.</a> section for full terms.</p>
+
+        <h3>3. Vyloučení záruky</h3>
+        <p>APLIKACE JE POSKYTOVÁNA „TAK, JAK JE“ A „TAK, JAK JE DOSTUPNÁ“, BEZ JAKÝCHKOLI ZÁRUK, AŤ JIŽ VÝSLOVNÝCH, PŘEDPOKLÁDANÝCH, ZÁKONNÝCH NEBO JINÝCH. V MAXIMÁLNÍM ROZSAHU POVOLENÉM PLATNÝMI PRÁVNÍMI PŘEDPISY (VČETNĚ, NIKOLI VŠAK VÝHRADNĚ, AUSTRALIAN CONSUMER LAW, PŘÍLOHA 2 COMPETITION AND CONSUMER ACT 2010 (CTH)) SE ZŘÍKÁME VŠECH ZÁRUK, VČETNĚ, NIKOLI VŠAK VÝHRADNĚ, ZÁRUK PRODEJNOSTI, VHODNOSTI PRO KONKRÉTNÍ ÚČEL, PŘESNOSTI, ÚPLNOSTI, SPOLEHLIVOSTI, DOSTUPNOSTI, VČASNOSTI, NEPORUŠOVÁNÍ PRÁV A VLASTNICKÉHO TITULU.</p>
+        <p>Žádné ustanovení těchto Podmínek nevylučuje, neomezuje ani neupravuje žádnou spotřebitelskou záruku, právo nebo prostředek nápravy přiznaný Australian Consumer Law nebo jiným platným kogentním zákonem na ochranu spotřebitele, který nelze dohodou vyloučit, omezit ani upravit.</p>
+
+        <h3>4. Omezení odpovědnosti</h3>
+        <p>V MAXIMÁLNÍM ROZSAHU POVOLENÉM PLATNÝMI PRÁVNÍMI PŘEDPISY V ŽÁDNÉM PŘÍPADĚ NENESEME ODPOVĚDNOST ZA JAKÉKOLI PŘÍMÉ, NEPŘÍMÉ, NÁHODNÉ, ZVLÁŠTNÍ, NÁSLEDNÉ, TRESTNÍ NEBO EXEMPLÁRNÍ ŠKODY, VČETNĚ, NIKOLI VŠAK VÝHRADNĚ, ŠKOD ZA ZTRÁTU ZISKU, DOBRÉHO JMÉNA, ÚDAJŮ, OBCHODNÍ PŘÍLEŽITOSTI NEBO JINÝCH NEHMOTNÝCH ZTRÁT, VZNIKLÝCH Z NEBO V SOUVISLOSTI S VAŠÍM POUŽÍVÁNÍM APLIKACE NEBO NEMOŽNOSTÍ JI POUŽÍVAT, A TO I V PŘÍPADĚ, ŽE JSME BYLI NA MOŽNOST VZNIKU TAKOVÝCH ŠKOD UPOZORNĚNI.</p>
+        <p>Tam, kde odpovědnost nelze podle platných právních předpisů vyloučit (například podle Australian Consumer Law), je naše celková odpovědnost vůči vám za všechny nároky omezena na vyšší z těchto částek: (a) celková částka, kterou jste nám zaplatili za Aplikaci a jakýkoli nákup v aplikaci za twelve (12) měsíců předcházejících nároku, nebo (b) AUD $50. Základní Aplikace je ke stažení a používání zdarma; volitelné odemčení Pro je jednorázový nákup placený v kryptoměně (viz <a href="#payments">Nákupy Pro &amp; platby</a>). Vzhledem k tomu, že platby za Pro jsou prováděny on-chain přímo do peněženky vývojáře a jsou nevratné, vrácení peněz není možné, s výjimkou případů, kdy to vyžaduje kogentní spotřebitelská záruka.</a>). Because Pro payments are made on-chain directly to the developer's wallet and are irreversible, no refund is available except where a mandatory consumer guarantee requires one.</p>
+
+        <h3>5. Obsah &amp; odkazy třetích stran</h3>
+        <p>Aplikace zobrazuje obsah a odkazy na webové stránky a služby třetích stran, které nevlastníme ani nekontrolujeme. Nemáme žádnou kontrolu nad obsahem, přesností, zásadami ochrany osobních údajů, postupy ani dostupností jakékoli webové stránky nebo služby třetí strany a nepřebíráme za ně žádnou odpovědnost. Berete na vědomí a souhlasíte s tím, že neneseme odpovědnost za žádnou škodu nebo ztrátu způsobenou vaším používáním nebo spoléháním se na jakýkoli obsah, webovou stránku nebo službu třetí strany, ke kterým jste přistoupili prostřednictvím Aplikace.</p>
+
+        <h3>6. Duševní vlastnictví</h3>
+        <p>Aplikace BountySeeker, její původní zdrojový kód, design a branding jsou vlastnictvím společnosti MidMightBit Games. Údaje o bounty nabídkách pocházejí z příslušných platforem třetích stran a zůstávají jejich vlastnictvím. Solana, Seeker a související ochranné známky jsou vlastnictvím společností Solana Foundation, respektive Solana Mobile Inc.</p>
+
+        <h3>7. Přípustné použití</h3>
+        <p>Souhlasíte s tím, že nebudete: (a) používat Aplikaci k žádnému nezákonnému účelu; (b) se pokoušet o zpětnou analýzu, dekompilaci nebo úpravu Aplikace, s výjimkou případů povolených platnými právními předpisy; (c) používat Aplikaci k přenosu škodlivého obsahu; (d) používat Aplikaci jakýmkoli způsobem, který by mohl poškodit, deaktivovat nebo narušit Aplikaci nebo bránit jejímu používání jinou stranou; (e) používat automatizované systémy ke stahování nebo extrakci dat z Aplikace nad rámec běžného používání.</p>
+
+        <h3>8. Odškodnění</h3>
+        <p>Souhlasíte s tím, že odškodníte, budete hájit a ochráníte společnost MidMightBit Games, její vedoucí pracovníky, ředitele, zaměstnance, zástupce a přidružené společnosti před veškerými nároky, škodami, závazky, ztrátami, odpovědností, náklady a výdaji vyplývajícími z: (a) vašeho používání Aplikace; (b) vašeho porušení těchto Podmínek; (c) vaší interakce s jakoukoli webovou stránkou, sponzorem bounty nebo platformou třetí strany; nebo (d) jakéhokoli podání, žádosti nebo jednání, které jste učinili na základě informací zobrazených v Aplikaci.</p>
+
+        <h3>9. Ukončení</h3>
+        <p>Vyhrazujeme si právo kdykoli bez upozornění ukončit provoz Aplikace nebo ji upravit. Používání Aplikace můžete kdykoli ukončit jejím odinstalováním. Tyto Podmínky zůstávají v platnosti po ukončení v nezbytném rozsahu.</p>
+
+        <h3>10. Rozhodné právo &amp; soudní příslušnost</h3>
+        <p>Tyto Podmínky se řídí a vykládají v souladu s právními předpisy státu Victoria, Austrálie. Veškeré spory vzniklé na základě těchto Podmínek podléhají výlučné soudní příslušnosti soudů státu Victoria, Austrálie, s výjimkou případů, kdy kogentní právní předpisy na ochranu spotřebitele stanoví jinak.</p>
+
+        <h3>11. Oddělitelnost</h3>
+        <p>Pokud bude některé ustanovení těchto Podmínek shledáno neplatným nebo nevymahatelným, zbývající ustanovení zůstanou v plné platnosti a účinnosti.</p>
+
+        <h3>12. Úplná dohoda</h3>
+        <p>Tyto Podmínky společně se Zásadami ochrany osobních údajů, Podmínkami nákupů Pro &amp; plateb, Vyloučením odpovědnosti, Sankční politikou, Oznámením o autorských právech a Licencí představují úplnou dohodu mezi vámi a společností MidMightBit Games ohledně Aplikace.</p>
+
+        <h3>13. Kontakt</h3>
+        <p>V případě dotazů týkajících se těchto Podmínek:<br>
+        E-mail: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></a></p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- PRO PURCHASES & PAYMENTS -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="payments">
+        <h2>Nákupy Pro &amp; platby</h2>
+        <p>Základní bounty radar je navždy zdarma. „Pro“ je volitelné, jednorázové odemčení dalších pokročilých funkcí v rámci Aplikace — další zdroje bounty nabídek (například Gibwork, Immunefi a Sherlock), neomezené vlastní RSS kanály, častější kontroly na pozadí a pokročilé řazení a filtrování. Zakoupení Pro je zcela volitelné a nikdy není nutné k používání bezplatných funkcí.</p>
+
+        <h3>1. Cena &amp; způsob platby</h3>
+        <p>Pro se zakoupí zaplacením pevně stanovené částky SOL nebo SKR přímo z vaší vlastní peněženky Solana na veřejnou adresu peněženky vývojáře. Platba se provádí na blockchainu Solana a je <strong>nekustodiální</strong> — Aplikace a společnost MidMightBit Games nikdy nepřijímají, nedrží ani nemají přístup k vašim prostředkům nebo soukromým klíčům. Cena je pevně stanovené množství tokenů; <strong>není vázána</strong> na žádnou fiat měnu a fiat ekvivalent hodnoty se bude měnit v závislosti na tržní ceně tokenu.</p>
+
+        <h3>2. Síťové poplatky</h3>
+        <p>Veškeré poplatky za síť blockchainu (gas) stanovuje síť Solana, jsou nezávislé na ceně Pro a jsou vaší odpovědností.</p>
+
+        <h3>3. Konečnost — bez vrácení peněz</h3>
+        <div class="warning">
+            <p><strong>Transakce na blockchainu jsou KONEČNÉ a NEVRATNÉ.</strong> Jakmile je platba odeslána do sítě Solana, nemůže být námi ani nikým jiným zrušena, stornována, vrácena ani zpětně zaúčtována. Před podepsáním transakce se prosím ujistěte, že skutečně chcete nákup provést.</p>
+        </div>
+        <p>V maximálním rozsahu povoleném zákonem jsou všechny nákupy Pro nevratné. Žádné ustanovení tohoto oddílu nevylučuje, neomezuje ani neupravuje žádnou spotřebitelskou záruku nebo prostředek nápravy, který nelze vyloučit podle Australian Consumer Law nebo jiného platného kogentního zákona na ochranu spotřebitele; pokud takový zákon vyžaduje prostředek nápravy, poskytneme jej.</p>
+
+        <h3>4. Obnovení &amp; přenos mezi zařízeními</h3>
+        <p>Vaše odemčení Pro je vázáno na peněženku, ze které byla platba provedena, a je zaznamenáno on-chain. Znovu připojte stejnou peněženku na jakémkoli zařízení a klepnutím na <strong>Obnovit</strong> v Nastavení jej znovu odemkněte bez dalšího poplatku — Aplikace ověří váš nárok přečtením veřejné evidence Solana. Odemčení je rovněž uloženo lokálně a prostřednictvím zálohování Android může přetrvat i po přeinstalování; rozhodujícím zdrojem však zůstává záznam na blockchainu. Držitelé Seeker Genesis Token (SGT) obdrží Pro zdarma.</p>
+
+        <h3>5. Způsobilost &amp; dostupnost</h3>
+        <p>Nákupy Pro nejsou dostupné v sankcionovaných nebo omezených regionech uvedených v oddílu <a href="#sanctions">Sankce &amp; omezené regiony</a>. Je vaší odpovědností zajistit, aby nákup a držení příslušných tokenů bylo ve vaší jurisdikci zákonné.</a> section. You are responsible for ensuring that purchasing and holding the relevant tokens is lawful in your jurisdiction.</p>
+
+        <h3>6. Nejedná se o finanční poradenství</h3>
+        <p>Nic v Aplikaci ani v těchto Podmínkách nepředstavuje finanční, investiční ani daňové poradenství. Hodnota tokenů je volatilní a může jak klesat, tak stoupat. Jste výhradně odpovědní za veškeré daně vyplývající z nabytí, držení nebo použití tokenů k nákupu.</p>
+
+        <h3>7. Změny funkcí</h3>
+        <p>Můžeme postupem času přidávat, měnit nebo odebírat konkrétní funkce zahrnuté v Pro. Nezrušíme odemčení Pro, za které jste již zaplatili, a základní bounty radar zůstane zdarma.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- DISCLAIMER & RISK DISCLOSURE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="disclaimer">
+        <h2>Vyloučení odpovědnosti &amp; zveřejnění rizik</h2>
+
+        <div class="warning">
+            <p><strong>DŮLEŽITÉ:</strong> BountySeeker je poskytován výhradně pro novinkové, informační a zábavní účely. Na tuto Aplikaci se NESMÍTE spoléhat k žádnému účelu. Veškeré zobrazené informace mohou být nepřesné, neúplné, zastaralé, zavádějící nebo podvodné.</p>
+        </div>
+
+        <h3>1. Žádné záruky ani garance</h3>
+        <p>Neposkytujeme žádná prohlášení ani záruky jakéhokoli druhu ohledně přesnosti, úplnosti, spolehlivosti, legitimity, včasnosti, vhodnosti, bezpečnosti nebo dostupnosti jakýchkoli informací zobrazených v této Aplikaci, včetně, nikoli však výhradně: bounty nabídek, výše odměn, termínů, požadavků na dovednosti, údajů o sponzorech, procesů podávání přihlášek, popisů projektů, rozsahu bug bounty programů, podmínek výplat nebo jiných údajů.</p>
+
+        <h3>2. Žádné schválení</h3>
+        <p>Zobrazení jakékoli nabídky, sponzora, organizace, projektu nebo odkazu v Aplikaci nepředstavuje schválení, doporučení, ověření, validaci ani jakoukoli formu spojitosti. Nemáme žádný vztah k žádnému zdroji, webové stránce, platformě, sponzorovi ani organizaci třetí strany uvedeným v Aplikaci a nemáme nad nimi žádnou kontrolu. Neověřujeme totožnost, legitimitu ani důvěryhodnost žádného sponzora bounty ani platformy.</p>
+
+        <h3>3. Obsah třetích stran &amp; externí odkazy</h3>
+        <p>Veškerá data o bounty nabídkách jsou automaticky získávána z nezávislých rozhraní API a webových stránek třetích stran. Nemáme nad tímto obsahem žádnou redakční kontrolu. Externí odkazy vedou na webové stránky provozované třetími stranami s vlastními podmínkami, zásadami ochrany osobních údajů a riziky. Přístup k externím odkazům je zcela na vaše vlastní riziko. Neneseme odpovědnost za obsah, přesnost, bezpečnost, postupy ochrany osobních údajů, dostupnost ani chování jakékoli externí webové stránky.</p>
+
+        <h3>4. Rizika kryptoměn &amp; digitálních aktiv</h3>
+        <p>Některé bounty nabídky mohou zahrnovat odměny v kryptoměně nebo vyžadovat interakci s blockchainovými protokoly. Kryptoměny a digitální aktiva jsou vysoce volatilní, spekulativní a rizikové. Transakce na blockchainových sítích jsou nevratné. Smart kontrakty mohou obsahovat chyby nebo zranitelnosti. Můžete přijít o část nebo o veškeré své prostředky. Tato Aplikace NEPOSKYTUJE žádné finanční, investiční, daňové ani právní poradenství. Před zapojením do jakékoli příležitosti související s kryptoměnami byste se měli poradit s kvalifikovanými odborníky.</p>
+
+        <h3>5. Rizika bug bounty programů &amp; bezpečnostního výzkumu</h3>
+        <p>Některé nabídky (zejména z Immunefi a GitHub) se týkají bezpečnostního výzkumu a programů bug bounty. Bezpečnostní výzkum s sebou nese právní riziko. Neoprávněný přístup k počítačovým systémům je ve většině jurisdikcí nezákonný bez ohledu na úmysl. Před testováním jakéhokoli systému si vždy zajistěte výslovné písemné oprávnění. Prostudujte si a dodržujte pravidla, rozsah a zásady zodpovědného zveřejňování každého programu. Nepřebíráme žádnou odpovědnost za jakékoli právní důsledky vyplývající z činností bezpečnostního výzkumu.</p>
+
+        <h3>6. Rizika zaměstnání &amp; smluvních vztahů</h3>
+        <p>Bounty nabídky mohou představovat freelance práci, angažmá nezávislého dodavatele nebo jiné pracovní uspořádání. Nejsme zaměstnavatelem, agenturou zprostředkování zaměstnání ani zprostředkovatelem. Neověřujeme, zda sponzoři bounty nabídek odměny skutečně vyplatí, dodrží závazky nebo budou dodržovat platné pracovněprávní či smluvní právo. Jste výhradně odpovědní za pochopení a dodržování platných daňových, pracovněprávních a smluvních předpisů ve vaší jurisdikci.</p>
+
+        <h3>7. Riziko podvodu &amp; podvodných praktik</h3>
+        <p>Některé nabídky mohou být podvodné, zavádějící nebo podvodem. Nemůžeme a neověřujeme legitimitu žádné nabídky. Postupujte s maximální opatrností. Nikdy nezasílejte kryptoměnu, neposkytujte soukromé klíče, nesdílejte osobní finanční údaje ani neprovádějte platby předem v reakci na žádnou nabídku. Pokud se něco zdá příliš dobré na to, aby to byla pravda, pravděpodobně tomu tak je.</p>
+
+        <h3>8. Žádné finanční ani právní poradenství</h3>
+        <p>Nic v této Aplikaci nepředstavuje finanční, právní, daňové, investiční, pracovněprávní ani jiné odborné poradenství jakéhokoli druhu. Veškeré informace jsou poskytovány pouze pro novinkové a informační účely. Před učiněním jakéhokoli rozhodnutí na základě informací v této Aplikaci se poraďte s kvalifikovanými odborníky.</p>
+
+        <h3>9. Převzetí rizika</h3>
+        <p>Používáním aplikace BountySeeker berete na vědomí a přijímáte, že: (a) veškeré informace jsou poskytovány tak, jak jsou, výhradně pro novinkové a zábavní účely; (b) na tyto informace se nelze spoléhat k žádnému účelu; (c) přebíráte plnou a výhradní odpovědnost za svá vlastní rozhodnutí, jednání a jakékoli jejich důsledky; (d) veškeré informace si před učiněním jakéhokoli kroku nezávisle ověříte přímo u původního zdroje; (e) zprošťujete nás veškeré odpovědnosti vyplývající z vašeho používání Aplikace.</p>
+
+        <h3>10. Omezení odpovědnosti</h3>
+        <p>V maximálním rozsahu povoleném platnými právními předpisy výslovně vylučujeme veškerou odpovědnost za jakoukoli přímou, nepřímou, náhodnou, následnou, zvláštní, trestní nebo exemplární ztrátu, škodu, újmu, poškození, náklady nebo výdaje jakéhokoli druhu vzniklé z nebo v souvislosti s: vaším používáním Aplikace nebo nemožností ji používat; spoléháním se na jakékoli zobrazené informace; jakýmkoli podáním, žádostí, transakcí nebo jednáním učiněným na základě informací v Aplikaci; jakoukoli interakcí s webovými stránkami, sponzory nebo organizacemi třetích stran; nebo jakoukoli nepřesností, chybou, opomenutím, zpožděním či podvodem v jakékoli nabídce nebo údajích.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- SANCTIONS & RESTRICTED REGIONS -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="sanctions">
+        <h2>Sankce &amp; omezené regiony</h2>
+        <p>BountySeeker dodržuje mezinárodní sankční předpisy, včetně těch spravovaných:</p>
+        <ul>
+            <li><strong>OFAC</strong> — U.S. Office of Foreign Assets Control (Ministerstvo financí USA)</li>
+            <li><strong>EU</strong> — omezující opatření Evropské unie</li>
+            <li><strong>UK</strong> — finanční sankce His Majesty's Treasury (HMT)</li>
+            <li><strong>Austrálie</strong> — konsolidovaný sankční seznam Department of Foreign Affairs and Trade (DFAT), Autonomous Sanctions Act 2011</li>
+            <li><strong>UN</strong> — konsolidované sankce Rady bezpečnosti OSN</li>
+        </ul>
+
+        <h3>Omezené regiony</h3>
+        <p>Aplikace není dostupná v následujících jurisdikcích z důvodu komplexních mezinárodních sankcí a/nebo regulatorních omezení:</p>
+        <ul>
+            <li><strong>Komplexně sankcionované:</strong> Kuba (CU), Írán (IR), Severní Korea (KP), Sýrie (SY), Rusko (RU)</li>
+            <li><strong>Sankce/omezení:</strong> Afghánistán (AF), Bělorusko (BY), Myanmar (MM), Venezuela (VE), Zimbabwe (ZW)</li>
+            <li><strong>Konflikt/nestabilita:</strong> Súdán (SD), Jižní Súdán (SS), Somálsko (SO), Jemen (YE), Libye (LY), Konžská demokratická republika (CD), Středoafrická republika (CF), Libanon (LB), Mali (ML), Haiti (HT)</li>
+        </ul>
+
+        <h3>Metody prověřování</h3>
+        <p>Aplikace provádí vícevrstvé geografické prověřování pomocí: země SIM karty, země mobilní sítě, GPS/síťové polohy zařízení (je-li uděleno oprávnění), jazykového nastavení zařízení a mapování časového pásma. Pokud Aplikace nedokáže určit váš region, je přístup ve výchozím nastavení povolen.</p>
+
+        <h3>Krym, Doněck &amp; Luhansk</h3>
+        <p>Uživatelé v Rusko okupovaných regionech Ukrajiny (Krym, Doněck, Luhansk) mohou být blokováni na základě detekce ruského časového pásma. Na tyto regiony se vztahují specifické sankce OFAC a EU.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- COPYRIGHT NOTICE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="copyright">
+        <h2>Oznámení o autorských právech</h2>
+        <p>&copy; 2025 MidMightBit Games. Všechna práva vyhrazena.</p>
+
+        <h3>Aplikace</h3>
+        <p>Aplikace BountySeeker, včetně jejího původního zdrojového kódu, designu uživatelského rozhraní, grafiky a brandingu, je vlastnictvím společnosti MidMightBit Games a je chráněna platnými právními předpisy o autorských právech a duševním vlastnictví.</p>
+
+        <h3>Ochranné známky třetích stran</h3>
+        <ul>
+            <li><strong>Solana</strong> je ochranná známka společnosti Solana Foundation.</li>
+            <li><strong>Seeker</strong> a <strong>Saga</strong> jsou ochranné známky společnosti Solana Mobile Inc.</li>
+            <li><strong>Superteam Earn</strong> je ochranná známka společnosti Superteam Foundation.</li>
+            <li><strong>Gibwork</strong> je ochranná známka příslušných vlastníků.</li>
+            <li><strong>Immunefi</strong> je ochranná známka společnosti Immunefi AG.</li>
+            <li><strong>Sherlock</strong> je ochranná známka příslušných vlastníků.</li>
+            <li><strong>Cloudflare</strong> je ochranná známka společnosti Cloudflare, Inc.</li>
+            <li><strong>GitHub</strong> je ochranná známka společnosti GitHub, Inc. (dceřiná společnost Microsoft Corporation).</li>
+            <li><strong>Android</strong> je ochranná známka společnosti Google LLC.</li>
+        </ul>
+        <p>Všechny ochranné známky třetích stran uvedené v této Aplikaci jsou vlastnictvím příslušných vlastníků. Použití těchto ochranných známek neznamená schválení, spojitost ani sponzorství.</p>
+
+        <h3>Uvedení zdroje dat</h3>
+        <p>Data o bounty nabídkách zobrazená v Aplikaci pocházejí z veřejně dostupných rozhraní API třetích stran a zůstávají duševním vlastnictvím příslušných platforem a tvůrců obsahu. BountySeeker tato data agreguje pro informační a novinkové účely v souladu se zásadami fair use / fair dealing.</p>
+
+        <h3>Stížnosti DMCA / porušení autorských práv</h3>
+        <p>Pokud se domníváte, že jakýkoli obsah zobrazený v Aplikaci porušuje vaše autorská práva, kontaktujte nás prosím na adrese <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a> a uveďte: (a) identifikaci díla chráněného autorským právem; (b) identifikaci materiálu porušujícího práva; (c) vaše kontaktní údaje; (d) prohlášení o dobré víře; a (e) prohlášení pod hrozbou trestní odpovědnosti za křivé prohlášení, že uvedené informace jsou přesné.</a> with: (a) identification of the copyrighted work; (b) identification of the infringing material; (c) your contact information; (d) a statement of good faith belief; and (e) a statement under penalty of perjury that the information is accurate.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- LICENCE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="licence">
+        <h2>Licence</h2>
+
+        <h3>Licence k aplikaci</h3>
+        <p>BountySeeker je proprietární software. Je vám udělena omezená, nevýhradní, nepřevoditelná, odvolatelná licence k používání Aplikace na vašem osobním zařízení pro osobní, nekomerční účely, a to za podmínek stanovených těmito Podmínkami a platnými právními předpisy. Nesmíte: dále šířit, poskytovat podlicenci, prodávat ani komerčně využívat Aplikaci; provádět zpětnou analýzu, dekompilaci ani disassemblaci Aplikace, s výjimkou případů povolených platnými právními předpisy (včetně směrnice EU o softwaru); ani odstraňovat či měnit jakákoli oznámení o vlastnických právech.</p>
+
+        <h3>Uvedení open source komponent</h3>
+        <p>BountySeeker používá následující open source knihovny a komponenty:</p>
+        <ul>
+            <li><strong>Knihovny AndroidX</strong> (Core, Compose, Navigation, Lifecycle, DataStore, WorkManager, Security-Crypto) — Apache License 2.0</li>
+            <li><strong>Jetpack Compose</strong> — Apache License 2.0</li>
+            <li><strong>Kotlin &amp; Kotlin Coroutines</strong> — Apache License 2.0</li>
+            <li><strong>Mobile Wallet Adapter (MWA)</strong> od Solana Mobile — Apache License 2.0</li>
+            <li><strong>Seeker Verify (seeker-verify)</strong> od AarDappvark — Apache License 2.0</li>
+            <li><strong>Google Tink</strong> — Apache License 2.0</li>
+            <li><strong>Material Design 3</strong> — Apache License 2.0</li>
+        </ul>
+
+        <h3>Apache License 2.0 (Shrnutí)</h3>
+        <p>Licencováno pod Apache License, Version 2.0 („Licence“); tyto komponenty smíte používat pouze v souladu s Licencí. Kopii Licence můžete získat na adrese <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank">https://www.apache.org/licenses/LICENSE-2.0</a>.</a>.</p>
+        <p>Pokud to nevyžadují platné právní předpisy nebo pokud to není písemně dohodnuto, je software distribuovaný pod touto Licencí distribuován na základě „TAK, JAK JE“, BEZ ZÁRUK NEBO PODMÍNEK JAKÉHOKOLI DRUHU, ať už výslovných nebo předpokládaných. Konkrétní znění upravující oprávnění a omezení podle Licence naleznete v textu Licence.</p>
+    </div>
+
+    <p style="text-align:center; color: var(--dim); font-size: 0.8rem; margin-top: 40px;">BountySeeker od MidMightBit Games &bull; Melbourne, VIC, Austrálie &bull; <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></a>
+    </p>
+</div>
+</body>
+</html>

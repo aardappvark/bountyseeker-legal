@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BountySeeker — Hukum</title>
+    <style>
+        :root { --bg: #0a0a0f; --card: #14141f; --purple: #9945FF; --green: #14F195; --text: #e0e0e0; --dim: #888; --border: #2a2a3a; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; padding: 0 16px; }
+        .container { max-width: 800px; margin: 0 auto; padding: 40px 0 80px; }
+        h1 { color: var(--purple); font-size: 2rem; margin-bottom: 8px; }
+        h2 { color: var(--green); font-size: 1.4rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+        h3 { color: var(--purple); font-size: 1.1rem; margin: 20px 0 8px; }
+        p, li { color: var(--text); margin-bottom: 12px; }
+        ul, ol { padding-left: 24px; margin-bottom: 16px; }
+        a { color: var(--purple); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .subtitle { color: var(--dim); font-size: 0.9rem; margin-bottom: 24px; }
+        .nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0; }
+        .nav a { background: var(--card); padding: 8px 16px; border-radius: 8px; border: 1px solid var(--border); font-size: 0.85rem; }
+        .nav a:hover { border-color: var(--purple); }
+        .section { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin-bottom: 24px; }
+        .effective { color: var(--dim); font-size: 0.8rem; font-style: italic; }
+        .warning { background: #2a1a1a; border: 1px solid #ff4444; border-radius: 8px; padding: 16px; margin: 16px 0; }
+        .warning p { color: #ff8888; }
+        code { background: var(--card); padding: 2px 6px; border-radius: 4px; font-size: 0.85em; }
+        .langswitch { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 8px; }
+        .langswitch a { background: var(--card); padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border); font-size: 0.78rem; color: var(--dim); }
+        .langswitch a:hover { border-color: var(--purple); color: var(--text); }
+        .langswitch a.active { border-color: var(--purple); color: var(--purple); font-weight: 600; }
+        .notice { background: #13212e; border: 1px solid #2f6f8f; border-radius: 8px; padding: 12px 16px; margin: 16px 0; font-size: 0.9rem; }
+        .notice a { color: var(--green); }
+        html[dir=rtl] body { direction: rtl; }
+        html[dir=rtl] ul, html[dir=rtl] ol { padding-left: 0; padding-right: 24px; }
+        @media (max-width: 600px) { h1 { font-size: 1.5rem; } h2 { font-size: 1.2rem; } .section { padding: 16px; } }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>BountySeeker</h1>
+    <p class="subtitle">Informasi Hukum &amp; Kebijakan</p>
+    <p class="effective">Tanggal Berlaku: February 17, 2025 | Terakhir Diperbarui: August 1, 2026</p>
+
+        <nav class="langswitch" aria-label="Language">
+        <a href="/bountyseeker-legal/">English</a>
+        <a href="/bountyseeker-legal/es/">Español</a>
+        <a href="/bountyseeker-legal/pt-BR/">Português</a>
+        <a href="/bountyseeker-legal/fr/">Français</a>
+        <a href="/bountyseeker-legal/it/">Italiano</a>
+        <a href="/bountyseeker-legal/ro/">Română</a>
+        <a href="/bountyseeker-legal/de/">Deutsch</a>
+        <a href="/bountyseeker-legal/nl/">Nederlands</a>
+        <a href="/bountyseeker-legal/sv/">Svenska</a>
+        <a href="/bountyseeker-legal/hu/">Magyar</a>
+        <a href="/bountyseeker-legal/fil/">Filipino</a>
+        <a href="/bountyseeker-legal/ru/">Русский</a>
+        <a href="/bountyseeker-legal/uk/">Українська</a>
+        <a href="/bountyseeker-legal/pl/">Polski</a>
+        <a href="/bountyseeker-legal/cs/">Čeština</a>
+        <a href="/bountyseeker-legal/el/">Ελληνικά</a>
+        <a href="/bountyseeker-legal/ja/">日本語</a>
+        <a href="/bountyseeker-legal/ko/">한국어</a>
+        <a href="/bountyseeker-legal/zh-CN/">简体中文</a>
+        <a href="/bountyseeker-legal/zh-TW/">繁體中文</a>
+        <a href="/bountyseeker-legal/vi/">Tiếng Việt</a>
+        <a href="/bountyseeker-legal/th/">ไทย</a>
+        <a href="/bountyseeker-legal/hi/">हिन्दी</a>
+        <a href="/bountyseeker-legal/bn/">বাংলা</a>
+        <a href="/bountyseeker-legal/ur/">اردو</a>
+        <a href="/bountyseeker-legal/ar/">العربية</a>
+        <a href="/bountyseeker-legal/id/" class="active">Bahasa Indonesia</a>
+        <a href="/bountyseeker-legal/tr/">Türkçe</a>
+    </nav>
+    <div class="notice"><p>Terjemahan tidak resmi, hanya untuk kemudahan. Jika terdapat perbedaan, versi bahasa Inggris adalah teks yang otentik dan mengikat secara hukum. <a href="/bountyseeker-legal/">English</a></p></div>
+<nav class="nav">
+        <a href="#privacy">Kebijakan Privasi</a>
+        <a href="#terms">Ketentuan Layanan</a>
+        <a href="#payments">Pro &amp; Pembayaran</a>
+        <a href="#disclaimer">Penafian &amp; Risiko</a>
+        <a href="#sanctions">Sanksi &amp; Wilayah</a>
+        <a href="#copyright">Hak Cipta</a>
+        <a href="#licence">Lisensi</a>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- PRIVACY POLICY -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="privacy">
+        <h2>Kebijakan Privasi</h2>
+        <p>BountySeeker ("Aplikasi", "kami") dikembangkan oleh MidMightBit Games, pemegang ABN, berlokasi di Melbourne, VIC, Australia. Kami berkomitmen untuk melindungi privasi Anda sesuai dengan Australian Privacy Act 1988, General Data Protection Regulation (GDPR) (EU/UK), California Consumer Privacy Act (CCPA) / California Privacy Rights Act (CPRA), Act on the Protection of Personal Information (APPI) (Jepang), Personal Information Protection Act (PIPA) (Korea Selatan), dan Personal Data Protection Act (PDPA) (Singapura).</p>
+
+        <h3>1. Informasi yang Kami Kumpulkan</h3>
+        <p><strong>Informasi yang Anda berikan secara langsung:</strong></p>
+        <ul>
+            <li><strong>Kunci publik dompet:</strong> Saat Anda masuk melalui Sign In With Solana (SIWS), alamat publik dompet Solana Anda disimpan secara lokal di perangkat Anda dalam penyimpanan terenkripsi (EncryptedSharedPreferences). Kunci publik Anda digunakan semata-mata untuk memverifikasi kepemilikan Seeker Genesis Token (SGT) melalui pencarian on-chain.</li>
+            <li><strong>Preferensi keahlian:</strong> Kategori keahlian dan tag khusus yang Anda pilih disimpan secara lokal di perangkat Anda menggunakan Android DataStore.</li>
+            <li><strong>Preferensi notifikasi:</strong> Frekuensi pemeriksaan yang Anda pilih, pengaturan sumber (toggle), dan URL feed RSS disimpan secara lokal di perangkat Anda.</li>
+        </ul>
+        <p><strong>Informasi yang dikumpulkan secara otomatis:</strong></p>
+        <ul>
+            <li><strong>Lokasi perkiraan (hanya wilayah):</strong> Jika Anda memberikan izin opsional ACCESS_COARSE_LOCATION, kami mendeteksi kode negara Anda semata-mata untuk keperluan pemeriksaan kepatuhan sanksi/regulasi. Data ini tidak disimpan, ditransmisikan, atau dicatat di luar pemeriksaan tunggal tersebut. Jika izin lokasi tidak diberikan, kami menggunakan negara SIM, negara jaringan, lokal perangkat, atau zona waktu sebagai alternatif — tidak satu pun di antaranya ditransmisikan keluar dari perangkat.</li>
+            <li><strong>Analitik penggunaan anonim:</strong> Aplikasi mengirimkan peristiwa penggunaan anonim dan agregat (misalnya: aplikasi dibuka, orientasi selesai, dompet terhubung, bounty disegarkan, bounty dibuka, Pro dibeli) ke titik akhir (endpoint) analitik yang kami operasikan. Setiap peristiwa direduksi di tepi jaringan (network edge) menjadi kode negara dua huruf dan tanggal kalender, dan hanya disimpan sebagai jumlah agregat. Tidak ada alamat dompet, alamat IP, pengenal perangkat, nama, atau data pribadi apa pun yang disimpan atau dikaitkan dengan suatu peristiwa. Data analitik ini tidak memuat apa pun yang mengidentifikasi Anda atau perangkat Anda, dan tidak pernah digunakan untuk periklanan atau dijual kepada siapa pun. Karena tidak ada peristiwa yang terkait dengan pengenal apa pun, tidak ada data tentang Anda yang dapat dicari atau dihapus; menghapus instalan (uninstall) Aplikasi akan menghentikan seluruh transmisi. Lihat Bagian 4 untuk prosesor analitik.</li>
+        </ul>
+        <p><strong>Informasi yang TIDAK kami kumpulkan:</strong></p>
+        <ul>
+            <li>Kami TIDAK mengumpulkan nama, alamat email, nomor telepon, alamat IP, atau informasi pengenal pribadi (PII) apa pun.</li>
+            <li>Kami TIDAK menggunakan SDK periklanan, pelacak lintas-aplikasi, pustaka pembuatan profil perilaku, atau layanan pialang data pihak ketiga mana pun. Satu-satunya data analitik yang kami kumpulkan adalah jumlah peristiwa negara-dan-hari yang anonim dan agregat sebagaimana dijelaskan di atas, yang tidak memuat data pribadi apa pun.</li>
+            <li>Kami TIDAK mengumpulkan atau mengakses kunci privat, frasa pemulihan (seed phrase), atau saldo dompet Anda.</li>
+            <li>Kami TIDAK membuat akun pengguna atau profil di server mana pun.</li>
+            <li>Kami TIDAK mengumpulkan pengenal perangkat (IMEI, Android ID, advertising ID).</li>
+        </ul>
+
+        <h3>2. Bagaimana Kami Menggunakan Informasi</h3>
+        <ul>
+            <li><strong>Kunci publik dompet:</strong> Untuk memverifikasi kepemilikan SGT melalui Solana RPC (kueri on-chain yang bersifat baca-saja).</li>
+            <li><strong>Preferensi keahlian:</strong> Untuk mencocokkan daftar bounty dengan keahlian Anda, seluruhnya dilakukan di perangkat (on-device).</li>
+            <li><strong>Data wilayah:</strong> Untuk mematuhi regulasi sanksi internasional dengan memblokir akses dari wilayah yang dikenai sanksi.</li>
+        </ul>
+
+        <h3>3. Penyimpanan &amp; Keamanan Data</h3>
+        <p>Seluruh data pribadi dan data pengidentifikasi pengguna disimpan secara eksklusif di perangkat Anda. Satu-satunya informasi yang keluar dari perangkat Anda menuju layanan yang kami operasikan adalah data analitik anonim dan agregat sebagaimana dijelaskan pada Bagian 1 (jumlah peristiwa negara-dan-hari yang tidak memuat data pribadi). Data dompet dienkripsi menggunakan EncryptedSharedPreferences milik Android yang didukung oleh Android Keystore dan Google Tink. Preferensi disimpan dalam Android DataStore (tidak terenkripsi, hanya di perangkat). Selain titik akhir analitik anonim tersebut, kami tidak mengoperasikan basis data pengguna atau penyimpanan awan (cloud storage), tidak menjalankan akun pengguna, dan tidak menyimpan data pribadi apa pun tentang Anda.</p>
+
+        <h3>4. Layanan Pihak Ketiga &amp; Pembagian Data</h3>
+        <p>Kami TIDAK menjual, menyewakan, memperdagangkan, atau membagikan data pribadi Anda kepada pihak ketiga mana pun untuk kepentingan pihak ketiga tersebut. Aplikasi melakukan permintaan HTTP yang bersifat baca-saja ke API pihak ketiga berikut untuk mengambil daftar bounty yang tersedia untuk umum:</p>
+        <ul>
+            <li>Superteam Earn (superteam.fun) — bounty ekosistem Solana</li>
+            <li>Gibwork (api.gib.work) — tugas native Solana</li>
+            <li>GitHub API (api.github.com) — isu bounty sumber terbuka (open-source)</li>
+            <li>Immunefi unofficial mirror (raw.githubusercontent.com) — program bug bounty</li>
+            <li>Sherlock (audits.sherlock.xyz) — kontes audit kontrak pintar (smart contract)</li>
+            <li>Solana RPC (api.mainnet-beta.solana.com) — verifikasi on-chain SGT, pencarian hak akses (entitlement) Pro, dan penyiaran (broadcast) pembayaran</li>
+        </ul>
+        <p>Permintaan daftar bounty ini tidak terautentikasi, bersifat baca-saja, dan tidak mentransmisikan data pengguna apa pun. Hanya URL yang tersedia untuk umum yang diminta. Setiap layanan pihak ketiga memiliki kebijakan privasinya masing-masing, dan kami menganjurkan Anda untuk meninjaunya.</p>
+        <p><strong>Prosesor analitik:</strong> Data analitik penggunaan yang anonim dan agregat sebagaimana dijelaskan pada Bagian 1 ditransmisikan ke titik akhir yang kami operasikan pada Cloudflare Workers (<code>bountyseeker-analytics.aardappvark.workers.dev</code>). Cloudflare bertindak sebagai penyedia infrastruktur kami, memproses setiap permintaan di tepi jaringan (network edge) untuk memperoleh kode negara; tidak ada data pribadi, alamat dompet, atau alamat IP yang disimpan. Penanganan lalu lintas edge oleh Cloudflare diatur oleh kebijakan privasinya sendiri.</p>
+        <p><strong>Pembayaran on-chain:</strong> Jika Anda membeli Pro, pembayaran tersebut merupakan transaksi blockchain Solana standar yang dikirim langsung dari dompet Anda sendiri ke alamat publik pengembang. Transaksi ini dicatat secara permanen dan publik pada ledger Solana, yang bersifat terdesentralisasi dan berada di luar kendali kami. Transaksi ini bersifat non-kustodian — kami tidak pernah menerima, menyimpan, atau memiliki akses terhadap dana Anda — dan tidak memuat data pribadi tambahan apa pun. Lihat bagian <a href="#payments">Pembelian &amp; Pembayaran Pro</a> untuk ketentuan lengkap.</a> section for full terms.</p>
+
+        <h3>5. Privasi Anak (COPPA / Batasan Usia)</h3>
+        <p>BountySeeker tidak ditujukan untuk digunakan oleh siapa pun yang berusia di bawah 18 tahun. Kami tidak secara sengaja mengumpulkan informasi pribadi dari anak di bawah usia 18 tahun. Aplikasi ini melibatkan interaksi dengan daftar bounty mata uang kripto dan teknologi dompet, yang tidak sesuai untuk anak di bawah umur. Jika Anda berusia di bawah 18 tahun, Anda tidak boleh menggunakan Aplikasi ini. Jika kami mengetahui bahwa seorang pengguna berusia di bawah 18 tahun, kami akan mengambil langkah untuk menghapus setiap data yang terkait dengan pengguna tersebut.</p>
+
+        <h3>6. Hak Anda</h3>
+        <p>Karena seluruh data disimpan secara lokal di perangkat Anda dan kami tidak memiliki akses terhadapnya:</p>
+        <ul>
+            <li><strong>Akses &amp; Portabilitas:</strong> Data Anda telah berada dalam penguasaan Anda di perangkat Anda.</li>
+            <li><strong>Penghapusan:</strong> Menghapus instalan Aplikasi atau menghapus data aplikasi akan menghapus secara permanen seluruh informasi yang tersimpan. Anda juga dapat memutuskan sambungan dompet Anda di dalam Pengaturan untuk menghapus data dompet.</li>
+            <li><strong>Koreksi:</strong> Anda dapat mengedit profil keahlian dan preferensi Anda kapan saja di dalam Aplikasi.</li>
+            <li><strong>Keberatan / Pembatasan:</strong> Anda dapat menonaktifkan sumber bounty atau notifikasi mana pun kapan saja.</li>
+            <li><strong>Permintaan Subjek Data GDPR:</strong> Penduduk EU/UK dapat menghubungi kami di <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a>. Namun, karena kami tidak menyimpan data apa pun di pihak kami, penghapusan dilakukan dengan menghapus instalan Aplikasi.</a>. However, as we hold no data on our side, deletion is achieved by uninstalling the App.</li>
+            <li><strong>Permintaan CCPA/CPRA:</strong> Penduduk California: kami tidak menjual atau membagikan informasi pribadi. Anda dapat menghubungi kami untuk verifikasi di <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a>.</a>.</li>
+            <li><strong>Do Not Track:</strong> Aplikasi tidak melacak pengguna lintas situs web atau aplikasi. Kami menghormati sinyal Do Not Track secara default karena kami tidak melakukan pelacakan apa pun.</li>
+        </ul>
+
+        <h3>7. Retensi Data</h3>
+        <p>Data disimpan di perangkat Anda hanya selama Aplikasi terinstal. Menghapus instalan Aplikasi akan menghapus secara permanen seluruh data lokal dan menghentikan seluruh transmisi analitik. Jumlah data analitik yang anonim dan agregat sebagaimana dijelaskan pada Bagian 1 disimpan oleh kami hanya dalam bentuk agregat; karena tidak memuat pengenal apa pun, data tersebut tidak dapat dikaitkan dengan, atau dihapus untuk, pengguna individu mana pun. Kami tidak menyimpan data pribadi apa pun di server mana pun.</p>
+
+        <h3>8. Transfer Data Internasional</h3>
+        <p>Data pribadi Anda tetap berada di perangkat lokal Anda dan tidak ditransfer secara internasional. Data analitik anonim sebagaimana dijelaskan pada Bagian 1 diproses di tepi jaringan global (global network edge) Cloudflare dan dapat ditangani di negara selain negara Anda; data tersebut tidak memuat data pribadi apa pun. Aplikasi juga melakukan permintaan API yang bersifat baca-saja ke server yang dioperasikan oleh pihak ketiga (GitHub, Superteam, dll.) namun tidak mentransmisikan data pengguna dalam permintaan tersebut.</p>
+
+        <h3>9. Perubahan atas Kebijakan Ini</h3>
+        <p>Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu. Perubahan akan tercermin melalui tanggal "Terakhir Diperbarui" di atas. Penggunaan Aplikasi yang berkelanjutan setelah adanya perubahan merupakan bentuk penerimaan atas kebijakan yang telah diperbarui.</p>
+
+        <h3>10. Kontak</h3>
+        <p>Untuk masalah privasi atau permintaan subjek data:<br>
+        Email: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a><br>
+        Pengembang: MidMightBit Games, Melbourne, VIC, Australia</a><br>
+        Developer: MidMightBit Games, Melbourne, VIC, Australia</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- TERMS OF SERVICE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="terms">
+        <h2>Ketentuan Layanan</h2>
+        <p>Dengan mengunduh, menginstal, atau menggunakan BountySeeker ("Aplikasi"), Anda menyetujui untuk terikat oleh Ketentuan Layanan ini ("Ketentuan"). Jika Anda tidak menyetujui Ketentuan ini, Anda tidak boleh menggunakan Aplikasi.</p>
+
+        <h3>1. Kelayakan</h3>
+        <p>Anda harus berusia minimal 18 tahun untuk menggunakan Aplikasi ini. Dengan menggunakan Aplikasi, Anda menyatakan dan menjamin bahwa Anda berusia minimal 18 tahun dan memiliki kecakapan hukum untuk mengikatkan diri pada Ketentuan ini. Aplikasi ini tidak tersedia bagi orang yang berada di wilayah yang dikenai sanksi atau dibatasi (lihat bagian Sanksi &amp; Wilayah Terbatas).</p>
+
+        <h3>2. Sifat Layanan</h3>
+        <p>BountySeeker adalah alat bantu bersifat hiburan dan informasional yang secara otomatis mengumpulkan daftar bounty dan tugas yang tersedia untuk umum dari sumber pihak ketiga yang tidak berafiliasi. Aplikasi ini disediakan semata-mata untuk tujuan informasi dan hiburan. Aplikasi ini BUKAN merupakan papan lowongan kerja, agen ketenagakerjaan, layanan penyedia tenaga kerja, platform rekrutmen, layanan konsultasi keuangan, platform investasi, atau perantara dalam bentuk apa pun. Kami tidak memfasilitasi, menjadi pialang, menjadi mediator, atau berpartisipasi dalam transaksi, kontrak, atau perjanjian apa pun antara Anda dan sponsor bounty, platform, atau pihak ketiga mana pun.</p>
+        <p>Aplikasi menawarkan pembelian dalam aplikasi (in-app purchase) satu kali yang bersifat opsional ("Pro") yang membuka fitur tambahan bagi pengguna tingkat lanjut <em>di dalam Aplikasi</em>. Pembelian ini hanya berlaku untuk fitur Aplikasi; pembelian ini tidak mengubah sifat informasional dan non-perantara dari daftar bounty sebagaimana diuraikan di atas, dan tidak menciptakan hubungan ketenagakerjaan, keagenan, atau pialang dalam bentuk apa pun. Lihat bagian <a href="#payments">Pembelian &amp; Pembayaran Pro</a> untuk ketentuan lengkap.</a> section for full terms.</p>
+
+        <h3>3. Tanpa Jaminan</h3>
+        <p>APLIKASI INI DISEDIAKAN "SEBAGAIMANA ADANYA" DAN "SEBAGAIMANA TERSEDIA" TANPA JAMINAN DALAM BENTUK APA PUN, BAIK TERSURAT, TERSIRAT, BERDASARKAN UNDANG-UNDANG, ATAUPUN LAINNYA. SEJAUH DIIZINKAN OLEH HUKUM YANG BERLAKU (TERMASUK NAMUN TIDAK TERBATAS PADA AUSTRALIAN CONSUMER LAW, SCHEDULE 2 OF THE COMPETITION AND CONSUMER ACT 2010 (CTH)), KAMI MENYANGKAL SELURUH JAMINAN, TERMASUK NAMUN TIDAK TERBATAS PADA JAMINAN KELAYAKAN UNTUK DIPERDAGANGKAN, KESESUAIAN UNTUK TUJUAN TERTENTU, KEAKURATAN, KELENGKAPAN, KEANDALAN, KETERSEDIAAN, KETEPATAN WAKTU, TIDAK ADANYA PELANGGARAN HAK, DAN KEABSAHAN KEPEMILIKAN.</p>
+        <p>Tidak ada satu pun dalam Ketentuan ini yang mengecualikan, membatasi, atau mengubah jaminan konsumen, hak, atau upaya pemulihan (remedy) apa pun yang diberikan oleh Australian Consumer Law atau undang-undang perlindungan konsumen wajib lainnya yang berlaku, yang tidak dapat dikecualikan, dibatasi, atau diubah melalui perjanjian.</p>
+
+        <h3>4. Batasan Tanggung Jawab</h3>
+        <p>SEJAUH DIIZINKAN OLEH HUKUM YANG BERLAKU, DALAM KEADAAN APA PUN KAMI TIDAK BERTANGGUNG JAWAB ATAS KERUGIAN LANGSUNG, TIDAK LANGSUNG, INSIDENTAL, KHUSUS, KONSEKUENSIAL, PUNITIF, ATAU KERUGIAN CONTOH (EXEMPLARY), TERMASUK NAMUN TIDAK TERBATAS PADA KERUGIAN ATAS HILANGNYA KEUNTUNGAN, GOODWILL, DATA, PELUANG USAHA, ATAU KERUGIAN TIDAK BERWUJUD LAINNYA, YANG TIMBUL DARI ATAU SEHUBUNGAN DENGAN PENGGUNAAN ATAU KETIDAKMAMPUAN ANDA MENGGUNAKAN APLIKASI, SEKALIPUN KAMI TELAH DIBERITAHU MENGENAI KEMUNGKINAN TIMBULNYA KERUGIAN TERSEBUT.</p>
+        <p>Dalam hal tanggung jawab tidak dapat dikecualikan berdasarkan hukum yang berlaku (seperti Australian Consumer Law), total tanggung jawab kami kepada Anda atas seluruh klaim dibatasi pada jumlah yang lebih besar antara (a) total jumlah yang telah Anda bayarkan kepada kami untuk Aplikasi dan pembelian dalam aplikasi mana pun dalam twelve (12) bulan sebelum klaim diajukan, atau (b) AUD $50. Aplikasi inti gratis untuk diunduh dan digunakan; pembukaan fitur Pro yang bersifat opsional merupakan pembelian satu kali yang dibayar dalam mata uang kripto (lihat <a href="#payments">Pembelian &amp; Pembayaran Pro</a>). Karena pembayaran Pro dilakukan secara on-chain langsung ke dompet pengembang dan bersifat tidak dapat dibatalkan, tidak tersedia pengembalian dana kecuali diwajibkan oleh suatu jaminan konsumen yang bersifat wajib.</a>). Because Pro payments are made on-chain directly to the developer's wallet and are irreversible, no refund is available except where a mandatory consumer guarantee requires one.</p>
+
+        <h3>5. Konten &amp; Tautan Pihak Ketiga</h3>
+        <p>Aplikasi menampilkan konten dari, dan tautan menuju, situs web dan layanan pihak ketiga yang tidak dimiliki atau dikendalikan oleh kami. Kami tidak memiliki kendali atas, dan tidak bertanggung jawab atas, konten, keakuratan, kebijakan privasi, praktik, atau ketersediaan situs web atau layanan pihak ketiga mana pun. Anda mengakui dan menyetujui bahwa kami tidak akan bertanggung jawab atas kerugian atau kerusakan apa pun yang disebabkan oleh penggunaan atau ketergantungan Anda pada konten, situs web, atau layanan pihak ketiga yang diakses melalui Aplikasi.</p>
+
+        <h3>6. Kekayaan Intelektual</h3>
+        <p>Aplikasi BountySeeker, kode sumber asli, desain, dan branding-nya merupakan milik MidMightBit Games. Data daftar bounty bersumber dari, dan tetap menjadi milik, platform pihak ketiga masing-masing. Solana, Seeker, dan merek dagang terkait merupakan milik Solana Foundation dan Solana Mobile Inc. secara berurutan.</p>
+
+        <h3>7. Penggunaan yang Dapat Diterima</h3>
+        <p>Anda setuju untuk tidak: (a) menggunakan Aplikasi untuk tujuan ilegal apa pun; (b) berupaya melakukan rekayasa balik (reverse-engineer), dekompilasi, atau memodifikasi Aplikasi kecuali sebagaimana diizinkan oleh hukum yang berlaku; (c) menggunakan Aplikasi untuk mentransmisikan konten berbahaya; (d) menggunakan Aplikasi dengan cara apa pun yang dapat merusak, menonaktifkan, atau mengganggu Aplikasi atau mengganggu penggunaan oleh pihak lain; (e) menggunakan sistem otomatis untuk melakukan scraping atau mengekstrak data dari Aplikasi di luar penggunaan normal.</p>
+
+        <h3>8. Ganti Rugi</h3>
+        <p>Anda setuju untuk mengganti rugi, membela, dan membebaskan MidMightBit Games, pejabat, direktur, karyawan, agen, dan afiliasinya dari dan atas segala klaim, kerugian, kewajiban, tanggung jawab, biaya, dan pengeluaran yang timbul dari: (a) penggunaan Aplikasi oleh Anda; (b) pelanggaran Anda atas Ketentuan ini; (c) interaksi Anda dengan situs web, sponsor bounty, atau platform pihak ketiga mana pun; atau (d) pengiriman, pengajuan (application), atau tindakan apa pun yang Anda ambil berdasarkan informasi yang ditampilkan dalam Aplikasi.</p>
+
+        <h3>9. Pengakhiran</h3>
+        <p>Kami berhak untuk menghentikan atau memodifikasi Aplikasi kapan saja tanpa pemberitahuan. Anda dapat berhenti menggunakan Aplikasi kapan saja dengan menghapus instalannya. Ketentuan ini tetap berlaku setelah pengakhiran sepanjang diperlukan.</p>
+
+        <h3>10. Hukum yang Mengatur &amp; Yurisdiksi</h3>
+        <p>Ketentuan ini diatur oleh dan ditafsirkan sesuai dengan hukum Negara Bagian Victoria, Australia. Setiap perselisihan yang timbul berdasarkan Ketentuan ini akan tunduk pada yurisdiksi eksklusif pengadilan di Victoria, Australia, kecuali ditentukan lain oleh undang-undang perlindungan konsumen yang bersifat wajib.</p>
+
+        <h3>11. Keterpisahan</h3>
+        <p>Jika ada ketentuan dalam Ketentuan ini yang dinyatakan tidak sah atau tidak dapat dilaksanakan, ketentuan-ketentuan yang tersisa akan tetap berlaku penuh dan mengikat.</p>
+
+        <h3>12. Keseluruhan Perjanjian</h3>
+        <p>Ketentuan ini, bersama dengan Kebijakan Privasi, Ketentuan Pembelian &amp; Pembayaran Pro, Penafian, Kebijakan Sanksi, Pemberitahuan Hak Cipta, dan Lisensi, merupakan keseluruhan perjanjian antara Anda dan MidMightBit Games sehubungan dengan Aplikasi.</p>
+
+        <h3>13. Kontak</h3>
+        <p>Untuk pertanyaan mengenai Ketentuan ini:<br>
+        Email: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></a></p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- PRO PURCHASES & PAYMENTS -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="payments">
+        <h2>Pembelian &amp; Pembayaran Pro</h2>
+        <p>Radar bounty inti gratis selamanya. "Pro" adalah pembukaan fitur tambahan bagi pengguna tingkat lanjut di dalam Aplikasi yang bersifat opsional dan satu kali — sumber bounty tambahan (seperti Gibwork, Immunefi, dan Sherlock), feed RSS khusus tanpa batas, pemeriksaan latar belakang yang lebih sering, serta penyortiran dan pemfilteran tingkat lanjut. Membeli Pro sepenuhnya bersifat opsional dan tidak pernah diwajibkan untuk menggunakan fitur gratis.</p>
+
+        <h3>1. Harga &amp; Metode Pembayaran</h3>
+        <p>Pro dibeli dengan membayar sejumlah tetap SOL atau SKR langsung dari dompet Solana Anda sendiri ke alamat dompet publik pengembang. Pembayaran dilakukan pada blockchain Solana dan bersifat <strong>non-kustodian</strong> — Aplikasi dan MidMightBit Games tidak pernah menerima, menyimpan, atau memiliki akses terhadap dana atau kunci privat Anda kapan pun. Harga merupakan jumlah token yang tetap; harga ini <strong>tidak dipatok</strong> pada mata uang fiat mana pun, dan nilai setara fiatnya akan berfluktuasi mengikuti harga pasar token tersebut.</p>
+
+        <h3>2. Biaya Jaringan</h3>
+        <p>Seluruh biaya jaringan blockchain (gas) ditetapkan oleh jaringan Solana, terpisah dari harga Pro, dan menjadi tanggung jawab Anda.</p>
+
+        <h3>3. Bersifat Final — Tanpa Pengembalian Dana</h3>
+        <div class="warning">
+            <p><strong>Transaksi blockchain bersifat FINAL dan TIDAK DAPAT DIBATALKAN.</strong> Setelah pembayaran diajukan ke jaringan Solana, transaksi tersebut tidak dapat dibalik, dibatalkan, dikembalikan dananya, atau ditarik kembali oleh kami maupun oleh siapa pun. Pastikan Anda benar-benar bermaksud untuk membeli sebelum menandatangani transaksi.</p>
+        </div>
+        <p>Sejauh diizinkan oleh hukum, seluruh pembelian Pro tidak dapat dikembalikan dananya. Tidak ada satu pun dalam bagian ini yang mengecualikan, membatasi, atau mengubah jaminan atau upaya pemulihan (remedy) konsumen yang tidak dapat dikecualikan berdasarkan Australian Consumer Law atau undang-undang perlindungan konsumen wajib lainnya yang berlaku; apabila undang-undang tersebut mewajibkan suatu upaya pemulihan, kami akan memenuhinya.</p>
+
+        <h3>4. Pemulihan &amp; Perpindahan Perangkat</h3>
+        <p>Pembukaan fitur Pro Anda terikat pada dompet yang melakukan pembayaran dan tercatat secara on-chain. Hubungkan kembali dompet yang sama pada perangkat mana pun dan ketuk <strong>Pulihkan</strong> di Pengaturan untuk membuka kembali fitur tanpa biaya tambahan — Aplikasi memverifikasi hak akses (entitlement) Anda dengan membaca ledger publik Solana. Pembukaan fitur ini juga disimpan secara lokal dan, melalui cadangan (backup) Android, dapat tetap ada meskipun aplikasi diinstal ulang; catatan blockchain tetap menjadi sumber yang otoritatif. Pemegang Seeker Genesis Token (SGT) menerima Pro tanpa biaya.</p>
+
+        <h3>5. Kelayakan &amp; Ketersediaan</h3>
+        <p>Pembelian Pro tidak tersedia di wilayah yang dikenai sanksi atau dibatasi sebagaimana tercantum dalam bagian <a href="#sanctions">Sanksi &amp; Wilayah Terbatas</a>. Anda bertanggung jawab untuk memastikan bahwa pembelian dan kepemilikan token terkait adalah sah menurut hukum di yurisdiksi Anda.</a> section. You are responsible for ensuring that purchasing and holding the relevant tokens is lawful in your jurisdiction.</p>
+
+        <h3>6. Bukan Nasihat Keuangan</h3>
+        <p>Tidak ada satu pun dalam Aplikasi atau Ketentuan ini yang merupakan nasihat keuangan, investasi, atau perpajakan. Nilai token bersifat fluktuatif dan dapat turun maupun naik. Anda bertanggung jawab penuh atas setiap pajak yang timbul dari perolehan, kepemilikan, atau penggunaan token untuk melakukan pembelian.</p>
+
+        <h3>7. Perubahan Fitur</h3>
+        <p>Kami dapat menambah, mengubah, atau menghapus fitur spesifik yang termasuk dalam Pro dari waktu ke waktu. Kami tidak akan mencabut pembukaan fitur Pro yang telah Anda bayar, dan radar bounty inti akan tetap gratis.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- DISCLAIMER & RISK DISCLOSURE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="disclaimer">
+        <h2>Penafian &amp; Pengungkapan Risiko</h2>
+
+        <div class="warning">
+            <p><strong>PENTING:</strong> BountySeeker disediakan semata-mata untuk tujuan hiburan, informasi, dan kesenangan saja. Aplikasi ini TIDAK boleh diandalkan untuk tujuan apa pun. Seluruh informasi yang ditampilkan dapat saja tidak akurat, tidak lengkap, sudah usang, menyesatkan, atau bersifat penipuan.</p>
+        </div>
+
+        <h3>1. Tanpa Jaminan atau Garansi</h3>
+        <p>Kami tidak membuat pernyataan atau jaminan dalam bentuk apa pun mengenai keakuratan, kelengkapan, keandalan, keabsahan, ketepatan waktu, kesesuaian, keamanan, atau ketersediaan informasi apa pun yang ditampilkan dalam Aplikasi ini, termasuk namun tidak terbatas pada: daftar bounty, jumlah imbalan, tenggat waktu, persyaratan keahlian, detail sponsor, proses pengajuan, deskripsi proyek, cakupan bug bounty, ketentuan pembayaran, atau data lainnya.</p>
+
+        <h3>2. Tanpa Dukungan (Endorsement)</h3>
+        <p>Ditampilkannya daftar, sponsor, organisasi, proyek, atau tautan apa pun dalam Aplikasi tidak merupakan dukungan, rekomendasi, verifikasi, validasi, atau afiliasi dalam bentuk apa pun. Kami tidak memiliki hubungan dengan, dan tidak memiliki kendali atas, sumber, situs web, platform, sponsor, atau organisasi pihak ketiga mana pun yang dirujuk dalam Aplikasi. Kami tidak memverifikasi identitas, keabsahan, atau kredibilitas sponsor bounty atau platform mana pun.</p>
+
+        <h3>3. Konten Pihak Ketiga &amp; Tautan Eksternal</h3>
+        <p>Seluruh data bounty diambil secara otomatis dari API dan situs web pihak ketiga yang tidak berafiliasi. Kami tidak memiliki kendali editorial atas konten tersebut. Tautan eksternal mengarah ke situs web yang dioperasikan oleh pihak ketiga dengan ketentuan, kebijakan privasi, dan risikonya masing-masing. Mengakses tautan eksternal sepenuhnya merupakan risiko Anda sendiri. Kami tidak bertanggung jawab atas konten, keakuratan, keamanan, praktik privasi, ketersediaan, atau perilaku situs web eksternal mana pun.</p>
+
+        <h3>4. Risiko Mata Uang Kripto &amp; Aset Digital</h3>
+        <p>Beberapa daftar bounty dapat melibatkan imbalan berupa mata uang kripto atau mengharuskan interaksi dengan protokol blockchain. Mata uang kripto dan aset digital sangat fluktuatif, spekulatif, dan berisiko. Transaksi pada jaringan blockchain tidak dapat dibatalkan. Kontrak pintar (smart contract) dapat mengandung bug atau kerentanan. Anda dapat kehilangan sebagian atau seluruh dana Anda. Aplikasi ini TIDAK memberikan nasihat keuangan, investasi, perpajakan, atau hukum apa pun. Anda sebaiknya berkonsultasi dengan profesional yang berkualifikasi sebelum terlibat dalam peluang apa pun yang terkait dengan mata uang kripto.</p>
+
+        <h3>5. Risiko Bug Bounty &amp; Riset Keamanan</h3>
+        <p>Beberapa daftar (khususnya dari Immunefi dan GitHub) berkaitan dengan riset keamanan dan program bug bounty. Riset keamanan mengandung risiko hukum. Akses tanpa izin ke sistem komputer adalah ilegal di sebagian besar yurisdiksi, terlepas dari maksud atau tujuannya. Selalu pastikan Anda memiliki otorisasi tertulis yang eksplisit sebelum menguji sistem apa pun. Tinjau dan patuhi aturan, cakupan, dan kebijakan pengungkapan yang bertanggung jawab (responsible disclosure) dari setiap program. Kami tidak bertanggung jawab atas konsekuensi hukum apa pun yang timbul dari aktivitas riset keamanan.</p>
+
+        <h3>6. Risiko Ketenagakerjaan &amp; Kontrak</h3>
+        <p>Daftar bounty dapat merupakan pekerjaan lepas (freelance), penugasan sebagai kontraktor independen, atau pengaturan kerja lainnya. Kami bukan pemberi kerja, agen ketenagakerjaan, atau perantara. Kami tidak memverifikasi apakah sponsor bounty akan membayar imbalan, memenuhi komitmennya, atau mematuhi hukum ketenagakerjaan atau kontrak yang berlaku. Anda bertanggung jawab penuh untuk memahami dan mematuhi hukum perpajakan, ketenagakerjaan, dan kontrak yang berlaku di yurisdiksi Anda.</p>
+
+        <h3>7. Risiko Penipuan &amp; Scam</h3>
+        <p>Beberapa daftar dapat bersifat penipuan, menyesatkan, atau merupakan scam. Kami tidak dapat dan tidak memverifikasi keabsahan daftar mana pun. Berhati-hatilah secara ekstrem. Jangan pernah mengirimkan mata uang kripto, memberikan kunci privat, membagikan informasi keuangan pribadi, atau melakukan pembayaran di muka sebagai respons atas daftar mana pun. Jika sesuatu tampak terlalu bagus untuk menjadi kenyataan, kemungkinan besar memang demikian.</p>
+
+        <h3>8. Bukan Nasihat Keuangan atau Hukum</h3>
+        <p>Tidak ada satu pun dalam Aplikasi ini yang merupakan nasihat keuangan, hukum, perpajakan, investasi, ketenagakerjaan, atau nasihat profesional dalam bentuk apa pun. Seluruh informasi disediakan semata-mata untuk tujuan hiburan dan informasi. Konsultasikan dengan profesional yang berkualifikasi sebelum mengambil keputusan apa pun berdasarkan informasi dalam Aplikasi ini.</p>
+
+        <h3>9. Penerimaan Risiko</h3>
+        <p>Dengan menggunakan BountySeeker, Anda mengakui dan menerima bahwa: (a) seluruh informasi disediakan apa adanya (as-is) semata-mata untuk hiburan dan kesenangan; (b) informasi tersebut tidak boleh diandalkan untuk tujuan apa pun; (c) Anda memikul tanggung jawab penuh dan tunggal atas keputusan, tindakan, dan segala konsekuensinya; (d) Anda akan memverifikasi secara independen seluruh informasi langsung dengan sumber aslinya sebelum mengambil tindakan apa pun; (e) Anda membebaskan kami dari seluruh tanggung jawab yang timbul dari penggunaan Aplikasi oleh Anda.</p>
+
+        <h3>10. Batasan Tanggung Jawab</h3>
+        <p>Sejauh diizinkan oleh hukum yang berlaku, kami secara tegas menyangkal seluruh tanggung jawab atas kerugian, kerusakan, cedera, atau biaya dalam bentuk apa pun, baik langsung, tidak langsung, insidental, konsekuensial, khusus, punitif, maupun kerugian contoh (exemplary), yang timbul dari atau sehubungan dengan: penggunaan atau ketidakmampuan Anda menggunakan Aplikasi; ketergantungan pada informasi apa pun yang ditampilkan; pengiriman, pengajuan, transaksi, atau tindakan apa pun yang diambil berdasarkan informasi dalam Aplikasi; interaksi apa pun dengan situs web, sponsor, atau organisasi pihak ketiga; atau ketidakakuratan, kesalahan, kelalaian, keterlambatan, atau penipuan apa pun dalam daftar atau data mana pun.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- SANCTIONS & RESTRICTED REGIONS -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="sanctions">
+        <h2>Sanksi &amp; Wilayah Terbatas</h2>
+        <p>BountySeeker mematuhi regulasi sanksi internasional, termasuk yang dikelola oleh:</p>
+        <ul>
+            <li><strong>OFAC</strong> — U.S. Office of Foreign Assets Control (Departemen Keuangan Amerika Serikat)</li>
+            <li><strong>EU</strong> — tindakan pembatasan Uni Eropa</li>
+            <li><strong>UK</strong> — sanksi keuangan His Majesty's Treasury (HMT)</li>
+            <li><strong>Australia</strong> — daftar sanksi konsolidasi Department of Foreign Affairs and Trade (DFAT), Autonomous Sanctions Act 2011</li>
+            <li><strong>UN</strong> — sanksi konsolidasi Dewan Keamanan Perserikatan Bangsa-Bangsa</li>
+        </ul>
+
+        <h3>Wilayah Terbatas</h3>
+        <p>Aplikasi ini tidak tersedia di yurisdiksi berikut karena sanksi internasional yang bersifat menyeluruh dan/atau pembatasan regulasi:</p>
+        <ul>
+            <li><strong>Dikenai sanksi menyeluruh:</strong> Kuba (CU), Iran (IR), Korea Utara (KP), Suriah (SY), Rusia (RU)</li>
+            <li><strong>Sanksi/pembatasan:</strong> Afghanistan (AF), Belarus (BY), Myanmar (MM), Venezuela (VE), Zimbabwe (ZW)</li>
+            <li><strong>Konflik/ketidakstabilan:</strong> Sudan (SD), Sudan Selatan (SS), Somalia (SO), Yaman (YE), Libya (LY), Republik Demokratik Kongo (CD), Republik Afrika Tengah (CF), Lebanon (LB), Mali (ML), Haiti (HT)</li>
+        </ul>
+
+        <h3>Metode Penyaringan</h3>
+        <p>Aplikasi melakukan penyaringan geografis berlapis menggunakan: negara kartu SIM, negara jaringan seluler, lokasi GPS/jaringan perangkat (jika izin diberikan), lokal perangkat, dan pemetaan zona waktu. Jika Aplikasi tidak dapat menentukan wilayah Anda, akses diizinkan secara default.</p>
+
+        <h3>Krimea, Donetsk &amp; Luhansk</h3>
+        <p>Pengguna di wilayah Ukraina yang diduduki Rusia (Krimea, Donetsk, Luhansk) dapat diblokir berdasarkan deteksi zona waktu Rusia. Wilayah-wilayah ini tunduk pada sanksi OFAC dan EU tertentu.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- COPYRIGHT NOTICE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="copyright">
+        <h2>Pemberitahuan Hak Cipta</h2>
+        <p>&copy; 2025 MidMightBit Games. Seluruh hak cipta dilindungi.</p>
+
+        <h3>Aplikasi</h3>
+        <p>Aplikasi BountySeeker, termasuk kode sumber asli, desain antarmuka pengguna, grafis, dan branding-nya, merupakan milik MidMightBit Games dan dilindungi oleh hukum hak cipta dan kekayaan intelektual yang berlaku.</p>
+
+        <h3>Merek Dagang Pihak Ketiga</h3>
+        <ul>
+            <li><strong>Solana</strong> adalah merek dagang milik Solana Foundation.</li>
+            <li><strong>Seeker</strong> dan <strong>Saga</strong> adalah merek dagang milik Solana Mobile Inc.</li>
+            <li><strong>Superteam Earn</strong> adalah merek dagang milik Superteam Foundation.</li>
+            <li><strong>Gibwork</strong> adalah merek dagang milik pemiliknya masing-masing.</li>
+            <li><strong>Immunefi</strong> adalah merek dagang milik Immunefi AG.</li>
+            <li><strong>Sherlock</strong> adalah merek dagang milik pemiliknya masing-masing.</li>
+            <li><strong>Cloudflare</strong> adalah merek dagang milik Cloudflare, Inc.</li>
+            <li><strong>GitHub</strong> adalah merek dagang milik GitHub, Inc. (anak perusahaan Microsoft Corporation).</li>
+            <li><strong>Android</strong> adalah merek dagang milik Google LLC.</li>
+        </ul>
+        <p>Seluruh merek dagang pihak ketiga yang dirujuk dalam Aplikasi ini merupakan milik pemiliknya masing-masing. Penggunaan merek dagang tersebut tidak menyiratkan dukungan, afiliasi, atau sponsor.</p>
+
+        <h3>Atribusi Sumber Data</h3>
+        <p>Data daftar bounty yang ditampilkan dalam Aplikasi bersumber dari API pihak ketiga yang tersedia untuk umum dan tetap menjadi kekayaan intelektual platform dan pembuat konten masing-masing. BountySeeker mengumpulkan data ini untuk tujuan informasi dan hiburan berdasarkan prinsip fair use / fair dealing.</p>
+
+        <h3>Pengaduan DMCA / Hak Cipta</h3>
+        <p>Jika Anda meyakini bahwa konten apa pun yang ditampilkan dalam Aplikasi melanggar hak cipta Anda, silakan hubungi kami di <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a> dengan menyertakan: (a) identifikasi karya berhak cipta yang bersangkutan; (b) identifikasi materi yang melanggar; (c) informasi kontak Anda; (d) pernyataan keyakinan dengan itikad baik; dan (e) pernyataan di bawah sumpah (penalty of perjury) bahwa informasi tersebut akurat.</a> with: (a) identification of the copyrighted work; (b) identification of the infringing material; (c) your contact information; (d) a statement of good faith belief; and (e) a statement under penalty of perjury that the information is accurate.</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- LICENCE -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="licence">
+        <h2>Lisensi</h2>
+
+        <h3>Lisensi Aplikasi</h3>
+        <p>BountySeeker merupakan perangkat lunak berpemilik (proprietary). Anda diberikan lisensi yang terbatas, tidak eksklusif, tidak dapat dialihkan, dan dapat dicabut untuk menggunakan Aplikasi pada perangkat pribadi Anda untuk penggunaan pribadi dan non-komersial, tunduk pada Ketentuan ini dan hukum yang berlaku. Anda tidak diperbolehkan untuk: mendistribusikan ulang, memberikan sublisensi, menjual, atau mengeksploitasi Aplikasi secara komersial; melakukan rekayasa balik, dekompilasi, atau disassembly terhadap Aplikasi kecuali sebagaimana diizinkan oleh hukum yang berlaku (termasuk EU Software Directive); atau menghapus atau mengubah pemberitahuan kepemilikan apa pun.</p>
+
+        <h3>Atribusi Sumber Terbuka</h3>
+        <p>BountySeeker menggunakan pustaka (library) dan komponen sumber terbuka berikut:</p>
+        <ul>
+            <li><strong>AndroidX Libraries</strong> (Core, Compose, Navigation, Lifecycle, DataStore, WorkManager, Security-Crypto) — Apache License 2.0</li>
+            <li><strong>Jetpack Compose</strong> — Apache License 2.0</li>
+            <li><strong>Kotlin &amp; Kotlin Coroutines</strong> — Apache License 2.0</li>
+            <li><strong>Mobile Wallet Adapter (MWA)</strong> oleh Solana Mobile — Apache License 2.0</li>
+            <li><strong>Seeker Verify (seeker-verify)</strong> oleh AarDappvark — Apache License 2.0</li>
+            <li><strong>Google Tink</strong> — Apache License 2.0</li>
+            <li><strong>Material Design 3</strong> — Apache License 2.0</li>
+        </ul>
+
+        <h3>Apache License 2.0 (Ringkasan)</h3>
+        <p>Dilisensikan berdasarkan Apache License, Version 2.0 ("Lisensi"); Anda tidak boleh menggunakan komponen-komponen ini kecuali sesuai dengan Lisensi tersebut. Anda dapat memperoleh salinan Lisensi di <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank">https://www.apache.org/licenses/LICENSE-2.0</a>.</a>.</p>
+        <p>Kecuali diwajibkan oleh hukum yang berlaku atau disepakati secara tertulis, perangkat lunak yang didistribusikan berdasarkan Lisensi ini didistribusikan dengan dasar "SEBAGAIMANA ADANYA", TANPA JAMINAN ATAU SYARAT APA PUN, baik tersurat maupun tersirat. Lihat Lisensi untuk bahasa spesifik yang mengatur izin dan batasan berdasarkan Lisensi tersebut.</p>
+    </div>
+
+    <p style="text-align:center; color: var(--dim); font-size: 0.8rem; margin-top: 40px;">BountySeeker oleh MidMightBit Games &bull; Melbourne, VIC, Australia &bull; <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></a>
+    </p>
+</div>
+</body>
+</html>
