@@ -32,11 +32,12 @@
 <div class="container">
     <h1>BountySeeker</h1>
     <p class="subtitle">Legal Information &amp; Policies</p>
-    <p class="effective">Effective Date: February 17, 2025 | Last Updated: February 17, 2025</p>
+    <p class="effective">Effective Date: February 17, 2025 | Last Updated: August 1, 2026</p>
 
     <nav class="nav">
         <a href="#privacy">Privacy Policy</a>
         <a href="#terms">Terms of Service</a>
+        <a href="#payments">Pro &amp; Payments</a>
         <a href="#disclaimer">Disclaimer &amp; Risk</a>
         <a href="#sanctions">Sanctions &amp; Regions</a>
         <a href="#copyright">Copyright</a>
@@ -60,11 +61,12 @@
         <p><strong>Information collected automatically:</strong></p>
         <ul>
             <li><strong>Approximate location (region only):</strong> If you grant the optional ACCESS_COARSE_LOCATION permission, we detect your country code solely for sanctions/regulatory compliance screening. This data is not stored, transmitted, or logged beyond the single check. If location permission is not granted, we fall back to SIM country, network country, device locale, or timezone — none of which are transmitted off-device.</li>
+            <li><strong>Anonymous usage analytics:</strong> The App sends anonymous, aggregate usage events (for example: app opened, onboarding completed, wallet connected, bounties refreshed, a bounty opened, Pro purchased) to an analytics endpoint we operate. Each event is reduced at the network edge to a two-letter country code and a calendar day, and is stored only as an aggregate count. No wallet address, IP address, device identifier, name, or any personal data is stored or associated with an event. The analytics contain nothing that identifies you or your device, and are never used for advertising or sold to anyone. Because no event is linked to any identifier, there is nothing about you to look up or delete; uninstalling the App stops all transmission. See Section 4 for the analytics processor.</li>
         </ul>
         <p><strong>Information we do NOT collect:</strong></p>
         <ul>
             <li>We do NOT collect your name, email address, phone number, IP address, or any personally identifiable information (PII).</li>
-            <li>We do NOT use analytics, tracking, advertising SDKs, or any third-party data collection libraries.</li>
+            <li>We do NOT use advertising SDKs, cross-app trackers, behavioural-profiling libraries, or any third-party data-broker services. The only analytics we collect are the anonymous, aggregate country-and-day event counts described above, which contain no personal data.</li>
             <li>We do NOT collect or access your private keys, seed phrases, or wallet balances.</li>
             <li>We do NOT create user accounts or profiles on any server.</li>
             <li>We do NOT collect device identifiers (IMEI, Android ID, advertising ID).</li>
@@ -78,18 +80,21 @@
         </ul>
 
         <h3>3. Data Storage &amp; Security</h3>
-        <p>All user data is stored exclusively on your device. No data is transmitted to any server owned or operated by us. Wallet data is encrypted using Android's EncryptedSharedPreferences backed by the Android Keystore and Google Tink. Preferences are stored in Android DataStore (unencrypted, on-device only). We have no servers, databases, or cloud storage.</p>
+        <p>All personal and user-identifying data is stored exclusively on your device. The only information that leaves your device to a service we operate is the anonymous, aggregate analytics described in Section 1 (country-and-day event counts that contain no personal data). Wallet data is encrypted using Android's EncryptedSharedPreferences backed by the Android Keystore and Google Tink. Preferences are stored in Android DataStore (unencrypted, on-device only). Apart from the anonymous analytics endpoint, we operate no user database or cloud storage, run no user accounts, and hold no personal data about you.</p>
 
         <h3>4. Third-Party Services &amp; Data Sharing</h3>
-        <p>We do NOT sell, share, rent, trade, or transmit any user data to any third party. The App makes read-only HTTP requests to the following third-party APIs to fetch publicly available bounty listings:</p>
+        <p>We do NOT sell, rent, trade, or share your personal data with any third party for their own purposes. The App makes read-only HTTP requests to the following third-party APIs to fetch publicly available bounty listings:</p>
         <ul>
             <li>Superteam Earn (superteam.fun) — Solana ecosystem bounties</li>
             <li>Gibwork (api.gib.work) — Solana-native tasks</li>
             <li>GitHub API (api.github.com) — Open-source bounty issues</li>
             <li>Immunefi unofficial mirror (raw.githubusercontent.com) — Bug bounty programs</li>
-            <li>Solana RPC (api.mainnet-beta.solana.com) — SGT on-chain verification</li>
+            <li>Sherlock (audits.sherlock.xyz) — Smart-contract audit contests</li>
+            <li>Solana RPC (api.mainnet-beta.solana.com) — SGT on-chain verification, Pro entitlement lookup, and payment broadcast</li>
         </ul>
-        <p>These requests are unauthenticated, read-only, and do not transmit any user data. Only publicly available URLs are requested. Each third-party service has its own privacy policy which we encourage you to review.</p>
+        <p>These bounty-listing requests are unauthenticated, read-only, and do not transmit any user data. Only publicly available URLs are requested. Each third-party service has its own privacy policy which we encourage you to review.</p>
+        <p><strong>Analytics processor:</strong> The anonymous, aggregate usage analytics described in Section 1 are transmitted to an endpoint we operate on Cloudflare Workers (<code>bountyseeker-analytics.aardappvark.workers.dev</code>). Cloudflare acts as our infrastructure provider, processing each request at the network edge to derive the country code; no personal data, wallet address, or IP address is retained. Cloudflare's handling of edge traffic is governed by its own privacy policy.</p>
+        <p><strong>On-chain payments:</strong> If you purchase Pro, the payment is a standard Solana blockchain transaction sent directly from your own wallet to the developer's public address. It is recorded permanently and publicly on the Solana ledger, which is decentralised and outside our control. The transaction is non-custodial — we never receive, hold, or have access to your funds — and carries no additional personal data. See the <a href="#payments">Pro Purchases &amp; Payments</a> section for full terms.</p>
 
         <h3>5. Children's Privacy (COPPA / Age Restriction)</h3>
         <p>BountySeeker is not intended for use by anyone under the age of 18. We do not knowingly collect personal information from children under 18. The App involves interaction with cryptocurrency bounty listings and wallet technology, which is not appropriate for minors. If you are under 18, you must not use this App. If we become aware that a user is under 18, we will take steps to remove any data associated with that user.</p>
@@ -107,10 +112,10 @@
         </ul>
 
         <h3>7. Data Retention</h3>
-        <p>Data is retained on your device only for as long as the App is installed. Uninstalling the App permanently deletes all data. We retain no data on any server.</p>
+        <p>Data is retained on your device only for as long as the App is installed. Uninstalling the App permanently deletes all local data and stops all analytics transmission. The anonymous, aggregate analytics counts described in Section 1 are retained by us in aggregate form only; because they contain no identifier, they cannot be attributed to, or deleted for, any individual user. We retain no personal data on any server.</p>
 
         <h3>8. International Data Transfers</h3>
-        <p>No user data is transferred internationally. All data remains on your local device. The App makes read-only API requests to servers operated by third parties (GitHub, Superteam, etc.) but does not transmit user data in these requests.</p>
+        <p>Your personal data remains on your local device and is not transferred internationally. The anonymous analytics described in Section 1 are processed at Cloudflare's global network edge and may be handled in a country other than your own; they contain no personal data. The App also makes read-only API requests to servers operated by third parties (GitHub, Superteam, etc.) but does not transmit user data in these requests.</p>
 
         <h3>9. Changes to This Policy</h3>
         <p>We may update this Privacy Policy from time to time. Changes will be reflected by the "Last Updated" date above. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
@@ -133,6 +138,7 @@
 
         <h3>2. Nature of Service</h3>
         <p>BountySeeker is a novelty and informational tool that automatically aggregates publicly available bounty and task listings from unaffiliated third-party sources. The App is provided strictly for informational and entertainment purposes only. The App is NOT a job board, employment agency, staffing service, recruitment platform, financial advisory service, investment platform, or intermediary of any kind. We do not facilitate, broker, mediate, or participate in any transaction, contract, or agreement between you and any bounty sponsor, platform, or third party.</p>
+        <p>The App offers an optional one-time in-app purchase ("Pro") that unlocks additional power-user features <em>within the App</em>. This purchase is for App features only; it does not alter the informational, non-intermediary nature of the bounty listings described above, and does not create any employment, agency, or brokerage relationship. See the <a href="#payments">Pro Purchases &amp; Payments</a> section for full terms.</p>
 
         <h3>3. No Warranty</h3>
         <p>THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW (INCLUDING BUT NOT LIMITED TO THE AUSTRALIAN CONSUMER LAW, SCHEDULE 2 OF THE COMPETITION AND CONSUMER ACT 2010 (CTH)), WE DISCLAIM ALL WARRANTIES INCLUDING, WITHOUT LIMITATION, WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, COMPLETENESS, RELIABILITY, AVAILABILITY, TIMELINESS, NON-INFRINGEMENT, AND TITLE.</p>
@@ -140,7 +146,7 @@
 
         <h3>4. Limitation of Liability</h3>
         <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL WE BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, PUNITIVE, OR EXEMPLARY DAMAGES, INCLUDING BUT NOT LIMITED TO DAMAGES FOR LOSS OF PROFITS, GOODWILL, DATA, BUSINESS OPPORTUNITY, OR OTHER INTANGIBLE LOSSES, ARISING OUT OF OR IN CONNECTION WITH YOUR USE OF OR INABILITY TO USE THE APP, EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.</p>
-        <p>Where liability cannot be excluded under applicable law (such as the Australian Consumer Law), our total liability to you for all claims is limited to the amount you paid for the App (which is $0, as the App is free).</p>
+        <p>Where liability cannot be excluded under applicable law (such as the Australian Consumer Law), our total liability to you for all claims is limited to the greater of (a) the total amount you paid to us for the App and any in-app purchase in the twelve (12) months preceding the claim, or (b) AUD $50. The core App is free to download and use; the optional Pro unlock is a one-time purchase paid in cryptocurrency (see <a href="#payments">Pro Purchases &amp; Payments</a>). Because Pro payments are made on-chain directly to the developer's wallet and are irreversible, no refund is available except where a mandatory consumer guarantee requires one.</p>
 
         <h3>5. Third-Party Content &amp; Links</h3>
         <p>The App displays content from and links to third-party websites and services that are not owned or controlled by us. We have no control over, and assume no responsibility for, the content, accuracy, privacy policies, practices, or availability of any third-party website or service. You acknowledge and agree that we shall not be responsible or liable for any damage or loss caused by your use of or reliance on any third-party content, website, or service accessed through the App.</p>
@@ -164,11 +170,43 @@
         <p>If any provision of these Terms is held to be invalid or unenforceable, the remaining provisions shall remain in full force and effect.</p>
 
         <h3>12. Entire Agreement</h3>
-        <p>These Terms, together with the Privacy Policy, Disclaimer, Sanctions Policy, Copyright Notice, and Licence, constitute the entire agreement between you and MidMightBit Games regarding the App.</p>
+        <p>These Terms, together with the Privacy Policy, Pro Purchases &amp; Payments Terms, Disclaimer, Sanctions Policy, Copyright Notice, and Licence, constitute the entire agreement between you and MidMightBit Games regarding the App.</p>
 
         <h3>13. Contact</h3>
         <p>For questions about these Terms:<br>
         Email: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- PRO PURCHASES & PAYMENTS -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="section" id="payments">
+        <h2>Pro Purchases &amp; Payments</h2>
+        <p>The core bounty radar is free forever. "Pro" is an optional, one-time unlock of additional power-user features within the App — extra bounty sources (such as Gibwork, Immunefi, and Sherlock), unlimited custom RSS feeds, more frequent background checks, and advanced sorting and filtering. Buying Pro is entirely optional and is never required to use the free features.</p>
+
+        <h3>1. Price &amp; Payment Method</h3>
+        <p>Pro is purchased by paying a fixed amount of SOL or SKR directly from your own Solana wallet to the developer's public wallet address. Payment is made on the Solana blockchain and is <strong>non-custodial</strong> — the App and MidMightBit Games never receive, hold, or have access to your funds or private keys at any point. The price is a fixed quantity of tokens; it is <strong>not pegged</strong> to any fiat currency, and the fiat-equivalent value will fluctuate with the market price of the token.</p>
+
+        <h3>2. Network Fees</h3>
+        <p>All blockchain network (gas) fees are set by the Solana network, are separate from the Pro price, and are your responsibility.</p>
+
+        <h3>3. Finality — No Refunds</h3>
+        <div class="warning">
+            <p><strong>Blockchain transactions are FINAL and IRREVERSIBLE.</strong> Once a payment is submitted to the Solana network it cannot be reversed, cancelled, refunded, or charged back by us or by anyone. Please make sure you intend to purchase before you sign the transaction.</p>
+        </div>
+        <p>To the maximum extent permitted by law, all Pro purchases are non-refundable. Nothing in this section excludes, restricts, or modifies any consumer guarantee or remedy that cannot be excluded under the Australian Consumer Law or other applicable mandatory consumer-protection law; where such a law requires a remedy, we will honour it.</p>
+
+        <h3>4. Restore &amp; Device Transfer</h3>
+        <p>Your Pro unlock is tied to the wallet that paid and is recorded on-chain. Reconnect the same wallet on any device and tap <strong>Restore</strong> in Settings to re-unlock at no additional charge — the App verifies your entitlement by reading the public Solana ledger. The unlock is also stored locally and, via Android backup, may persist across a reinstall; the blockchain record remains the authoritative source. Holders of a Seeker Genesis Token (SGT) receive Pro at no charge.</p>
+
+        <h3>5. Eligibility &amp; Availability</h3>
+        <p>Pro purchases are unavailable in the sanctioned or restricted regions listed in the <a href="#sanctions">Sanctions &amp; Restricted Regions</a> section. You are responsible for ensuring that purchasing and holding the relevant tokens is lawful in your jurisdiction.</p>
+
+        <h3>6. Not Financial Advice</h3>
+        <p>Nothing in the App or these Terms is financial, investment, or tax advice. Token values are volatile and may go down as well as up. You are solely responsible for any taxes arising from your acquisition, holding, or use of tokens to make a purchase.</p>
+
+        <h3>7. Feature Changes</h3>
+        <p>We may add, change, or remove which specific features are included in Pro over time. We will not revoke a Pro unlock you have already paid for, and the core bounty radar will remain free.</p>
     </div>
 
     <!-- ═══════════════════════════════════════════════════ -->
@@ -258,6 +296,8 @@
             <li><strong>Superteam Earn</strong> is a trademark of Superteam Foundation.</li>
             <li><strong>Gibwork</strong> is a trademark of its respective owners.</li>
             <li><strong>Immunefi</strong> is a trademark of Immunefi AG.</li>
+            <li><strong>Sherlock</strong> is a trademark of its respective owners.</li>
+            <li><strong>Cloudflare</strong> is a trademark of Cloudflare, Inc.</li>
             <li><strong>GitHub</strong> is a trademark of GitHub, Inc. (a subsidiary of Microsoft Corporation).</li>
             <li><strong>Android</strong> is a trademark of Google LLC.</li>
         </ul>
